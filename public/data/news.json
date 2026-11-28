@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-11-28T07:55:31.173933Z",
-    "lastRunAt": "2026-11-28T07:55:31.173933Z",
+    "generatedAt": "2026-11-28T20:11:08.830307Z",
+    "lastRunAt": "2026-11-28T20:11:08.830307Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 3543,
-    "totalPublished": 3543,
-    "newArticles": 5,
+    "totalStored": 3547,
+    "totalPublished": 3547,
+    "newArticles": 4,
     "warning": ""
   },
   "clusters": [
@@ -136,6 +136,75 @@
   ],
   "articles": [
     {
+      "id": "1772155a10bb3fb0b0e93c89",
+      "publishedAt": "2026-11-28T15:04:01Z",
+      "title": "GP Ansor Gelar Aksi Bersih Sungai di Jakarta, Dukung Program Indonesia ASRI",
+      "source": "Kalbar Satu",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU2gyd1FVRTVHYTh4ZU9rdjVCUGxrR1JsTUpfZHA3b2NZS2JTX1BFNFNnanpwbGw2bm4zNVRxTTM0ZkdfVUVHcEQ0UGI0ajczOWN2akwxb0prQUhrREVKRF9qeXFpcV81QzFDSU9kZ285MDZjNkpIcnlzSWdfQzJwQlFfMkpBSk5TS0Z2NHg4bVpZa2RnMW5YQmRwaXFRa1ptdlFqOWktUlFaZW5URTFR?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-11-28T20:11:08.830307Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "93f5783c29ccf9e6f8ebc478",
+      "publishedAt": "2026-11-28T12:52:00Z",
+      "title": "Dampak Kekerasan pada Perempuan Kerap Menjadi Momok Menakutkan di Sekitar Kita",
+      "source": "RRI.co.id",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObk5NUUVST1d6cWNySzI2VTJRclZ2STdJWFZIallkNVBQNFE4N1MybVRVQVVQMGd2VFA5cjN0TjI1cHJpU0JrV183TjM3UmYxYTgwQVZRMnZ6REplTGhyZVNiZEgydThBZmU4MG8wbFVhZXVnLV9uZHNtWloyUmRJRW9UWkN4STg0b0Jod3F3TVA3TkJCTm1GVE1MaXpSeXgxekJQekRDYkJnV1pqbVp1N0p6TnBaekktQlRLNA?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-11-28T20:11:08.830307Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "cee3bbadc9ea7a7fe2ffc0bb",
+      "publishedAt": "2026-11-28T06:54:24Z",
+      "title": "BONE INVASION 2026: Ruang Ekspresi, Kolaborasi, dan Kreativitas Komunitas Anak Muda",
+      "source": "Jejakfakta.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTTg2VmdobzhZenFDWXlfZkRxeTdwaDZkUmQ3Rjd5aTRLX2VDQkExd3d3cEdNZ0l0bG5CZTlwVVY3Q2w5SXJpWC1vZkRIMWkxcEdBcm0tMFFRckktSjVYeXhoYVQ0cGdoQXBlTTlsREV2UHA1NURoZHBhSGJ5eGNTZGc4N2RZaVJXT0xCdkY2dlhSczVSbVllRHNqZlk1MlpCb2xuRmxjTkhyQ3pUcnVJNFY2b0vSAboBQVVfeXFMT3J6b0FNdXJ3enRNTzI5YnpxS0pfZ3VPcXBoaHoya3kxekI2WE5fanNiTVRxX3FGc2M5OTdtc2ZQWDZFTVU2TlhhMl9XX2l4bi02NnlVdHJmOUIxSFd6S2dWN3lFM2o2TEstYVNnQ3pTeS1sS0hXSHdabURjRjlUeWJ6SkgwdmNZZW5jcVBLMnVCeGJ3RS1ZRU9zTnZYc0p1V19LXzg3cHpnamR2Q1JBdWxvMENjazVfOFhB?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-11-28T20:11:08.830307Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "c6a55f66af96e2df52db9baa",
       "publishedAt": "2026-11-28T06:37:18Z",
       "title": "Akun Sultan Delpohon di duga Di Bungkam Usai Soroti Skandal Daniar Rachman Halaman 1",
@@ -177,6 +246,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-11-28T07:55:31.173933Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "3cefe257626dabff985a6486",
+      "publishedAt": "2026-11-28T02:38:31Z",
+      "title": "Diduga Pebalap Liar Tabrak Anggota Polisi di Pontianak, Bripda Wahyu Alami Luka Berat",
+      "source": "BeritaTKP.Com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObGtveTRXUE1FaUFxcHdxODFLeWVucmZwNFVJei1JZEdWVHQ5bFA0MEdWZkI4d2FwOUJTbFJDOEd0dGFsZFlvTWFDX3VodTVLWjNmSDg5X2VTak5BQXFjRXBFekU0amEycGdfRE5BRkU1Qmk2Qi1KSlNEWU5CZEdPbm1rQWpaajhCMVlOUk8wOXA2c2hqb1pmbmRENFN2bGJwRTBrN2pKaWpreDg?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_berkumpul",
+      "subclusterIds": [
+        "kebebasan_berkumpul"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berkumpul / Berserikat"
+      ],
+      "collectedAt": "2026-11-28T20:11:08.830307Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
