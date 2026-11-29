@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-11-28T20:11:08.830307Z",
-    "lastRunAt": "2026-11-28T20:11:08.830307Z",
+    "generatedAt": "2026-11-29T07:34:37.473494Z",
+    "lastRunAt": "2026-11-29T07:34:37.473494Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 3547,
-    "totalPublished": 3547,
-    "newArticles": 4,
+    "totalStored": 3567,
+    "totalPublished": 3567,
+    "newArticles": 20,
     "warning": ""
   },
   "clusters": [
@@ -136,6 +136,282 @@
   ],
   "articles": [
     {
+      "id": "9b3a9b9dbaa0d20595be3bbe",
+      "publishedAt": "2026-11-29T07:25:00Z",
+      "title": "Mualaf Muhammad Alvin Kecam Dugaan Penistaan Agama Kristen, Desak Polisi Proses Laporan",
+      "source": "Mitra Mabes News",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaWlSeVk5OXNHdTNOeTJLSzEyUU5VaXdCOHBXdURBZUhOTHVMaTVoVzRGZmxnRUFzdmlvN1RoTUMtU1B1Y19NdkRrWmxiUlFJOVc1cHhvbEk2MWtPaXB0Sm12WlE0WmNMTnQ5RkpnMDUyZUcwaHNkSDBwTndWZ2I4c2pmTQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2026-11-29T07:34:37.473494Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "fd9b09868a249d26389016d5",
+      "publishedAt": "2026-11-29T07:23:00Z",
+      "title": "Ketua Team Libas Diduga Diteror Pasca Laporkan Dugaan Penistaan Agama ke Polda Riau",
+      "source": "Mitra Mabes News",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLXJwdzloRjlPMHpHZlZYYl84bVZES0VXNVZ2Z25ySjVNSVhFdl9rczNlWU82b09pRndScWNRNmN3bmRSUHRCY2VvcE5SRVFfV3pRdWx1RlA5RnRqNS01TkVhZG1yTmVDbUg1WEc3SjBkeUNfaXVZQUpvY2pfeWF1a0x0c3A0V1k?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2026-11-29T07:34:37.473494Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "316cfa4d8a9cac5d8aa48356",
+      "publishedAt": "2026-11-29T07:12:00Z",
+      "title": "Ketika Demokrasi Membatasi Kritik, Islam Hadir dengan Muhasabah Penguasa",
+      "source": "Radar Aceh",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObVNuUUhXRWNUOWZVVTRxQ05CblZEUTFLSmh0V1kwNzBKRUE1cno2VGN3T0xYUGVPTjVWSmFrT3IwWklhNVZDMmUxV1RfSkZFV1pueGdzTUFkenFBVVh4N3VabjEtZVRPNFhGajJhZDJxRGRlazlLd1BPUWFobWFlNk9LMA?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-11-29T07:34:37.473494Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "78fcea750a089276f74c52d4",
+      "publishedAt": "2026-11-29T06:15:33Z",
+      "title": "Tiga Orang Dilaporkan Terluka Saat Polisi Bubarkan Aksi Di Sorong",
+      "source": "Jubi Papua",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcEhOamJ3M2pXbVZaZjNuVDctUnJvX3FpX1k5V3U4N043ZDZrOFlrbzVkN2FGak0xNXgzMXY2M3BtT1M0WmZTN3F4YXRpY3NmX0FfZDlvS2ZuQkNHeDQ1UUxXSnVOYUU4Qkg1UW5UTnJZRHlsRi1FSWlqWWpxeEZ5bk1TcW5JTXlVejFrQUV6Y2cxb1M5YVpPSjVIQVI?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_berkumpul",
+      "subclusterIds": [
+        "kebebasan_berkumpul"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berkumpul / Berserikat"
+      ],
+      "collectedAt": "2026-11-29T07:34:37.473494Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "02417344d65f6592d5a01387",
+      "publishedAt": "2026-11-29T05:34:45Z",
+      "title": "PSN Kecam Penahanan 12 Delegasi ULMWP di Bali, Sebut Bentuk Pembungkaman Demokrasi",
+      "source": "probusmedia.id",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTm9aVnRBYURSa1lZVjRwY21LV2gxSGpFVzlSVGt2ak1sQWRJaFJpUlFsWWNiLUtQNURpQlVFQmZFQkt0bkwtYVBRN3duSzdGYVZxN0NCVU1LOExyRTJvSHN2T09pUy1haC03c3gwc2RPOURzc1R1X3NuZTVUUDZrTkQxSmtNQ1pZd0NsMU1tdDlpT1RiS3M5aU5sREg0cVhiQmt4c3JlVnRlRlU4MTA0?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-11-29T07:34:37.473494Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "6b6b28f83ae271157e21e6ed",
+      "publishedAt": "2026-11-29T04:02:14Z",
+      "title": "Polisi Sorong Diduga Intimidasi Wartawan Suara Papua Saat Liput Aksi",
+      "source": "Rakyat Papua",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRUNqd3UwYzFNVFppa2s1U2RzNTdRM0lKS2FTcVB3MG9PZjlTZ1d1MGtfT2FfT0E5WFlNOWlkZ2pRQ3VKNGNaRHJDeEdLLW80SkVjSEhxWWFxZ0swZGZ1ZFNhZGdTa3gyLXV4b3ZMRnFBbDNsd0RubUVJdWtLbldKX2ZZbnBQOTBnc3NTZEZ4NUU4MHFFUG1CUlBYTDh3NVBTN3prS3dHRzJHQVIyMXM4THhlMVMzZjI4RUd5T3J3WnJHV3c?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_berkumpul",
+      "subclusterIds": [
+        "kebebasan_berkumpul"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berkumpul / Berserikat"
+      ],
+      "collectedAt": "2026-11-29T07:34:37.473494Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "d7e996bc42d15a1e49ec02b1",
+      "publishedAt": "2026-11-29T03:39:01Z",
+      "title": "Pendidikan dan Perlawanan: Belajar dari Film Laut Bercerita Halaman 1",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWlpkN0R2ZlV4ZmV6T2NzVi1XNkZsd0N6UUkzYkdvMUxYMmtfZUkxcEpiN2xZQjF1ZDFQcGtBVkhacy1IU29NSHMtWk8tcmxuUk1PRDVXU1lqbzJCMlJqQ1kwa09ScThiWG9CRUtVVUkwYlpzQWZLc3VkNThmWlNneHVyQ1JKbDdlRkpLd293V3ZjZW4tT3F6MDl5N2llakYxVFJ4bWdvamNyc3R6VWktdkJ6VjVQSHN5YUw0dFphNk5RWll5bEtXOFFR?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-11-29T07:34:37.473494Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "42d7e024976ac70e7bea548b",
+      "publishedAt": "2026-11-29T02:07:18Z",
+      "title": "Wartawan Suara Papua Diduga Diintimidasi dan HP Dirusak Aparat di Sorong",
+      "source": "Suara Papua",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZTZoRlRUckxia0lWRzJ1QnBYVWc1ZG51aFBNSUNoQkNkZ1hnM1V6a2JKeHh2QzBWQlZKSkU2UVZCYTBMSXBWbzFkZVlvMUdITXJsNEhpUGVEWWhJVlMzWUx4RmFnWk9BU19SMG1TdjR4bWRRanlaeUZzZklybEI1WVFPZTVib0hJV3I3VWM4UVg3eG5IZHlkS1lrTFJBWnFubjg5UGd5Ulh2TlU?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_berkumpul",
+      "subclusterIds": [
+        "kebebasan_berkumpul"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berkumpul / Berserikat"
+      ],
+      "collectedAt": "2026-11-29T07:34:37.473494Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "b0379c147a3be699253f1516",
+      "publishedAt": "2026-11-29T01:30:30Z",
+      "title": "Giring Buka Suara soal Sineas-Aktor Kritik Pemerintah di Panggung FFI 2026",
+      "source": "detikcom",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbWhDY3dvT1VqYVp2NV9CTGVLTHdLUC1RVVNfYV9GUkF1WUN5QUlRbzJUaW5aeGRPbENkU3VCQUdoTGttQXFJTHRwRzZEbXlVZ0ZCUUFMcXBRMGNXX29nZWcyNl90cnlWSGxKa1RVejAtSjY2aVEtM25DNTgxTy1sMTZhREFSSDlaSDRseUZNc2tEb0kyS0MyTHAxTHdMblExelQ2UC1mSHhCT3lMdjVYNFpNMXdWMTRBd2fSAb8BQVVfeXFMTVNDZFgxMHhCc3E4alVlYnZwVXpOX3BMSlQtaVJVWnVxTXRxSW5NN09rZXBtT0lrM2pPTm9vbWxOcjVHTFB3QVVhbi1sNFcxOHRybVRLeDZoVVlYd25DS21YU0tKWmlXd1JaNXJBWGdCUlVmUGMzczhfYVFZMjJrY2ZJWHRaX3Z1dk1UQ293aXVyVkk5N0xCTUVaV2ZaUFVMTDRRbDV0OTFTbG5WQWdWRVB2LUt1RjEtY3pjZEl2Y0U?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-11-29T07:34:37.473494Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "c9fc0b5ee36d6bf611021be0",
+      "publishedAt": "2026-11-29T00:49:10Z",
+      "title": "Polisi Diduga Mengintimidasi Wartawan Di Sorong Saat Meliput",
+      "source": "Jubi Papua",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRDdMS1VOblJKRWpNOXhVeVlMTERRZ0xTOXNPelluU25ZZjZxcm1EY1NreGdOSENVUllaeXA1T0lXSklnMGxBLXFhQ0tyXzNsblZzYy03a2k3TmRWelZnUUxVUGRCOVAtRWp1eU4zWmNSY3lfSVA5aVdLZGhxV24wLVVBNnc1WTB5MXNxYnZTUk9FblFJOHc?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_berkumpul",
+      "subclusterIds": [
+        "kebebasan_berkumpul"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berkumpul / Berserikat"
+      ],
+      "collectedAt": "2026-11-29T07:34:37.473494Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "07f1eef8943aa3b7a95dcdb9",
+      "publishedAt": "2026-11-28T23:53:00Z",
+      "title": "Jepang Ancam Pelaku Pornografi Anak dengan Penjara 5 Tahun dan Denda Rp575 Juta",
+      "source": "Tribunnews.com",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTE9NTWxyZmFNMjdnb3RHU25QU0stZmE1Ry1BY2w3bkl4ampfZnBHNHh2SHo1b2RwT2YwYTNtajFFcWdScWVTX1hFNzgxX1NuUXJpcEx2ZkY2WEF2NjZocGRVbG40ZFRNaEZFTXN6bWVZMlVRYmREUVF2eGxzckxMYWE4eUZ2ckpwWjRWUC1aZUJzWGxVbktCUENDY3EzR0JudUw0QkllWl8tN2FGVDU5bWhVZ0Iyc0c3V0U4dTN5RTdDWS1uLWJn?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-11-29T07:34:37.473494Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "d2950855e75a94a3a515ae77",
+      "publishedAt": "2026-11-28T15:16:00Z",
+      "title": "\"Laut Bercerita\" Tembus 1,2 Juta Penonton, Drama Sejarah Kalahkan Horor",
+      "source": "RRI.co.id",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTGtta3FTYVJINFY3LUk1U0t4NjJWaVVyLVd3RnRrQ3NKZy00MWZhZEg4RTdUMlJGVW02OGhVTDhtSUFiUE5peXB1Tm5LWVFxaEF0eklMQkFCN01rWnJTcXc0ckFwSEpWWXp2OUZHTHl6Z0V1eUNWQ0FZRjM5bi15a0FUZ25VNy1mbVVzbXFwcGhaYTVjMkN6TmloX0NyLTdSZWRQcUJsd2VvRkpLTDFxZzV3?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-11-29T07:34:37.473494Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "1772155a10bb3fb0b0e93c89",
       "publishedAt": "2026-11-28T15:04:01Z",
       "title": "GP Ansor Gelar Aksi Bersih Sungai di Jakarta, Dukung Program Indonesia ASRI",
@@ -182,6 +458,52 @@
       "reviewNote": ""
     },
     {
+      "id": "e889e617609e9df09343b2e5",
+      "publishedAt": "2026-11-28T12:32:51Z",
+      "title": "Korban Tewas Kecelakaan di Malang Diduga Ditabrak Mobil Polisi, CCTV Disita - Harian Massa Id",
+      "source": "Harian Massa",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVmw0MXVBYzBnVjVPMkRXRkVqb0M2OTFrWFNTZ183RHZXU1hVMXRkQWRucWhaN3E0cGJlbDNhTHZfT0h5eTVlNmZGN1BIbjc1YzZvdTNfM2JmODZ5STNlY0F5U0xHVkwxc2h0cHNMVXJUSFJSSDcyMHh6YjVadnF2M2JxMjNUM2xwZW9XekJOYWVpcktKOUd2dTV0eUpJTGZZaXFoYkdEOXNXbTFCY2FEQmVGbjFqVlB40gG-AUFVX3lxTE1vMjJYYmViYVZiSkZNTWY0dUxRQnFGUl9LQ05mNmthR0hkUDNuOTVvUUY0TWdLc3ZKVDJwaXhDc2xldXFYbDB5Q044RDI0YWhLNlNZVVdrS3RHZkhyelBJZm1DT2Z1cUZKMFlCdENEYkJaMXNRemx1ZUVTalJOc192ZElTNFdXd0hGMERiV3hZdU5Na1dYOXpLTzZSSGdPd0FHd3dtbG56dFIyR2c3WnNWLVFTSV9YLTE3T3FKZnc?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_berkumpul",
+      "subclusterIds": [
+        "kebebasan_berkumpul"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berkumpul / Berserikat"
+      ],
+      "collectedAt": "2026-11-29T07:34:37.473494Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "6df13d84637d956cfec6eed7",
+      "publishedAt": "2026-11-28T09:13:34Z",
+      "title": "Bijak Bermedia Sosial, Nilai Pancasila Jadi Pedoman",
+      "source": "MalangVoice",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdEFQbTZuMVVEWWctY282ME0wYmZmdDlBQ0FtUDZJcU9vZ3U3WmpwUVlsT1VkRkVOdWFmd0p4cWdsSkV2RTVKck5ZVmNhWURFSmZBZDRCR1VrVE1KMWtVSGNtT0xZR1VxN083X0lBd1c0dlNLeWJMdlNTSUZBcWMxWQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-11-29T07:34:37.473494Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "cee3bbadc9ea7a7fe2ffc0bb",
       "publishedAt": "2026-11-28T06:54:24Z",
       "title": "BONE INVASION 2026: Ruang Ekspresi, Kolaborasi, dan Kreativitas Komunitas Anak Muda",
@@ -223,6 +545,29 @@
         "Doxxing & Intimidasi"
       ],
       "collectedAt": "2026-11-28T07:55:31.173933Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "8d6f5efbc176a5abd953e20e",
+      "publishedAt": "2026-11-28T03:29:13Z",
+      "title": "Foto Artikel : Kebebasan Berpendapat di Media Sosial: Antara Hak dan Tanggung Jawab Warga",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUmpUTFNJeGF1S0VBY1lnbm14ZnFFNzFoSmd2dXpUWkszTXpmaFhfUzJkNUJDTDNaREFpYTZVTnk0NnpCRDJjZ2xUTDZIOVBCSGE3VEtTRm0yZVBuWnhtcXhXNTRKc0F4SG9landVQU1ONVVaakpmMDhocHQwMTkxMWFZZEVmbVQyUEU3WDlVVWJEVjJ1aHk4RUF4dy0tS1VwSEV4b1BwY3d4ZENEOUhqZTVfT3BtVWFQR2d4SmxiWC1ZTlFVUEx5N1BPT3Q4MGZnLW9mZ2g0a0EySk1Xd0EzSQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-11-29T07:34:37.473494Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -297,6 +642,29 @@
       "reviewNote": ""
     },
     {
+      "id": "f870f1600afe46177752c1df",
+      "publishedAt": "2026-11-28T00:50:10Z",
+      "title": "Booth iCAR di GAW 2026: Saat V23 Berlibur dan V27 Menjadi \"Kuda Perang\" Dinasti Tang - Suara Merdeka Jakarta",
+      "source": "Suara Merdeka Jakarta",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV3dQZlpZbmpaNzlOVkRPTjBoNVdGVHUzNjcxT1RDdEdFSEhBQTBVMXdNUWtXbUdRSmVXRDVsaVZWT1JjM19aQXpPZ2w3V3loeHRuZnU2Umt4VFY5LXFYVXV0Q2V5VlJ4bEUxZzZjNDBkTERJbmVxcTlJZUNPV0VaeWxoZG9yZXBHSm5SbTdUQ3M3blJOUmIyUW1ZRzl2MDdYcjhJd2lva1lZLUxHSFRHQm5qRkFOdVF5YXJYMElBQlhKWU8tckM0eElERUtzNW130gHWAUFVX3lxTE1NSXJraUdjRzFNRFY4Vl9sT1ZUYlhZbWZOb3FNVGt2UFltNGR4WFNNWUVDRk1YZ2lMdlZ3MWlCQXRQS3B3MjBOSkFLTGw0LTQ4Q3gycjJ1dk5HZnI0enB1VE4zLUpvM0pLUmpaVE0tLV9JYmE2amxXMmNGWUdOQVp1NjlIVl9IU2VjRm9pR3FfVG1XcmZXRW1rcGhpaF9UQm5qNS01QmJ0aXJHN0toc2d1WmlaZVMxTE9tOUZXOFZadkdOUUNobjdoR3M5cFNLT2NNUWg2Smc?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-11-29T07:34:37.473494Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "0e1fee6eb9e04707152ca5c8",
       "publishedAt": "2026-11-28T00:07:23Z",
       "title": "Kritik Karhutla Dibungkam, Katanya Bebas Berekspresi?",
@@ -341,6 +709,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-11-28T07:55:31.173933Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "e91bdbb32f377b07c65894f2",
+      "publishedAt": "2026-11-27T14:24:56Z",
+      "title": "PGK DKI Jakarta Bedah Perang Informasi dan Kebocoran Data",
+      "source": "Derap.Id",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR0ZVMVpkUWllellrRUJyc3B0aU5Ha09xMkh6TGlmVFBaMkE2TEN6aFFPd2N1a1NEM0stZW1LS2YzVHpiY29pWTVFUTUzSHByeWd5U3VfejhKSlBlZFFkWlZBSGFvYmR4UXNQR3RBYlpXQ0hVWGFHTGRacUQzNmdTcGZXemdFUFU4WlpPVFZ3?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-11-29T07:34:37.473494Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -507,6 +898,29 @@
       "reviewNote": ""
     },
     {
+      "id": "e5b1c35c7216eba60c15fb11",
+      "publishedAt": "2026-11-27T10:00:00Z",
+      "title": "iCAR di GAW 2026 Padukan Desain Ikonik, Teknologi, dan Kreativitas dari V23 dan V27 - kumparan.com",
+      "source": "kumparan",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN1pmdWVTV3hvLXk1R3p3TkNNU1pvUGc5cUV3dlUydFRJYjZPN1A4MVhoTlpsU2pHU1J6dG9ZOXVYUzBjb2dvdS11dDRHektoUnBpcXRGR0MtVTIxa3Q3QjA1U3lYRjNlekxYMUYzcTF1NEJEM2J5cGUzZWROTFphRW01cU1nMktxcEFSZ0ZJVXI3SHlMUUh3eklFQjgzMDgwTlZPQ3I1N3p3blo2eHFqRXJOVmM4M2pEbjdOUW1WNF9ZZHM30gHMAUFVX3lxTFBnOUQ1dExWZVZGWUtyaENJV011cEIyZDZZcnp5dW9nVXVySmJFdWd3QjhockxCVnNHakJYZnNNRUEyZnpyRWtLSjdaYUZ3OWRfampYMjVzc3l2NTlGdjhjMzJKY09CalZIalpCMGZzZ2xUcE5TamRVSWZwNlRkMFZRQ29UNUJ3dnFFaXk3ckFReU1nZlJ3bWdDeHhTcnA3QkFrY0YxNk5PNFVydFBJbnZucmljY2d5WlZVX1RfWDBITnd5QUR5Ri1ZRnVoZA?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-11-29T07:34:37.473494Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "531025d1054111541b9d2d22",
       "publishedAt": "2026-11-27T09:49:45Z",
       "title": "Polda Kalsel blokir 427 situs judi online, 5 tersangka ditangkap",
@@ -571,6 +985,29 @@
         "Sensor Konten"
       ],
       "collectedAt": "2026-11-27T21:22:24.524454Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "00df88ca8d9d6f216ee3494d",
+      "publishedAt": "2026-11-27T07:20:53Z",
+      "title": "Gubernur Kalteng Agustiar Sabran Bantah Poligami, Pertimbangkan Tempuh Jalur Hukum",
+      "source": "Jawa Pos",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxON3dMVk9CN0loZzdNdmpJWHFtWHpqcV8xYjFoV1Nnd3hXaUVGQWtHSW1OTzVkTGR3TnpCLUZWblJlbjRFS3NhTlY3MXJfTUstTlRyMDRpS3lGek5pU3dqdVdYZGtKb01MLW9uNVgxUm1HSmUwT0h4VjBvdURXQi1VeFQ4Nkk0ZW9VcUg5SVVDUTF2SHJqUnpQOTZSRnI2RW5VbVRnWGFzaElLUU13SWx3NkJJbVQyXzNDcUFKV01yM1A5WjN6el9kVDY5cHVJZl9uSlU4VU9B?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-11-29T07:34:37.473494Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -1399,6 +1836,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-11-26T08:26:54.020978Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "1a8ee2b5f2873343523f08fe",
+      "publishedAt": "2026-11-25T15:48:52Z",
+      "title": "Pengabaian Hak Suara Masyarakat di Ruang Publik Digital Halaman 1",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb09nWjU3d0w4bzNFZUhIay13OGFZU3ZiSnFwTV9IekJmSjQxRGlDYm9IdEgtMmNRQ0ZkTHhPWl9veHVzaXBnQVlHbU5scDdjT1Faemg2dGltRmh5X0ZzbW4wZlRJOGtIMVBXcGtPclAzZGhVbDZCZ1dfMjVlbENLN2gwSDEwYk5tYURWTERSWDVkM3JjNkVIMnJEX1ZnWmw5V0tkR2c3QmhjWk5DRU9EZUdQNjhDazBRZmlxZjdLVWE?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-11-29T07:34:37.473494Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
