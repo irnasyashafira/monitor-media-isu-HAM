@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-11-29T20:37:01.555629Z",
-    "lastRunAt": "2026-11-29T20:37:01.555629Z",
+    "generatedAt": "2026-11-30T08:32:12.229528Z",
+    "lastRunAt": "2026-11-30T08:32:12.229528Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 3587,
-    "totalPublished": 3587,
-    "newArticles": 20,
+    "totalStored": 3611,
+    "totalPublished": 3611,
+    "newArticles": 24,
     "warning": ""
   },
   "clusters": [
@@ -136,6 +136,443 @@
   ],
   "articles": [
     {
+      "id": "e2a37e88ea13b21f7496669b",
+      "publishedAt": "2026-11-30T07:11:51Z",
+      "title": "8 Orang Ditetapkan Tersangka Kerusuhan di Polresta Malang",
+      "source": "IDN Times Jatim",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaUlINTJHZ1UzU2dReEUtc1E3M0swclNnczJTZkVBU2hTQ0FXckp0cTJnUEtCYlljWFR0YlB0eldSdFRzbHlVaUd6UDBvS2NDSFFJMzF6RFNuV3I1ZjJGWXo4SVkyWkc2aktidkJxUDl3RE5mTG5tUkd3bWkta1RPQU9Hb3FUN3BsMGJ0Z0hyRXZCcmw1dlhsMFBKYjJlS2o1MFhVX19YX3pCWHlLeGgyaTYzMVROLUdTdGc0M3pn0gHDAUFVX3lxTFBJVDlmQlFGSlA2a3ZoWHM1a1J6WUtxTkN2b3hjend1STlEbGo0V1hBWkQ5U1ZINUxkQ2dLN0FyTy1hTUQyTlhFZkJ4ODZaVS1RcW9pNUxvVDZhcXQwYzRKNllPRmJLZkpZdENUNTkwTXhkeXZfcTNmY3I3ZXhXN3gtNnAxUGVaTS1CQkgxcWVPYzVDRVFpR1MyWloxR1lqWFVnNk11dzRsbFExNVF2X2I2NDZscnE2WHlyX3dxMnB3VWdZcw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_berkumpul",
+      "subclusterIds": [
+        "kebebasan_berkumpul"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berkumpul / Berserikat"
+      ],
+      "collectedAt": "2026-11-30T08:32:12.229528Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "4ab4a293287d0e7f4cedadb3",
+      "publishedAt": "2026-11-30T05:12:56Z",
+      "title": "“Silenced Nights” di JAFF21: Kesaksian Buruh soal Kekerasan Aparat yang Terasa Dekat dengan Kita",
+      "source": "Mojok.co",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX2JuV1pQRWRqV2IyOTAyNVhwQ3lFMmJpTk9CSnhhV2ZqV0MwRmhXWU5mN3VxNzlmbG9OMmlKT3pJT09ucGdfRlVTOTRMcUEzWnNDa2FSS1VwaFVaSGM4SGNFaVhMeHVmY2tRclJWWUVNZ3UxR1NzNFF5ZUU0Qll4a2ZWcm9yOTRTV2duaWxIbWlYal9W?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-11-30T08:32:12.229528Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "5f2193a24eef041d6e48f7fa",
+      "publishedAt": "2026-11-30T04:28:36Z",
+      "title": "Kepala SMAN 7 Malang Diancam, Data Pribadi Disebar Usai Kematian Silva",
+      "source": "gadget.qoo10.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYXJvUmR0SVJuUXg4QzQtOVAtUmFRSDZ4ai03MW8yR0JhZE1lcU5ldjl0cS11SGJ6bWZIWTZjdE53RWc5dHJUc3ZjclRySW9EUmxNMnhkVkhTVDktUTliVFdBcVo3M2tfeG9yY3lEVWJlQjRNbVJYeHRHZk4tNjVXYzYzaVAwNHJu?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-11-30T08:32:12.229528Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "a1151447a086728c5f7c67b8",
+      "publishedAt": "2026-11-30T04:08:13Z",
+      "title": "Kasus Alifah Vs Ruben Memanas, GPI Instruksikan Seluruh Jajaran Lakukan Aksi Solidaritas",
+      "source": "Harian Pelita -",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcW55Q1h5ejRZbWZFeDZySzZULWtHd01PYjZGamRwTFVzSDZmT25iYWZ6QkQ1M2VQT21Remc4M0Z5a25pUVhKVmJ6YjYzZHd1cF9BLXFpbmpYR0JrcEU1N2lsSFMwYm9TYld5QjlERlNCUjRfMURDY1F5RG1qZXpWazBfZjFja0k2cnpXZDlOckFfT0FqczY3dnFkTm4ySmhXMlk0RFZPaGpFQU41MDYyWjFzM3FjYUoyMkFYSWtTT1RkSDBN?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-11-30T08:32:12.229528Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "6c9f0d72a38cdd4c92ba36d4",
+      "publishedAt": "2026-11-30T03:10:12Z",
+      "title": "Fenomena Buzzer Tantangan Serius Bagi Kebebasan Berekspresi",
+      "source": "Darilaut.id",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLUZ5S3hwcWxiWHRrVnBvLVFaa0s3eWc5WGwyS1pvclRvd1FLd0lnd3VzcGZtNTlBaDdDNTJmVjhNMktXV2ppUHhCblpCUWhjUzdpdEZ2ODhnbVU4RHV3Q1Y1S1V1SlpMU2R1SFVQWW1JelFYaWpmaTVFZHcyaWdrMDl3REd5Z19kYXNpUTBfMNIBlAFBVV95cUxNM1pIVGx2R1hTSlJKSEJ0YVRLSnVIQ1N6STRidW5qQnRiSVN5R3MxU0l6VEpjbTJaTGFNQ05iQWtJNXRPNklNM1VaMkJmVGw5R0NuUmU1eF9LaU5LRlBROVNRR0RXUUZfYi1wdU00TmZvdERSakF1bzVycW96N0lNdHpNV0pHOUN6bTdScXJDckdZYjZ3?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-11-30T08:32:12.229528Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "af93d414fb0cdc0134ebbefd",
+      "publishedAt": "2026-11-30T00:53:45Z",
+      "title": "PP GPI Kawal Kasus Dugaan Doxxing Kader, Desak Trans TV Evaluasi Host Brownis Berinisial R.O",
+      "source": "KoranIndopos.com",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM3RQS3JkaHhXWUxBOUM3eDRGOTBjMEhmbUxhQ2w5bEs1MGlod3ZrWDJxTXc5MTRnalZDdDRoQi1RQTZVRUZuakJBTk5FWUdxRWVnYUlxQU5ZNEFWUnRJMlVfbHdJZ2RULUIwamtfaXRDNFVUR201TnBGMnZfb3lTRXFvTzZzbkM5SVh5cFg4ZmZ1OGhqbjZaVGNMX0pGYUV5M2JuVzNPNms4RTM2Zk96R2V0Rk1mM2pp?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-11-30T08:32:12.229528Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "9150d1773df1b19210d9645a",
+      "publishedAt": "2026-11-29T23:17:03Z",
+      "title": "Arsenal Vs Manchester City Berakhir 2-2, Keputusan VAR Dipersoalkan",
+      "source": "gadget.qoo10.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQThkdVRiRURVMVJ0eWdxWXRZN0NEaVpSOU9PZmpQcDYtMG03UWMxanVqUy1SdU13MnVUQ3VVdlpBUnpzQUxWZkl3cFFKRFBOdnN6OTRhV3NQMnFlLTFYNDVwX0xITU9UdUo2U1BrLU5EbVpoNUhDYnVlZ29xY09jRGlR?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-11-30T08:32:12.229528Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "f319b6d96f182dae4f6dfe6c",
+      "publishedAt": "2026-11-29T23:12:10Z",
+      "title": "Pemerintah Beri Bonus Nilai SKB CPNS 2026 Bagi Peserta Kopdes dengan TPK 120",
+      "source": "gadget.qoo10.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTGFEVE92cWhVNXlBc0ZLRWIzdFhCYzl4YUZVZ2ttTm5FMERYeXJTTE84RnBfeUNCTHBnWnJZcV80SGFXdnRnVlpTZHptdGFWZVVhWl9OdDRGRW11MUY2SmRsZVk3X1cySkVJbnFCNEFvVURHdzV6V1NaWFRWUEZOd05GbDAydWRE?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-11-30T08:32:12.229528Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "62401f7366b72413b14c7107",
+      "publishedAt": "2026-11-29T23:10:22Z",
+      "title": "Agensi Han Ji Min Bagikan Perkembangan Tindakan Hukum terhadap Unggahan Jahat dan Ancaman Online",
+      "source": "KoreanIndo",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc2tYOXVKeTh3b0tubXlFLTBLQXNmcE9ucXRSVDJwWmxhNlZoZkdWQ2JjZW50aHlNb3B6REdDR001ejdaUlJiTkxVb0FoUXpoaWQ4d0ctdUlYS0RHalY5dFZQbmF6NHlBWU1WNEo5d0FDMWppNVBDZmVpd0VQbHVKV094TkdEN3ZzTVNwbEdfcGZjSjZ5UzNRTnpTRVBTSV9IWmE0bVRqNkl3cHV3VDZKTWNHOGl0QVhJVldVRVhPRGVuNkdPZ0VjdFVmNA?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-11-30T08:32:12.229528Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "df5c63057b7044b10a96cb10",
+      "publishedAt": "2026-11-29T23:03:00Z",
+      "title": "Dudung Bantah Pencegahan 12 Warga Papua ke Vanuatu sebagai Pembungkaman Demokrasi",
+      "source": "Warta Ekonomi",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSnJWbE5lOHdIeUhoTURVWFduT2dwSmZiUmRveTlxZkJlQjZWNWI4d3VqRHdDTzl3b3haVktoMGtiVXI2VXZPRkRmOHZHd3hKT1I2ZmtUaHFkei1SLVdKOWhDM1lkS0lyM2hRcTZuMlZmT2RQUHJ0LU9QMXIybGR6LWU4LVBTVk16bmRxSkR4cGhNVHJKQ1RCdjU2emR0NFhySGN5MDFkMGNfSjZud01ZUTRXTEJrN2duREVv0gHAAUFVX3lxTE5uYTB6ejhUTmw0aFk3VWpwZW5ycTZkOGVRT2tiSnE2SEFtb1lfMFdCd3NMYlRqaGd4NkNrVnNoamt4cEtPZ3dnVnQxQkZTTWlmNVRnQW95ZGI5WDFoV1pLQk1sYTBYNEZpRE9aN3ljVThCTHBib2haVzdiQ25OYVhXbWk5VW9DcFdGQ2UtcTJ2VmdkY29MVjhiOWRIMWdHUThnTFdRREg0M3FpWTdob3g1UnhXbDZEYl9fTnZ5eFEyRw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-11-30T08:32:12.229528Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "c3078b7b651534094ea87c93",
+      "publishedAt": "2026-11-29T22:56:34Z",
+      "title": "Jay Idzes Tampil Solid Saat Sassuolo Menahan Napoli 0-0 di Serie A",
+      "source": "gadget.qoo10.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNTRGcnAxbTIxQm5nTXB1blpUZmJaVGM3S2tXVUhFdEppUFBLQUtvZ1g3YXVGUVVjSEhnbUdVVEFxcG1hU21EMUdsOU4zcnM5SmUzbGx4UnBsMVBvaWFJN2piSTRrMVQ3RENQNkp6TW8zSXJ2dDIxaUZxYXE0YncxdzduOFhHQzBJdFE?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-11-30T08:32:12.229528Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "1f88bf752f1340c831f3dae0",
+      "publishedAt": "2026-11-29T22:52:44Z",
+      "title": "Maresca Protes Wasit dan VAR Setelah Manchester City Ditahan Arsenal 2-2",
+      "source": "gadget.qoo10.co.id",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVmdMdG1CWkFINnZFeVJsdHNIT3VDQUJ5em14alJsem1yZGZpQUEtQ3lZRmNDRWpTZjVHVk0yZlNPb3cxbGJqVmV0ZG9HbWIyYVp3SWhkVVdsMmRmOTgxaWVtVHF2VUJtRlM1QmdrYXZHUlBGMDJDTXdsS01PWHhPdnJhUkw?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-11-30T08:32:12.229528Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "5146634ca0d1db4dbeeb0501",
+      "publishedAt": "2026-11-29T22:40:40Z",
+      "title": "5 Berita Tren Terpopuler, Polri Buka 750 Formasi CPNS hingga Serangan Myanmar",
+      "source": "gadget.qoo10.co.id",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcElPdVJoYzRSTlNYNENHMjUyWERXaFFzRlRGR3JUQk1rc01jNEtmcFBTMllxQXRIZFhCajMwUjdUZUdjRjRCUC1NdFRnUGhOMmNTdXJsZ3o4QkhkV1FRRnZHVF9lLWRrZWFxMDhIcDk0aU1Kb0dvZkZyRHBIcUd1TDZWLVpZUzNBc1NpdV81WVVON1JTSzJQa3dJajQ?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-11-30T08:32:12.229528Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "34c01b449ce546f590511d8b",
+      "publishedAt": "2026-11-29T21:28:48Z",
+      "title": "Koalisi Kawal RUU Masyarakat Adat Pembahasan di Baleg Harus Menjamin Substansi Hak Masyarakat Adat",
+      "source": "Kalbar Satu",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ2VYY1VfZi0yRXNnLVZLTGllb2ljNEVGWkU0b3pMTXh6eWJ0UjNYeXgtbzRVdEUwSjNQZzM2ZGVYMGtibzZ0Q3hJbnlwSk9rVU01clN4UnlaMGZQMEJ3ZmNyNHdVblhWU2JaYm1CUkNfeWxRcEdxZlhDbkNTX0pqSzROaEZIWTVMUUlfZ0ZOTmZKZDdQN2VjWnpORklnT0d1LURaSHVEUUNITkZ1andDQlc1bzlOMmlEVGhNRjBTOGdVczNDa1JpLU5jQzJXeUE?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-11-30T08:32:12.229528Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "b936feb5e04ed9582833d933",
+      "publishedAt": "2026-11-29T20:40:00Z",
+      "title": "Pencegahan 12 Anggota ULMWP ke Vanuatu Bukan Pembungkaman Demokrasi",
+      "source": "RRI.co.id",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRFYycjFOc3lZMFEwV1F6U0RYUlV6TldwZnV5OFFkVjA3WjY0ZlcxNzY0U3drTkVCdnM0eG5wSVdHLU1DbjU5NkVZYzkxM01rdndla2IxQkI4OVB0OVBKckVpbmRZRjliYXlFd0VUVk00RXVkU2F4RUJQMTFIc3JBaDFLNDBDbmlXQnlrdzkzb3ZTczdZRUlUS1JMY1ZaMy03djJFcg?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-11-30T08:32:12.229528Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "468a68e7f60913b87fac842f",
+      "publishedAt": "2026-11-29T18:56:38Z",
+      "title": "Polisi Tangkap Sejoli Asal Sragen Yang Buang Bayi di Teras Rumah RT Solo",
+      "source": "gadget.qoo10.co.id",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTGdZWDRjWk5GdlNSNTJ1enhJNFFDVzJQSmhldnN3aHVmZm5fa0dxcS1PUXZ0aERWdkNQUklRQ3FYYjQ0WHpNbklkQ04tc3g1ZTBOUDRKSW1kUHRiNnRmSFdpeTNjTlFibFFJb3ZsMjRxNWl0aTBVQ1lxdEdTbE5fSTdMQnpSYU1vZmtZMG1hTXFBdw?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-11-30T08:32:12.229528Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "ba878e860e5952a9b889ea9b",
+      "publishedAt": "2026-11-29T18:46:43Z",
+      "title": "Taichi Mori Lulusan UGM Yang Menemukan Rumah Kedua di Yogyakarta",
+      "source": "gadget.qoo10.co.id",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc2x4aXVvU1gxWHU0UDNJZElscjRWX20tUTl1dGowWEg5LVlWbUlCUXRSYVBTQnZMR2VLdkNqRnBJSVNpREM0ZFhYWUt0Q1o3QlppNnFTTWVFMkw0LVA3d3pDOGdyTHB0ajdIY0ZsTEVMWGNGNjNPc1lfTEhFR1BMbDM3VW1HQQ?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-11-30T08:32:12.229528Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "40b54a799760aa2c706cf6f2",
+      "publishedAt": "2026-11-29T18:42:40Z",
+      "title": "Wahyu Setiawan Lulus S1 UMJ, Raih Beasiswa S2 Pendidikan Jasmani",
+      "source": "gadget.qoo10.co.id",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSm90MjdJaDFMTjdpOThxMmVKZ2dKZmJ5X3VmWEhPV3pvN2ZVNm1hOFgwRGNRd2phM0laVGNjeTJZelRnMmdrcHhJU0tvaVVUY3NaXzd6NmpWdFNZdlBkYThLVzl5STFETGdCWXVjaFE0a3RXMWtrU0ZYMVU3Z1FFX1c2bkdsbkxpWmVYTUFuZ2ZuMHpveXc?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-11-30T08:32:12.229528Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "a40dbff2892661bb1ae6c3c2",
+      "publishedAt": "2026-11-29T18:27:30Z",
+      "title": "Polsek Cibinong Cek Tawuran Remaja, Belum Ada Laporan Korban Salah Sasaran",
+      "source": "gadget.qoo10.co.id",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS2kyMWNQUFdJWi1tTGdyNFA0bmVsRHdRQ0lpcWdQcWVrLVVFaHRrRXc3YmtqS1p1S25zYTB4Q0NERHF2c2ptRnFMdDNCWVlPVFM5NGtEelpleDFCV2NHQ1JodVlYaVU2ZElOQjVYM2RZTFo4YTA5RGFQUDdlclhfUmdUVjJ2cGhabHFpZWU4d2hmb3RqV3JR?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-11-30T08:32:12.229528Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "9e6ec1dd7e402ce8fb8ab84e",
       "publishedAt": "2026-11-29T17:58:29Z",
       "title": "Mahasiswa Turun ke Jalan, Raffi Naik ke Panggung: Sumpah Pemuda atau Panggung Pembungkaman?",
@@ -159,6 +596,75 @@
       "reviewNote": ""
     },
     {
+      "id": "3256d75021d4fe8ff99e8210",
+      "publishedAt": "2026-11-29T17:52:31Z",
+      "title": "Float Bawakan “Sementara” dan Serukan Masa Depan Indonesia Lebih Cerah",
+      "source": "gadget.qoo10.co.id",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV3NDYWVFYXpZaWJObzktYy05ZU9IM0JsZ0J1TlFPSDFCbThta0R5Y0tGNmtWSGozZFF0RWdueTNIRkxuSzV1c3E2OTNzcDhqRTM5QjJncC1CUUtCRWRwanB4Wkp0MXdMdGsyNXZUaWxEYjZZN2p3aFh3QTZtU2tQZlRJdFZsQmNBRHZVUnlVQlBmaWc?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-11-30T08:32:12.229528Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "d3b37f53b9069692305d5fa8",
+      "publishedAt": "2026-11-29T17:22:28Z",
+      "title": "Christine Hakim Jadi Pemeran Utama Film Casparina Garapan Reza Rahadian",
+      "source": "gadget.qoo10.co.id",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM0NZY202YUUyMkRCTzdva1ZMTFZCeHRBVnBSV19UQUVVS1NHVTlXZ0hIS3FjREdZdzdYLWhzekJoazhyYWpJMWNsZThoVldJa0ktWHV2bFE1NkR5aHpqZHExSEhWSWZ3ZVh6eUtuaVJJMW5KZjJGWDBxeHhOaVRrajJPMFY4YUlfcUVxUzExZXQ2ZTd5MGc?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-11-30T08:32:12.229528Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "658ae3d1abe4ac35cf5354b8",
+      "publishedAt": "2026-11-29T17:20:32Z",
+      "title": "Club Brugge Incar Tiga Poin di Kandang Standard Liege Demi Papan Atas",
+      "source": "gadget.qoo10.co.id",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRWhJMGJsMUxtc3MyVWlSd2t3cUhZU1E4OE9qeDFMcXlib1R6bTM0aDZqVnBJSzh2YV9yT1poOUpkbW1STHRHVE54alV6cTdMODA4Zmk1Ynl2UlgyeXFiOWNNUUF4b19OOGRSdUZPOWp5bXFwRlZFb0tSXzc0QmlZczMyYzVXQk1JMFF1NW4zYw?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-11-30T08:32:12.229528Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "93af480e201b72bba883078d",
       "publishedAt": "2026-11-29T16:21:46Z",
       "title": "DISKUSI BUKU PEMBUNGKAMAN SISTEMIK: Melampaui Keterbatasan Sumber, Membersamai Perempuan Penyintas",
@@ -177,6 +683,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-11-29T20:37:01.555629Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "2195e79474a800f1f7527f71",
+      "publishedAt": "2026-11-29T16:20:36Z",
+      "title": "Visinema Garap Kancil, Ryan Adriandhy Jadi Produser Kreatif",
+      "source": "gadget.qoo10.co.id",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOWdySDE4V0VXaFBGX3g3OHdwbkcwdGNGM1d5ci0yV0UwbjRqLWlucVVMRm9mNE9LYlhxQVQxUGtLZTZBN0xUY0dZMUNQNkNJVHNIVkdzLUJPTXJ0ekdnMnNTTEhQODF1MVBQcXNKT2JUZE5NMkZQYmpVbWZaZFJZM1dETERjcXEwYkNtNU1KMA?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-11-30T08:32:12.229528Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -706,6 +1235,29 @@
         "Kebebasan Berkumpul / Berserikat"
       ],
       "collectedAt": "2026-11-29T07:34:37.473494Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "c4dd6bdc65463620903412fd",
+      "publishedAt": "2026-11-29T00:18:00Z",
+      "title": "DPR RI: Pelajar Pelaku Perundungan Maut Bisa Dihukum",
+      "source": "katakini.com",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRkF3bUx0RkxPbnNpZXhub1RvaFltRFJqS01FX3BhazBuaTJPeDJrN1JUVmQwRGhVYThkX0MtSXpNNUUzam1pT2RDVFpaZ0dDQ0NISGRvZnBlenl1S1lEU1BQa19od05ZQVJvZlRlSHZBeVlNMm16WWJweFlUdnNIUEdSeWRmamoxZnVYek9MbnhGVTZV?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-11-30T08:32:12.229528Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
