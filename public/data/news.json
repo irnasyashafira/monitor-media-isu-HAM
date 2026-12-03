@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-02T02:45:37.322607Z",
-    "lastRunAt": "2026-12-02T02:45:37.322607Z",
+    "generatedAt": "2026-12-03T07:34:06.585676Z",
+    "lastRunAt": "2026-12-03T07:34:06.585676Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 32,
     "feedsFailed": 0,
-    "totalStored": 3695,
-    "totalPublished": 3695,
-    "newArticles": 40,
+    "totalStored": 3715,
+    "totalPublished": 3715,
+    "newArticles": 20,
     "warning": ""
   },
   "clusters": [
@@ -135,6 +135,351 @@
     }
   ],
   "articles": [
+    {
+      "id": "480bcad808b71524074c8d6f",
+      "publishedAt": "2026-12-03T07:02:51Z",
+      "title": "Makar: Antara Ancaman Negara dan Kebebasan Berpendapat",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ1drdUFENHZ0RTFqbThDSE1DcGRFdjJfRzROWVZyUlFncGozYjhXZzFQN3E1cjdoOEwzOW93RklZQWlkQ184ZzRVTzhzSkR1aVRuOExaTmdsTXh3MGZjb2REQnNhT21rczVQckk1R1FGZUszalh4cnM3cWk5TlgzRzYxOXV5X2ctajNJMWNZNE5FQjViVDZ5VTRra1RQSGcxbXRGRWM1clE3ai15TTZqR2tCMVVxOWU4eGcxRXFDQk0?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-03T07:34:06.585676Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "14e065515f49cc18090ac729",
+      "publishedAt": "2026-12-03T04:45:00Z",
+      "title": "Bentrokan Mahasiswa Papua di Kendari, Pakar Minta Aparat Kedepankan Pendekatan Persuasif",
+      "source": "Media Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcUNNcG1jSlhpNDQ0VHlrbzRQNXA0R2lhMmZsT0RGaHJoVTItVHpjSlVjT2FfMDFmYVdhMjRERkdsWGhZNXl4NGh6VFFSMWcxRmlwWG9KRXF5V2pwMGZGOFpTYWI0SXVvMDhPZ2ZubnVwREdhMWRuV1htakVSVEUyRzlwM1pjcDVfeXdSTUdoY2FsNnlmYWpYX25aOTN6eldpSnZYM2l2VVpXVkx0N1k1NTAzUW9nTTh2VzVFdmZMWkhveWtZaW1wSkNkVVcyWXZJb3RuU2dR?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-03T07:34:06.585676Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "f92d1ad8094641e0dd48bce1",
+      "publishedAt": "2026-12-03T02:37:00Z",
+      "title": "Bijak Bermedia Sosial agar Terhindar Dari Permasalahan Hukum",
+      "source": "RRI.co.id",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPanRRM0tSdkpnM0tyWXp4WDBnOElTU2JxSGVBWnJZcE45bVR4RWRyclBOTk1tUWZWN3AxZEJUU2pNSFFPenpWVDFIU2VoSkFJY0tSUWRtN2FNUmdJZ1J3OE5UUjFRR2xJTzMxM0dERjdUN0ZpdU01NkpUR1pwaUxVMUNrVFg4MUpZVXJxQ2lvSUpmb2I1WGlSWkZDejZiOXNoTm02dm9sVmVMMzdMYXBR?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-03T07:34:06.585676Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "71e5959f1f8b676afcaa6413",
+      "publishedAt": "2026-12-02T23:06:00Z",
+      "title": "FIAD Menanggapi Kekerasan terhadap Mahasiswa Papua dan Penetapan Tersangka Mahasiswa UGM",
+      "source": "Prohealth.id",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN213SDktcmdCcE1qS3dPVlViemZnUTMxT2RxS2FLUVI2ZFNJYUVyeFZySlgtVXNRa2tUanFvTXd2V1B2UkxzM0hRaHRSWGVVY1AtVFppcGVNZXhjaDVVS0o2bFZmOG1uTUJQUkpkOFlVOGNtRC1rcHNaOVdFaEVUa2dlbEs1NFBNck5md0ExUUVGYWhjcWdBaTdBUm9Qdjg2YU1tbkJsaWU2TndWT21j?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-03T07:34:06.585676Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "d38a973eaac2165a09804331",
+      "publishedAt": "2026-12-02T18:29:25Z",
+      "title": "Ketika Suara Rakyat Dianggap Ancaman Oleh Negara",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWVZuZDI5enM0QjAzTjU0UXVSMlR6dFE0WjBGSTNHUmlfaG93Rm5UYVpnUFFONVYtcUFLbmZINlpQZm9tMllLdEttRmhNMWdORV90YU5SczJzTEFQVzYzQWRnRHg2Q09LeWF3UFQzTFF3b1dJaUk3R2dhQ3ZFdk9xc2gxNGVIZVNLbDAyTEUwdTNsRmVSa1FROXp6bXRudTVrcWFsTGp0eHZZU2JXSzJYWno5VGpaU1NZb253bFN3Yk1kUllfMWpubG53?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-03T07:34:06.585676Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "43df02a765f4c2d4607ae59b",
+      "publishedAt": "2026-12-02T11:00:04Z",
+      "title": "Menelusuri Sejarah Aksi 212, Dari Kasus Penistaan Agama hingga Gerakan Massa Nasional",
+      "source": "Radar Batu",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxON1hEdGJVN2Z5SENsYWRjc3hSbjVOVlJPazV4bVlCSnlPbGFlSWNLVEV6cHZzNE80NEJXTnhzZ2hVTV83VFJrUGVNbk04R0JMeU9fbzRpc1lxc2JodUVSMk5PdmIzNEtuaVZqTXVqcEw3ZjF4UlVoc0JLNHpGS0x1RGVRUzFTTk40Y3RzdHVmRm1xdEdkWV9EMVdWSGRLSzNzMEF5OHpBTkNoN19QVk5ZQzU0UnJ6SWdLZS11aFIzcTc3aUJqZzVZWXpXV0V0WXFr0gHWAUFVX3lxTE83WFJhb3FBNjhkWEp3NjNCN0FCVmJ1MmhCSHVlOVhZM2JBb0dtU3ZteVdtVGhMSlVjX1J5R1R1NWNadjBlSFU0aGFoWVhQSC0xN2dyUEpjRTNrb0ltcHM4WHNWN0psaDdOYzl0VnBPMTdDR0JTX2pqaFExWkM3Rklkc3hsRy1rdVp1TGI0dVl4MmxpX2h4aEtDc0VZd1RUM1lXYi1weDdjSDAwbjZyNFNVR2FwQnNRQkw4UThSRkJWSGVYc1RHYzhHTUFObGc1TTIxZDJaOXc?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2026-12-03T07:34:06.585676Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "d569bf8fe957e6b23affafa8",
+      "publishedAt": "2026-12-02T10:09:15Z",
+      "title": "GAMKI Kecam Pembakaran Asrama Mahasiswa Papua di Kendari, Desak Investigasi Independen",
+      "source": "dailyklik.id",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNTB2MmhKWnlLTVdtNmdCX0FnVXlGQ2RkM3duWkU0YUZxUXZfWWlDT3hiTVBhY1d4VC1jaC1LVnU3N2QzSzF0cjNtNUw4ZEVuWUdmR2g2TFAyeW1EbER4VXNjMlpRaTY0SVlubEN3RUIyVmRabjQ3UnJVTlJsRE02eTY3ajhweXBWcDRWLURKTENHd2ZGdFFXUmJNcF9nWUtJVVJ1MXp6bV9SSUxtUzd6eEU0U3JERGR4Z3habGYtR3BVYjNt?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-03T07:34:06.585676Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "960e691fbb0c2be69247ae09",
+      "publishedAt": "2026-12-02T09:38:04Z",
+      "title": "Terkena Tembakan Saat Pembubaran Blokade di Jalan Hasanudin Timika, Seorang Warga Kritis",
+      "source": "Fajar Papua",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON2xMMTVwaFFaa0FvTEFvLUFMcHRJMzVGTXdFX0R5cTFRdWpvMzZlZFlqVGUwRXl4UmRPVHhjR1ZrMGNxSUQzWjRIU0xtVi1YRkUxa1Y4ZTNrSXh2eHVKSnQxcm1xLXV2ZTdFNGw1UXVqQWg2U2szNVVmYjFQQnJUS212VWNqbjRfSHdEMTQ4YmFNaVhGdkF3TlhaQlNSd0JxZjcyTWZjUTFheDFKMTk0alNnSTEybEhrZWIteFE3MA?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_berkumpul",
+      "subclusterIds": [
+        "kebebasan_berkumpul"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berkumpul / Berserikat"
+      ],
+      "collectedAt": "2026-12-03T07:34:06.585676Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "bfc43c33c6be113b4b242bdd",
+      "publishedAt": "2026-12-02T09:14:00Z",
+      "title": "Bakar Ban di Bea Cukai Dumai, Aksi Demo Soroti Dugaan Pembungkaman dan Barang Ilegal",
+      "source": "riaupembaruan.com",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUDlFdkpyRmNhS01IVGtDVm1tTnpEcDFHLUFQQUFuSTJSa09yX3FIWW1SLXNRcTRoTC1vQVo3ZzQ4bVkyXzY0RlVCUUFicVM0NjRucXZSSGVuRFFyZlQ4dERSdmM3THI5c3JyRWlDOXRHbTlrT3g2cVZfaEEwQkVaSFMxUWlHY0dnTzZ0bnlJX2g3VnQyVk1ONURmVjF2UElaMXc5SXNLMDJJUlYyNkFENnZvZGNkRXR1dlpSMG5B?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-03T07:34:06.585676Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "4990f897ea4dfda9d5244863",
+      "publishedAt": "2026-12-02T08:35:03Z",
+      "title": "Dodi Ilham Ingatkan Bahaya Konflik Politik: Jangan Menang dalam Politik, tetapi Kalah sebagai Bangsa",
+      "source": "Lampung Insider",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWXRCR24yc0JMWUx0Qm5iNWZrcU9LQUVaMFAySjlBU2xWZWp0NnduYVB0akdfQTE5TFNOdmlZY2hINU5uTm40bUZRYl8wcUllXzIzV19Na2ZEam9zQ0F6LWVheUNrRVFxdjRpVl94Z1g1dGhKMjlfakpfRDNCaFkxQVUyTVBVRHZDeUN4cHZNZUczaG8wZUNqOENGOWFRMGZsVGRjWXhKcWthb2hTcVFPU0pXNkEydVhGNE1YT3JHd0ZWdVR1RGhUNEJ1OThjbDFJcXRnV0R6Mk5VcXFCOHpNOXNDOG4wX3puNkZ6STkwM05hS1Yz?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-03T07:34:06.585676Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "11a0e9f8287ff2f48b0ebe12",
+      "publishedAt": "2026-12-02T07:49:00Z",
+      "title": "Kasus Dugaan Makar dan Kebebasan Berekspresi: Ujian bagi Negara Hukum Indonesia - kumparan.com",
+      "source": "kumparan",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdElVck85dWpWR3pGU211b3NWUm42bXh5TWxuZU91bFppX1h5RkR3VWhVeVh1Tmpjam5qckk1cGZqTncxR2FkR2xFNVZzaHIyTW1qcWxwZVdJU1piQUMzaXRpbWJkNUxtTFVQRjVLbWJ3NVZ4cnRzOFdUaktzVUJyUDNSRzdCQmtTXzBWaUpVdDNyUDVhaEoyTjdXTjNsdktHY2owbUZ3dE1GZGpINEMtWDVqbHBhcUlUNlJQXzI4LVkzUdIBygFBVV95cUxQcEtoQ25lMEZmWU5kaEZJZll1TEtYS2k5RHRlMUc5WjRncGxXZ2RvV3F0MTZ4TEVxaHBVQ1Z0eWVoNzZKN3NZNzYwaUV0ZjBiSGQ2MUE0VUtnako1WWJmbjdCeUVLZFhTOXJJbWhLeVhpeUZIXzZtUXByRHFGTzh3Z2IzMnhKMmlyTE5hNnZwMEF5bk93NDk2bE8zM081dEhnV2F5T1dCNVhwWUprY1FkRTUxZTlkbG1wZFRlckxLaTVXeE1OYXZIVUFB?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-03T07:34:06.585676Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "19be81a74ae21d9bb7dae195",
+      "publishedAt": "2026-12-02T07:23:00Z",
+      "title": "Terima Sp2hp Dari Ditreskrimsus Polda Riau, Laporan Dugaan Penistaan Agama Kristen Akan Ditindaklanjuti",
+      "source": "Mitra Mabes News",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRjg0R25OUmNIRHY2Rk1JQ0t4cV90cW9KZDBiYUlTcVlDdzNGcXBWQjVHU3lWN2N1djRJSWVJRWlSR2YtLVl4WWZLUlh2S3ZzQ2F1UTlNek13Ml9yMWQ2Q1V3YkNFZ0lWTnVSSDlkMGxoVzV3UmRDVzFfMlJva0lNWkVaY082M2c?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2026-12-03T07:34:06.585676Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "befcfb89ba1fa3b437cb3e7a",
+      "publishedAt": "2026-12-02T06:52:37Z",
+      "title": "Pemblokiran Saja Tak Cukup untuk Memberantas Judi Online",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSWVmeGJqTFZCMkRiSHE3dVNZczVGUjMzUGVuQUktclN4Q3FzNmN0WjRiRDV1YUp1bXF2azNmSzREY3RBdVRuc1lhQWtBOTFrelRnUzY4TF9JeDgwSnhBbUFrWDhpMXJQRDBPTHY1SDUzWkRZTlRldU9HSnhKOHhoYzBaTmZyNldNMFNxY1VoQldxeElnX1N5Q1dpbUNJTVNJQV9TbThHeDlNSXNVajV0aWp0R1FsakFfZFlpYy1TMmlSb2FNOWc?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-03T07:34:06.585676Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "41008023b55c389b9eec57fe",
+      "publishedAt": "2026-12-02T05:50:24Z",
+      "title": "Buku tentang Tokoh Revolusi Vietnam Berujung Bui, 5 Orang Dihukum hingga 6 Tahun Penjara",
+      "source": "Akurat.co",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQakk4U2tFR2Z5eW1pSm1yOEd1SFRKMnR2bUNUUzBWTk1ROVZMRTQ2d3M4ZWw1RlJXaWplRE96M1ZPdnprSV9HSmZoMktsUG94OXdtS3M1QzIwQTJlUExzcWhJUXBGVWRfV3l3bDVETTZ4V1RXRUl3cTdUMDdhMHR0cU1aQjZDUnhRVm1XZ2ZMRnVzUjU1Z1Jubjl6TmxkYVBocFhuZzBSOWZMUUlOemdBRDhCWVpqd2VjYlJJaGJvdw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-03T07:34:06.585676Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "b920988bd075cf6040b4df39",
+      "publishedAt": "2026-12-02T04:54:42Z",
+      "title": "Menko Polkam: Pencegahan Keberangkatan Anggota ULMWP ke Vanuatu Bukan Pembungkaman Demokrasi",
+      "source": "Koma.id",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZE9Ga1I4b0hOWXlUcTBzYUdMN1pJUFl3ZWRYYi0xVGJDZ0E0Q0RXUUFNeUFUZHJFSnBUdHluOUg1VFpPQUxxazJTYzdrcmFlZXExaTBPTmNJb3F2R2FTOUxaa3Nqd210N3hvakdObzZNQktjRVc0OGVkOUJ5UWJsb1dWT3MxdUd6bU5BNFEzNVJHT2ozX21oMll3bFBaMnZCMGNFd0lFc3lyR01C?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-03T07:34:06.585676Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
     {
       "id": "c38ecfe0399c26f33d361acd",
       "publishedAt": "2026-12-02T02:22:39Z",
@@ -2595,6 +2940,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-01T02:18:53.025155Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "bff38d16ddddc0af426304e5",
+      "publishedAt": "2026-11-29T08:00:00Z",
+      "title": "Dosen UMY Soroti Ancaman terhadap Demokrasi Indonesia akibat Pembatasan Informasi dan Kebebasan Berekspresi",
+      "source": "Gerbang Patriot",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR05GWDdqZHRNMmZVMjdOa0ZjbE9VSC1uQnl3YWdTYktiSElCQWQwWGNDZk9IcTY5d1FaNUFQZ2toV3NLczMyMjd5SmZHSWhldzg1dlRONGVRa1FYaUZYVC1icU5Ka1FpU1l2SEJUNklwNkdtdVotbHRJcWFfRnh2ZGJnNDJpWk5aaFlZRjIwN3RFam5ELTFSVUhyVzlQemxCLVEtS2hjbFZtRG16eVVpY3FjSXVQdHJfLVpHZzg5NzE1NDZvWXB5TFZ6WmRrbmhrYkowY2RuVXhYSmtGZEtz?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-03T07:34:06.585676Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -49736,6 +50104,29 @@
       "reviewNote": ""
     },
     {
+      "id": "69192ace84f6f610a8a27f67",
+      "publishedAt": "2026-09-21T07:00:00Z",
+      "title": "Warga Jember Laporkan Pria Mengaku Bertemu Allah Atas Penistaan Agama",
+      "source": "Limapagi",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IRFlkNi1hejVXSVpfT05tU1JqcERWYkpnQmt3MG41akR2azBjWm9ZU2V3RWhZdVd4d3hPRHU2aUl6RVBJd2Y5QUt0M3FsYVVyOHRIVU10RFFQNkFsQUEwRExfTmdUSmt6YlRVVzNoYkVYM2pR?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2026-12-03T07:34:06.585676Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "5d72f503f9cc037b7b1c582c",
       "publishedAt": "2026-09-21T07:00:00Z",
       "title": "Kehilangan HP Jelang Hari Resepsi, Warga Penambangan Tuban Berharap Dikembalikan",
@@ -71042,6 +71433,29 @@
       "reviewNote": ""
     },
     {
+      "id": "49849f57a2c68a4beddaed2c",
+      "publishedAt": "2026-08-13T07:00:00Z",
+      "title": "Diduga Lakukan Penistaan Agama Saat Acara Festival Musik di Ancol, 2 Orang Diamankan di Polres Jakut",
+      "source": "lampuhijau.co.id",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcXR2Tm53Vi10cGNQZTBJdGhWdjhjblpmVTlEc05yVnFLQlJvTWg2YUlCSUU2dXFyamJIbzhNUUoxZURLVHlKMDJVTGRhcFJJbVFRSnNPTGpmTEY2cjRaUmVDd2stVkVhODRhcWtmSUo0cXdHT1dIaV9tNkRlUkRvSnJJM19BT0pPbm94LXFISWhIU3BXbE96djdlYXFoSTlLWXBZMk1XeGxSaDdMQUhETGc5RVJEQXdoMHUzRGFDR3J0MnloTG1ZaTFhREdqdk1NZDdzTGZxQ3VnUFBMR2x2Q3NjWVQzdw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2026-12-03T07:34:06.585676Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "33c836d07bfb91d256c4b97a",
       "publishedAt": "2026-08-13T07:00:00Z",
       "title": "DPP BKPRMI Laporkan Dumas Dugaan Penistaan Agama Di Ancol Ke Mabes Polri",
@@ -74032,6 +74446,29 @@
       "reviewNote": ""
     },
     {
+      "id": "ff710809fcbd49ce148d3250",
+      "publishedAt": "2026-08-11T07:00:00Z",
+      "title": "Polisi kumpulkan barang bukti dugaan penistaan agama di festival musik",
+      "source": "ANTARA News Bengkulu",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTUNxSmlZY1hsem9GOUNKN3dxcGQ0d00zZWlOQzd0aUdzb3ZGSk5mYzhWV3hCTEJza2syZWhlZDNhV3IyUUdKMS12SV8ydEFBeHNjWUlGU21obWwyR3hmQTF3NU10bXRhR3JhMWltZlhHalNEekxWeURHenBia0ZoVDVoejVaT1hOOG5RYVZqZ2wyQWdrOUN4T1p2ZkE3MEEzYk8wRHVfSkRTLUFXWnpuR09OMEhtY0XSAbwBQVVfeXFMT2d0a1Z0eENBRkd3c3pDVlZ4VGZMaHg4WnhZVW94TFJuUUVVT0JsU2NNYVRFQ3VPY1otOHI0ODhvWEMyUjZaUUp5Vnh4ckM4RWxoUHNnczZROHFFX19GSnBWNEE3aU1WaXFCQnVkMkdEOFpnQXlRa3lKSmxVZlgxQVRheFY3amxBWWFNN0N0UGZ5b21ZTzhycnR3bXo4aUg1R09wRmQ1bHlwZkMtOGdIT0xVZFhwWUVqTFN6TTA?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2026-12-03T07:34:06.585676Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "d288f5624416f57cc6bcfa03",
       "publishedAt": "2026-08-11T07:00:00Z",
       "title": "Polisi Selidiki Video Viral Dugaan Penistaan Agama di Festival Musik",
@@ -76672,6 +77109,29 @@
         "Sensor Konten"
       ],
       "collectedAt": "2026-08-31T23:07:12.746081Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "98d37ab7c378923f103e1a34",
+      "publishedAt": "2026-07-14T07:00:00Z",
+      "title": "Dugaan Penistaan Agama, dr Anggi Aprilyani Dilaporkan ke Polda Metro Jaya",
+      "source": "rmolsumut.id",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY3JGYU10YU10cko3YlZtZ1BWbG56TzVlVy1UREZoVk1XUmxnRndfNUlTMXV2aWtWUXY0YzBjdDhRWGIxektRaUNGUU5FRzBPQTc4YjJwZGpIMVpWSXNfQmFqUGxHMl9nMjlPUFJPY1JkRjBGVFFEZ0x4Wkh0Vnh6MU9RbWxRR3phU3BibjI2Z1ExMkl4QnhuZA?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2026-12-03T07:34:06.585676Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
