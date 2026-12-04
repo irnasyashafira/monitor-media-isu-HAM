@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T07:58:37.536306Z",
-    "lastRunAt": "2026-12-04T07:58:37.536306Z",
+    "generatedAt": "2026-12-04T20:55:26.135434Z",
+    "lastRunAt": "2026-12-04T20:55:26.135434Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 3747,
-    "totalPublished": 3747,
-    "newArticles": 32,
+    "totalStored": 3757,
+    "totalPublished": 3757,
+    "newArticles": 10,
     "warning": ""
   },
   "clusters": [
@@ -136,6 +136,52 @@
   ],
   "articles": [
     {
+      "id": "ef289e3468fe267499e1c19e",
+      "publishedAt": "2026-12-04T11:30:00Z",
+      "title": "Kriminalisasi Kritik: Ketika Kebebasan Berekspresi Berhadapan dengan Hukum Halaman 1",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMnVjZkRJWVdtR01EM0ZjQ19aOERZNGdKNnNCUmUtX3RkTDd3anlWUHllX2NMUkZWaHNfSHlPNGpsYUN1Wms1Ukk3UkxoOUUybTM1WTVHZUw1ckdTWVhYTjNld3huOVNxNmVqell2akdQbU1MZ2Q2aTFLRmVlUl96YjFoeFBqTWtHVG1kZ3hfeTZVQUUwUTJscDBPMFZITTlERkRpX0F4M1FEc2Rxb2I2akg5U09TdHU1OEtTZTRzWWhwT3F6NG4weG41X2FBaHhDb2ktcU5oYWh5MVE?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-04T20:55:26.135434Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "dbd5c01cd3f100e20b70fe2b",
+      "publishedAt": "2026-12-04T10:48:52Z",
+      "title": "Menakar Masa Depan Kebebasan Berpendapat Pasca-Aksi 27 Agustus Halaman 1",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLTlkYjJLOTRBbmYtc3RpZFN0SDN3R2dtUU1mT2l0THAwYkRjbUF1cTNtOUpBYmxhclhJZXRvWk83UTEteGt0Z1VTdnFlMEctbFVMdEtDbUdqeUhMVVg2V3hmTXNDeXBvT19YUlYyZXpXam5QQ2JlN3pXWXFsZ19vbHl4UXJMQzV4Qmc2SWRRYWd3ZEExemN6NDNCUHp4enducUVsaS1xbTNaNW54eWVITmlqNWVuanZLN29JMnNRV3U3ZUE3NjJJ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-04T20:55:26.135434Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "e99933dedf0f3301862f0366",
       "publishedAt": "2026-12-04T07:37:27Z",
       "title": "Klarifikasi Project Multatuli soal Postingan Akun Anonim @Poconggaib",
@@ -200,6 +246,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-04T07:58:37.536306Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "d0b06184837d0d2aec4b1487",
+      "publishedAt": "2026-12-04T06:30:13Z",
+      "title": "Project Multatuli Klarifikasi soal Tuduhan Pasok Data Judi Online ke Akun Poconggaib",
+      "source": "Suara.com",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMFpJNmxmV2FUMERsNjlyLVhkSHVtdjgtcmpGdUw3dXZXaG9JZTNrdkNmdDZYYnlYeFV6VnpVTTRjVzRybFZYbGxORnVXWm1VUWlXb1JkNWR3ZENUT3BIYkp2X2F5VG9kMzhCdExKNTRDMEJMOGpnTHFvX1BqdzNPOURSaHhvVzJTeVdHWDF6UDN3enRIdVloQ0NJMEdjU21IZFlqMDFITk04d2xxZ19aaHNVMi1xNUx1QTlRWmJvM0NqSXBVMmpuStIByAFBVV95cUxOMFpJNmxmV2FUMERsNjlyLVhkSHVtdjgtcmpGdUw3dXZXaG9JZTNrdkNmdDZYYnlYeFV6VnpVTTRjVzRybFZYbGxORnVXWm1VUWlXb1JkNWR3ZENUT3BIYkp2X2F5VG9kMzhCdExKNTRDMEJMOGpnTHFvX1BqdzNPOURSaHhvVzJTeVdHWDF6UDN3enRIdVloQ0NJMEdjU21IZFlqMDFITk04d2xxZ19aaHNVMi1xNUx1QTlRWmJvM0NqSXBVMmpuSg?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-04T20:55:26.135434Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -320,6 +389,52 @@
       "reviewNote": ""
     },
     {
+      "id": "1b344e49369393671ed5f140",
+      "publishedAt": "2026-12-04T01:59:06Z",
+      "title": "Tolak Damai, 3 Fakta Penganiayaan Anggota DPRD Sumbawa",
+      "source": "USMTV Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ENGY1a1RtSWNDT2R1N0JibDNmRjV5OEhzcEx5RV9RMmFwX0dvUzlTWEYwRk11eWtabWlTNGFQWkpndU0xYkdyTEFzbFNrd3ZnSU8tZE5NVF8zY3pYNnNaWk9HODRIUlJtXzFlR2hqYVV4UEV2OXlaaU1R0gF6QVVfeXFMTUQ0ZjVrVG1JY0NPZHU3QmJsM2ZGNXk4SHNwTHlFX1EyYXBfR29TOVNYRjBGTXV5a1ptaVM0YVBaSmd1TTFiR3JMQXNsU2t3dmdJTy1kTk1UXzNjelg2c1paT0c4NEhSUm1fMWVHaGphVXhQRXY5eVppTVE?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-04T20:55:26.135434Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "e892e71b77a8f95a7ddb67eb",
+      "publishedAt": "2026-12-04T01:58:00Z",
+      "title": "Konflik Papua Jadi Peringatan, Bidnen Soroti Bahaya Citizen Journalism Tanpa Verifikasi",
+      "source": "CYBER88",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQXAtd2RZVW1mWUFXZ0N1WFZUd1YtcE1RakRKcGZtWmJocUxoWGlDX19sRmRzY3RDZ1VuUkNaaWJJWmFaaHZiX2NhTDZxRjg2RGJ1TXJORUF2LXdYcjBKRGJKQjIwa0ZHcTZPeU1jSzhoZ2FoeG85YXFzUDBoU3RfSE1ObFhFOWNBRWpJTVdqZndlc0hNR2NZd193ck1pWFdOQ25qTXRrWWk0Qk5VNWZ6bWNFLUllUzBWRkxtOVp1NWg0LUNEdERpaUZR?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-04T20:55:26.135434Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "aeba50e5472593d42839995f",
       "publishedAt": "2026-12-04T01:45:00Z",
       "title": "Dandim Dompu Ancam Bubarkan Paksa Blokade Jalan",
@@ -338,6 +453,29 @@
         "Kebebasan Berkumpul / Berserikat"
       ],
       "collectedAt": "2026-12-04T07:58:37.536306Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "10c047dcda3b8dbfbafa6ce0",
+      "publishedAt": "2026-12-03T23:29:22Z",
+      "title": "Penyerangan Asrama Mahasiswa Papua di Kendari, Koalisi Sipil Desak Kapolri Usut Pelaku dan Aktor Intelektual",
+      "source": "IniBalikpapan.Com",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOWdiQWpENUIteDBlWU15WE5wS3Ywc2lIQS1paXBSbmJBZ2VoZUdLNXo1dlZSZGFEc1d2YXBfVjQ3amhsZnJlN2JhSUpUeGxTMG42VVk1RUFqUFBkUWc4YlZ4VURLOGhLYTFJb3BXcjVYUFUyWFpCZ1FSbDZGbFlZcllNYUdXTEFyZW9QZkh5aW53NVpLWWhoZ0VXNjNxVVQxYlVfVGRQUkdZQjBwSTlUSjl1cE11UGlfcWFtRjdhQTNJQlZDSnlCcXFtNVVUOHgxOGRWSA?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-04T20:55:26.135434Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -453,6 +591,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-04T07:58:37.536306Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "8c1693b9827ac4973cf5b439",
+      "publishedAt": "2026-12-03T14:35:00Z",
+      "title": "YLBHI: Negara Tak Berwenang Membatasi Ekspresi Politik Warga Papua",
+      "source": "Media Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTE13bTJyczFrZ3BUODlBRXlkbXFGZDB5YTdQM2xWRjdQd2RZMG9fVlc5THFCbFFub2sxSGVpRE5Yb2dfMFNCYlZWWVlFdFhyTWNCU1gtQllXTV9ERHRaYThGRVRsLW9CdVZqaUNjeXh6Mkx6Y3R1bTQ4Zk1OWDFIWU40bGttbnFCbjRYa21kV2dRM2dQcWJCR2ZqOWdDM2t6LU53MkdJMjYwSlllbEFqTzRCZE5Say1P?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-04T20:55:26.135434Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -1171,6 +1332,29 @@
       "reviewNote": ""
     },
     {
+      "id": "535f8b7c599ecf187f6863f9",
+      "publishedAt": "2026-12-02T01:12:00Z",
+      "title": "Hentikan Kekerasan Terhadap Aksi Orang Papua: Kapolri Bertanggung Jawab dan Harus Menjamin Keselamatan Warga",
+      "source": "YLBHI",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOUllZHBRQzBaNld1UmViRDg2RE9XQVUwS25DRGRqSFF2VVdKOTJQNWhRa0dPZnhoVlplZm15RkFieXhwY1FHeUpiYTBMZXRMU1A1WDdKbEk4eU1PVTlrSEcwNUxjbmtvRVV2SWZrS2hkd0lxdEstUW9XMTAydVFfeFFnTWNNSnVQbW1ZTjBsS2J3cy10TEpQSlRMUGRCUVFxUHhtcDVQcTNIelNDU01Td3VlMlhWOWM5WU1zZk1YZm5HdUpmZ0JrOF85d3NQb0EwNWZsbHlXZkFocGd0UzJfb2dka1Q?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-04T20:55:26.135434Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "46a9a0d0a8be8b3dc7792935",
       "publishedAt": "2026-12-02T00:00:21Z",
       "title": "Aktris Arla Ailani tolak pakai AI dalam riset peran jurnalis",
@@ -1585,6 +1769,29 @@
       "reviewNote": ""
     },
     {
+      "id": "9a60d2c623ce64ef111bf5aa",
+      "publishedAt": "2026-12-01T08:10:00Z",
+      "title": "Kritik Karhutla Dibungkam, Demokrasi Membatasi Suara Rakyat? Halaman all",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ2wzSTUyeW5kY01jaUtnTFp4NE81ckppUVR4R183cTFTUUhMQjh5OFdJSloyN3pnV053cFhsa2E3aklOSnhseG00akdtMmVuNGd1enIwTVM3dTROTnJ1XzRralpNT1dEYmFFMTFWcjBUc2FtQjZuSEJvaXRxbnllcWJ2NzRzRHl3SWpMOHl0VEJwN2ZMM2w4RVhUY2R4YkZ6YldOLXIycjh5Unh5aHliRHlCc2c5LUIxSU9icTg0YUJROFE2b1ZLaEtNelotYjIzNHNkU3dB?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-04T20:55:26.135434Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "b38428e1471c8ac04abb6d7f",
       "publishedAt": "2026-12-01T08:10:00Z",
       "title": "Kritik Karhutla Dibungkam, Demokrasi Membatasi Suara Rakyat? Halaman 1",
@@ -1603,6 +1810,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-02T02:45:37.322607Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "bfff9ee306c30ec0b8f9678b",
+      "publishedAt": "2026-12-01T08:00:00Z",
+      "title": "Hentikan Kekerasan Rasial terhadap Bangsa Papua: Usut Tuntas Penyerangan Asrama Mahasiswa Papua di Kendari, Sulawesi Tenggara",
+      "source": "WALHI",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQX3pwQ3RNNkRKWXFIQWFobkJISEh0UjlCYXpVSVNnRzdqUVBmWUg2aVlPR0tKalZZLW5qRHVBazhRS0NQeTczd3FrRXVuV19NXzQwY0RUVnRmUnNCdnk0aXc4aF9va0w0YnZORzZYRGlEMHdIMjd0ck1QY3NOek8yWV80UnVULVBqM0hZLW9sTEdnMzNwVGs3Y0FHRlJuN0N2VERvMFAzeFFKbElpZWF4Vkc1ek9SZG1mTHZ6d21Kd2c2bHE2RS1HUzU1OHFrWUZTSjhXbW55REFrcmk1ejA4dw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-04T20:55:26.135434Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
