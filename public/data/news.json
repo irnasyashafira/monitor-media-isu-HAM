@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T07:55:14.118115Z",
-    "lastRunAt": "2026-12-05T07:55:14.118115Z",
+    "generatedAt": "2026-12-05T20:35:10.353175Z",
+    "lastRunAt": "2026-12-05T20:35:10.353175Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 3763,
-    "totalPublished": 3763,
-    "newArticles": 6,
+    "totalStored": 3775,
+    "totalPublished": 3775,
+    "newArticles": 12,
     "warning": ""
   },
   "clusters": [
@@ -136,6 +136,236 @@
   ],
   "articles": [
     {
+      "id": "7738264f4d181ac0bffa72cc",
+      "publishedAt": "2026-12-05T14:49:00Z",
+      "title": "Anggota DPR Dorong Percepat Pembahasan RUU KKS: Jangan Biarkan Hoaks Memecah Belah Masyarakat",
+      "source": "SINDOnews Nasional",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZjdPR1lubnp1Y3pTN3lqT0JhVTFVY1BrM0ZZME15RUQwbWN3QURVOHZpU204ZWZJd1hjTUp2bWZFR1dyREZQSUlleGR1NTZlOHh2TzE5T2dwV0JaNU5vNjc5cDY1TUpmY0xPRXdVRVFkV182SHNCWlJjMzlfdFZYOVl6OUxJZVBjbzdQcFdZWklWczUtUmtObEo5RHJoNmRwVGV2QXE4Vlhkb2J5Y0FZQlZpZVY3MDUxREpyNTNYWTlmdTUyOVRjWEFadzVLYlkyRGxxZklDVEZVUlI0Q1NUNktjNDlhanfSAeoBQVVfeXFMUDhxZTVCNUhWU2syMDZOUVo0TDdNTUxUdVp1alBFbFEwakVrSlZ5a0FPMUxYTVdzeEhZdHhpaG1xUUQ2S3JRejBaQjEySDl2WTd1clZGNHFoSnNEZmxMcnN2OUl4MDAtczZkOHNYUFE1M2ppUFYtWDNkdHZ5aHdWT3NJRE5EUnZtbzdRSXhSN0dMU01FS1VFSV93WjVEbnhxVnFWbjBHdGFqX3lEM016SWNFM2EtRHF0VlZZMy1jVkdUTjlHeVRsUU5ab3B6X2xvTEFocmdXUlAwWjRqMlFtY1p3aE9HU0FCTjln?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-05T20:35:10.353175Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "1e4c96be8368f7bccfb451cc",
+      "publishedAt": "2026-12-05T14:00:00Z",
+      "title": "Mahasiswa Hukum UNEJ Tekankan Etika Bisnis dalam Hubungan Kerja",
+      "source": "RRI.co.id",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRXF6a1pCTHljem8yRXJXeDRmd2NDYW5odGFNS3ZsWkV2Z2ZGdWQ0dXkxSGhVOFZtbVRMRWhlSnpxRnU2dlJMSWJCdHRBRF9HelM4ZWdfMnBsUzVlaVRtaFdzTG9OaTdyS0FoeTRnV2xjNl9YUWRMQVlTWnpoNXlmRVVNWTlYRU5lWXhrdTZBYVlsT1ZoUkQtbm5NR0otam9QdFNrMklmRTNzeVV2?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-05T20:35:10.353175Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "72d175424a066a8e31c11ca7",
+      "publishedAt": "2026-12-05T13:51:28Z",
+      "title": "Terus Kawal Prabowo, Gentara: Jangan Biarkan Polemik Politik Pecah Belah Bangsa",
+      "source": "Inilah Jogja",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU2ZaQ0FtSGhXVjVWRDFXQUdWdGJ1ejFuTmpQcnZ4NUwwMzBQTmVwazBRSnlOdGhFeW9vbFRyNVRCcDViZ2RnRGh0bmpMc05JRUE3RVNlNnNYT3JKd2ZDd0NubkZVVENfeEwzb1lkMm1FM0RBZEk4cDNoUnBORlFyMTJGN3JaWEE1LTkxYU9weVR0OUlJWWM5Z083dEg5eGVRdEtzddIBrAFBVV95cUxNS0U5UTJMNGJackIzcFcyRnhnQUxzaFhKWTNVekpZZk5Va1pVS1cxaGNIZHBLVVhZWV9zdk5KZS0taXVUNWZNRFpDRmVkR25ONzFiZnZra2tYX0ZiY2pRaGRMYlFrS3RIaEFQQnNNRnZ3Ry02djhnTmFzbVZrYW1lWWwtbzc2TllpUVRhRGQ3dUlSRGF3TnFQRFM5eTRDQnhieUEyd0VRejRlOXVw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-05T20:35:10.353175Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "a597e23d4b3e22754c934dcc",
+      "publishedAt": "2026-12-05T13:39:28Z",
+      "title": "Empat Media di Papua Tengah Diserang DDoS Secara Beruntun: Ada Upaya Pembungkaman Ruang Digital Media Pers?",
+      "source": "sasagupapua.com",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY2FHUlhpRHhwZnJxNDc1d2hFNVlRWTh4LVlnS0plSkpJRDJDT0NHNnZ1ZktiX05UaDAzcVdLTlk1V1MxcTNWTnBINDQ3Mk14V2dKeUcxNzdGVUxObGNmbGRjcS1TV29iWm9ZTXBETUJab1BfdXR6NDZLM3ZwNjluOGswM0YtS1VITmhHckJmQWZ0VFExX2hmVkRVemdEZjduQjVUSjh3LWFGXzFNXzBsZlp0ekZ3bjVTaXJkSVgwMG9aYkJla1FVR0p30gHPAUFVX3lxTFBVT21ZUGlQSUxpYXhBWUhQSEEyZTh6NmFHVUROZW52UE5SbC03MndFaTc2VnYxSXhLOXpFYWN6MEhOdE9EVXhodmI4U05uY0FMUFQxeGlvSEYxWUpvQ3pvWFhBQkNFS2xnM0ExSkpRR0RrOEtuUE10bldsWDZxeVVRTU1ES2xjV1pGal9RdUlTSGZqYS12ajlqWGpVdDVYMnFDMjM0NVBkcUc2MFV4UEpvbzRPLUJiMTRSd1l0LVRfNDRSN1JhU1dqR0VSSmlTWQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-05T20:35:10.353175Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "3c1fc442eb1184a4d7ae3872",
+      "publishedAt": "2026-12-05T12:30:09Z",
+      "title": "Bareskrim Polri Limpahkan Kasus Penistaan Agama oleh Roy Suryo ke Polda Metro",
+      "source": "Tribratanews",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMWlrRlNhNGJYcGdnWk00NzZ0LXVieU9GS1FzUEo2eUlDTVJhN0pjOGVNZ2pPcDBwLXlwaDZ2MGpIS1NfVmRldlVCZTB5UFRZbUFFS09RS3NLUjRleW5wbFhUb19xZG0yeXEzQjhnaVp0SXhTNmp1bXN2YU8ya2JnaEFoc2U2dTNSeHlqemw0YXVxSFdJVUR6eUxVUE1YMWJEUmlNS2Y5RmR0elNqYUlQdlVqU1Ita1EyV2c?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2026-12-05T20:35:10.353175Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "0a71f67ab6ae1acf5c04e72b",
+      "publishedAt": "2026-12-05T12:20:13Z",
+      "title": "Rokhmin Dahuri Ajak Mahasiswa Perkuat Peran dalam Menjaga Kualitas Demokrasi",
+      "source": "Sudutpandang.id",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUU5mbWJ6Vk9WVTdNN29tMHRPX3FNLWJjZzBQM25WYTlQc1BUaDRqdVJCdGdSV3hsdFBNZUVodlBRWHZZbnBsZjVKT1JHRmxPVXl3UU95VktrMkZuRXJFRmFyWTdoU1RUMGtoUVFnMGJXVEdDeXVaaHpTa0ljUTJKYVZaek04M256V1VTckVkbUIybUZLV1BBREd1azQyTFJNZkE4?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-05T20:35:10.353175Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "1f6317ac512b7677e699b354",
+      "publishedAt": "2026-12-05T12:08:38Z",
+      "title": "Komisi I DPR Oleh Soleh: Hoaks Picu Kerusuhan Papua, RUU KKS Semakin Mendesak",
+      "source": "SumselPost",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdk4tcjhRcmRjZFo0N2hxQ1ZCQWsxQy1YVVB5d1M3T0dGV29HcjQzdWFpSjRkSnJ4dkRsa2QwR0xoc2N1dXNXZjlldW4xTHR2VTZudGw3T2JRaXd1c28yTS1GdUdDeVdYWmtpYlBTbVcwdG5BdEdmYk9Cb1RqSDVVQndUeV9DLU0xWEE3am9XaGdOOEVHY2VUR2s4dFRyY1lrRGxr?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-05T20:35:10.353175Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "2acba540468a6cdcd6e3855a",
+      "publishedAt": "2026-12-05T10:30:01Z",
+      "title": "Polisi Gerebek Warnet Diduga Jadi Lokasi Judol, 26 Orang Diamankan",
+      "source": "MetroTVNews.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSF9mdlgtV1YzNjRnbk8xb2xnQU9JanRqUjAyZGhRZExiZ2E3Um5KeDBmZnRvUzVPNkVyQUFLZVZPaUNtWWZmMmQ5c0hSX3hxVW5iUTJuOTFONWwtYjBKQ0Q2YUNYcmNyNmlHNEFmdndaNFV0M05sZ3hJaDl0NkMyMWtzT0dFQTdSdHdZY2tXX3YtNkpYZDRSU1c1MWd0TGRXbFBldXRDUWE5Yjg?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-12-05T20:35:10.353175Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "f07a021facc0fb7f378d6276",
+      "publishedAt": "2026-12-05T09:41:28Z",
+      "title": "Peristiwa Kendari, Polisi, dan Ormas",
+      "source": "ODIYAIWUU",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjUVo2eE5tU3BpbFY3aHptYjJ6b2hrUDk2UnpwaTNvR3RpdjFPaUhwVWtFRG01QmNaenl4cnEydXJhclQtUE9YS2NUUDZOSTE3Z3E2UGlZUC05c2llYXRzODdOc2VxRW9LUU1kSURR?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-05T20:35:10.353175Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "1b9f340c2c9783eb562445ca",
+      "publishedAt": "2026-12-05T08:16:00Z",
+      "title": "Hoaks Papua Menyebar di Threads dan X, Mana Tanggung Jawab Platform?",
+      "source": "Bacaini.id",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUkpOZ3AzVlJsLWVubTB5aHVBc0NWMDBpeGIxY3FkYVZIMVFvd0p1WkdyXzdPR29YX3FjN3lvRU9pV05FTVpSb25GeDZ5eGRZdFZ3WUE3WGVqOVlOanhSMWdRSWltd1hIWjUxV29HdjhNd2FOSXd0OHR0emlpT3I0T3pyOEJjal9RNm4zc0padw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-05T20:35:10.353175Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "0b9d75c84d91349980918504",
       "publishedAt": "2026-12-05T06:48:22Z",
       "title": "Komisi I Oleh Soleh: Hoaks Picu Kerusuhan Papua, RUU KKS Semakin Mendesak",
@@ -223,6 +453,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-05T07:55:14.118115Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "39eb4311a5baa31d9260a989",
+      "publishedAt": "2026-12-05T02:33:29Z",
+      "title": "Update Dua Tersangka Hoaks Kerusuhan Papua Ditangkap, Komisi I DPR Desak Proses Hukum Tegas dan Adil demi Menjaga Keadilan serta Cegah Konflik Meluas! - Klik Anggaran",
+      "source": "Klik Anggaran",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQMEY3LVBzNmhMbHBhYmxnVFQ3eldJV0tUNTZpMld6YkFZQV9mY0RaU3NsdlBKZHNPNzdVMnEyRGx0NnQ5bW5NUzNnVklWakVoOXB1cnlNdTFtb2ZMazBOTjlzeEVCelotZzZkNVVDeVYybkYwcThVZElWM0wwYWlYald2WktHMGNEb3pLOVZhWmVTSVV4cEM3NndKbTROUldSa0Y3T1RLZldFUlJNRV8xbDBWNXZWSktTc2hCUWVXOVZXM3ZlcGUxaGpnUkJTNFdZeDJqeHA1dTZSRThiVzBqTHltUWZuUVNjRll5NVNiLTdSV0g3cmFHSElSdE4wLUlWWjFQN0thSjlneXMtbHloZF93Ri1fZXoxdDBhcHZod21mQUs1OHfSAasCQVVfeXFMTS1sSVBOanFTaEZ1aU5PX2k3azF1Q2dxaDRfQm9ZMVpOaTNmQjhxcFJuWUF4V1JvRkEtNi11aWlFY2QtSTc2YlNWRC1hSjhnTE9XNkM1UkhES2RjV1h0S2xpaXl3R0U0NmpqR0xEVjJrQ2R5Yy1vT2lSdnVwWjhyVUxOVlpncURnRFd2R0FlZEktMDd2Y1ZPeWlxUjV5Slk3ajNVUFR6ZE1YeW5xRGNCUTFKUjB6QnI3cWdVTWR2b21oR3ZmZ210YlhlTG1xVGVKeUtmX2p2MEVHTUhVNVE0dnFxTVB1VEFicV9hMjJtY0pnQXllckxka2RmR1NqcUMzd19zZGtHSS1FVVpaYzJFdHRPOEJVYXhtWGQ5VUs5eXYzMGEyRFNtTVlCZmM?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "kriminalisasi_narasi",
+      "subclusterIds": [
+        "kriminalisasi_narasi"
+      ],
+      "matchedQueries": [
+        "Kriminalisasi Narasi & Pelabelan"
+      ],
+      "collectedAt": "2026-12-05T20:35:10.353175Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -522,6 +775,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-04T07:58:37.536306Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "0ec6bf4edf548934e878a40f",
+      "publishedAt": "2026-12-04T03:28:00Z",
+      "title": "Duka Mendalam Kekerasan di Papua, PNPS GMKI: Perdamaian Sejati Tidak Lahir dari Pembungkaman",
+      "source": "realita.co",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMkNtYWt0eWM2TnhtYjY0dGhPdmxuOTNtYnktdVhyWkhFY3dlUU4wVXJMcDI0YVg5OVc2WG8zZDZROURIaV9GZ0VaN3JQUUIwTlR3YlVFZ3BMTUFXWlZSVlBNTmlVNXl6MDJfOEZGQ1J2THRzSGxXMVI1dXFJRDB3Y2s0N0JfOFJtelRST19Iem1FWmd6LTJ4TXRMcXM3SnZoZ3lnM1NZbE1QWUNXcUJoamR6Z1lDNm9uWGdMLdIBwgFBVV95cUxOZ2hiVzVDZUdwN0FibDNPSnpFT3NkZFBETmNXNHVMRUpQWUNXcWFCb2pDZk1lMTVxSkFSWm9pNWlVQTZtTmFhQjlORERoMnJtQUl3RXpQdkJLRnBpbkxvUUw4bzJObjhDbldCV05hN0YxcERmY3FTel9TYUJQcTZvcndmbFVkTVBCX3pNbVBYLVBCYmM0ZERSa0dLbWVTRHJKT21pelRfMXExR3lOazhvYnV5eko0YlJtWFZEaGNjd0xMZw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-05T20:35:10.353175Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
