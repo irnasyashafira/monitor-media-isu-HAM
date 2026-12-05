@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T20:55:26.135434Z",
-    "lastRunAt": "2026-12-04T20:55:26.135434Z",
+    "generatedAt": "2026-12-05T07:55:14.118115Z",
+    "lastRunAt": "2026-12-05T07:55:14.118115Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 3757,
-    "totalPublished": 3757,
-    "newArticles": 10,
+    "totalStored": 3763,
+    "totalPublished": 3763,
+    "newArticles": 6,
     "warning": ""
   },
   "clusters": [
@@ -135,6 +135,144 @@
     }
   ],
   "articles": [
+    {
+      "id": "0b9d75c84d91349980918504",
+      "publishedAt": "2026-12-05T06:48:22Z",
+      "title": "Komisi I Oleh Soleh: Hoaks Picu Kerusuhan Papua, RUU KKS Semakin Mendesak",
+      "source": "FPKB DPR RI",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcVJsLVdmNHhrR3pjcTNXS1MxcVVXcERPaTgwRFZxRmJuQVY4djVsT2RWcUpFUzBIVWFrSWhfNm15c1J4WUhuX2F2RV80Nkw2bG1rekVIRmVVOEhKQnB4Z0JDNllndS1ZRk1uV21kLTh5T09VMUtfdUxQaDNvOXdiSFI3OEFCNko1c2MtdkNobWVFWFljcGtwNmEyZzE0RnNzcC04MWpVVWhTM1BER0E?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-05T07:55:14.118115Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "ca9c95954829ba9ee01738b3",
+      "publishedAt": "2026-12-05T06:40:18Z",
+      "title": "Pemimpin ULMWP: Bangun Persatuan dan Gugat Negara!",
+      "source": "Suara Papua",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQnZZSzB3dk1mUktrMG1KODRDVmtESU02dktLT204eXZRc0F1UGFzbm1sT0JYNVRxTFpIVlhGejFsaU9vc1ROYmxLLUIzSngxaHVsMHBqLUhmbUM2THd1YUFZaXZlZUptNXg2ZEhJeTcxZkJrbGY1UkZCRExyMWU0VEVMQUZDbi1RbFV5RkxUNDlxdw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-05T07:55:14.118115Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "cab3f4a3deb5105414ed0e84",
+      "publishedAt": "2026-12-05T05:34:13Z",
+      "title": "Perkuat Hak Warga di Ruang Sipil, BRIN Luncurkan Model Keadilan Epistemik",
+      "source": "Badan Riset dan Inovasi Nasional",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNHY4c1ExQnVMeWRHamx0UlRITFZDZW1ZZWdnYmRMUm0tRkFURFIwbmNjWGg5V1VzVEtLeGJNeVo0bHIyU1QtSzdfTG1HVHB6ZmNIQXpqcVdtUmVWYUlTNENMeGFaamdHTEZ3YkZLRFNzT3FSSFJlX1U4ZjNfajY3azUwYmJ2X2UxX1FleEJjNElrRnRUVURPWjdZVUhMd01BZ3Q3OFNn?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-05T07:55:14.118115Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "c0a509e2ce5a62383a195229",
+      "publishedAt": "2026-12-05T04:40:00Z",
+      "title": "Rekayasa Narasi Ekonomi: Prabowo Dituding Membungkam Suara Peternak",
+      "source": "Head Topics",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOWF2X0FmYnBTZnNfTmgzWTNzb1ZjTkF6S1U0NlV0N09Na2E1X3c1NWlNN010NFg2bWlMS09zWVI4SlN3YVNxM1JtajhrZDR6V1AwUzFuWE50eGtyTF9LR0diblJhYVQ4OFkzeGVhMHRERUMxbnFNYzdhRHJpV3F5YllOaGxvaFVFNmwyNkh4ZlZoZ29SblNNSmhrMHREZw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-05T07:55:14.118115Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "612fe19db92af4d16721e60c",
+      "publishedAt": "2026-12-05T02:26:56Z",
+      "title": "Prabowo: Warga sudah susah ekonomi, rentan dibungkam",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHdXFoN25QMU82MVl6YUNXUXBta21wMVhQVm52NWxRNWdsbnBnTnR4OUVINE5fMEpGWFlSR3FFcE9NSWZvV2VsVmxmS0xYcnViUVNsZ19JTW12ZHE4Y1NLZC1n0gFnQVVfeXFMT29JMlRBT3ppd01OdTE2TzNuaVNpMEVzSzcwZGJxSWMyR1pqU3JwTDhGWHFVTUxSTTNLaWtuQ3licnU1OGVvZHJ1azVaRjVSX2s2cVRMODZxNGhSWVhXNS1vaEF0bXMxTQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-05T07:55:14.118115Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "9ed94d6f4d5254d54eea3d1b",
+      "publishedAt": "2026-12-04T16:40:49Z",
+      "title": "Kritik Karhutla Dibungkam, Demokrasi Membatasi Suara Rakyat?",
+      "source": "Mediasulsel.com",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZGpTby14S2U3VExJTVZVMWhTblVFaFhXRUdnVm9ZaTNvQUtQMDQ2X3lXdE9JTDR3dWlVcmo4SlJoRk56dGpOOFRqZURZY0tkWTl2YXFnN3Q5TmtITmN4dndDUVU1THh1ZnMwMkc1R0MzdExsbFVZeXlrX3JPYXRJa0JwaGZIN1NGaU8tRHNISHk?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-05T07:55:14.118115Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
     {
       "id": "ef289e3468fe267499e1c19e",
       "publishedAt": "2026-12-04T11:30:00Z",
