@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T20:35:10.353175Z",
-    "lastRunAt": "2026-12-05T20:35:10.353175Z",
+    "generatedAt": "2026-12-06T07:41:12.477627Z",
+    "lastRunAt": "2026-12-06T07:41:12.477627Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 3775,
-    "totalPublished": 3775,
-    "newArticles": 12,
+    "totalStored": 3785,
+    "totalPublished": 3785,
+    "newArticles": 10,
     "warning": ""
   },
   "clusters": [
@@ -135,6 +135,167 @@
     }
   ],
   "articles": [
+    {
+      "id": "037f28a4e94e6e891036df26",
+      "publishedAt": "2026-12-06T07:35:11Z",
+      "title": "Edukasi Interaktif Ham Melalui Fun Game Dan Penyusunan Peta Aspirasi",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeVlOaUU4Rzg2dTdDdkZuZUVkTFVHVG9pN2V2WEVvOWRpRTdPVHNRRkRucTVsQzVMTU9WTEQ2UkxaQUhhaThWb2dNMWFrcGtKT0ZCZS0zWTExUDhqTTlEekV3Wjh2ZU9jZGVzX3FBU2NkR25KV19vbURPV0xFQkRqcTEyY2wzXzBPVE0xaUMyOFBpVmVlWEkzUVlqWU1DVVN1bU5GRHhRYXpCVGFVdWIzOWhueUs2SHBDYW9yZ0hZS0loVmRGS2pLU0tuVQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-06T07:41:12.477627Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "1e3a87cf7e9c57574ea5a1b8",
+      "publishedAt": "2026-12-06T05:02:00Z",
+      "title": "Komisi I Oleh Soleh: Hoaks Picu Kerusuhan Papua, RUU KKS Semakin Mendesak",
+      "source": "Radarbangsa.com",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLUxjbzd3QVZmUDBsQV9hTWpJVktSOVJUaktvZmVJSzdhNG5YWExHUEdPQXNSZzcxOXlYcWxsQ3o0N2dGZ3V3anVSVExKbk81ZktEM3I1TlJCSTFrZ3ZxSWVkYVlORW03SUp5elhqUk05dUdDNGFRX3pvX054dHFLZTBVbm8tQ3ZkS192YVRHZHBKeTNQNmZKb1JoS3Y2MTRwRkhPdTBjbFNYZ2Q3UWFZ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-06T07:41:12.477627Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "541b478a51125c407e7aac91",
+      "publishedAt": "2026-12-06T03:10:08Z",
+      "title": "GENTARA: Kawal Kepemimpinan Presiden Prabowo",
+      "source": "DetikNews.ID",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS3JlTDNKdDI2Z2pYT3VIUzZjbzRGeUpXSXRlbnhONTlKMEx0TFBOTXVTR2RKbkRGZDVuN1dTaEZvQXN6TXB1V2RLb09tencwbFVmdG43VVVFZl9LSDM4YnA5Q3ZWZzlmLW4yMUtsUS1jcWk0RWh4N1ZnanFuSmgtWEQ4VHR2TjQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-06T07:41:12.477627Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "92eee01500586570d873f01c",
+      "publishedAt": "2026-12-06T01:53:49Z",
+      "title": "Ribuan Warga Italia Pro-Palestina Tolak UU Antisemitisme",
+      "source": "suaraislam.id",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQVBtRXV5NWE5S0dpNFB5LUVfUkZyNlBvbzVOZFJXWk1PS29ZR0M5dTBleGI0U08zcTBwNC12Mzk2ajI3Sld2cC0wSVcwanN4RG10WERCbkI0RnFGUDRGRFlZcGtxQzhYSVUtX3BnUHhldXg1OURES1JveGNGemxoTzRuQmQtUQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-06T07:41:12.477627Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "3fbb813814eaa14fa07fb57d",
+      "publishedAt": "2026-12-06T00:47:00Z",
+      "title": "50 Persen Konten Medsos RI Disebut Dikuasai Buzzer dan Bot, Prof Henri Subiakto Bongkar Ilusi Opini Publik, Desak Regulasi Platform Digital Indonesia! - Klik Anggaran",
+      "source": "Klik Anggaran",
+      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPWDZGcU02Q0RhTUxyUUJKenFpaE4zZXhDcHBNOXRJbVU5ZDkzQVdCSnloNWNZdGFiX0JsQlEweUNyZVZCcS00TWljc2stdjh4b1NTZHRUNFlIdEsxUXJUcUNhQldZdjBfSGNFdHUxVjd6WERIbW9uQ0Z3TDZCczNldXMzbml0cUVEQ2pCc2pFc3JKaWU5U21TczdueUVMLWJqV1J2UnB1Rnl5NEZhTVZzeW9VN3J6YnFtbmpNa2kwTEVjdkF0OUVfdEdlLTloUFNsYVJnM0pubXlEaEdtRGU1U09vWWdCY1VSMDFwS2lCa3dwelFaNkNNcGw2Wkdfa2NkOV9uVlZLN3NTSXVwNTFlaEVWTjJkUXpJTEV3UDRENHg0UGpzbWdr0gGnAkFVX3lxTE9YNkZxTTZDRGFNTHJRQkp6cWloTjNleENwcE05dEltVTlkOTNBV0JKeWg1Y1l0YWJfQmxCUTB5Q3JlVkJxLTRNaWNzay12OHhvU1NkdFQ0WUh0SzFRclRxQ2FCV1l2MF9IY0V0dTFWN3pYREhtb25DRndMNkJzM2V1czNuaXRxRURDakJzakVzckppZTlTbVNzN255RUwtYmpXUnZScHVGeXk0RmFNVnN5b1U3cnpicW1uak1raTBMRWN2QXQ5RV90R2UtOWhQU2xhUmczSm5teURoR21EZTVTT29ZZ0JjVVIwMXBLaUJrd3B6UVo2Q01wbDZaR19rY2Q5X25WVks3c1NJdXA1MWVoRVZOMmRReklMRXdQNEQ0eDRQanNtZ2s?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "operasi_informasi",
+      "subclusterIds": [
+        "operasi_informasi"
+      ],
+      "matchedQueries": [
+        "Operasi Informasi (Propaganda Komputasional)"
+      ],
+      "collectedAt": "2026-12-06T07:41:12.477627Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "6c376d1aad7c221dd260e3b4",
+      "publishedAt": "2026-12-06T00:40:34Z",
+      "title": "Hukum yang Demokrasi",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ1dCTTlPYjBIWTQ4R2o4WmhCcnhianpjMlVTdnRQektrUmFRSmpFMEZDemxaZEZNdjdpZFdyY1VEbEdWaUI3WVhQY1h0VllYQWM1dG93NUNEeC1xTm55bFNoT2E3UFVqU1BXdFJHTzJTeGw0YVRyS1Z1WjFST1dtWDV0TXdyWHpiYml5a29lNWlDdw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-06T07:41:12.477627Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "3cc749678ae86adfcd7e053e",
+      "publishedAt": "2026-12-05T21:15:16Z",
+      "title": "Daftar 15 Negara dengan Sensor Internet Paling Ketat, Korea Utara Teratas",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tcFdWeE5zXzJKY3dxQTc4U25nY3k5NG1RRWRDQlViVnVlZkowZUhLLU1Wd2wzZVlxcHg1bmVZOFZJM3VZU1d3R0k2NTFlM1psMHRQak1WdXBjcXQ0NDRFZXRUcG1hUQ?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-06T07:41:12.477627Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
     {
       "id": "7738264f4d181ac0bffa72cc",
       "publishedAt": "2026-12-05T14:49:00Z",
@@ -550,6 +711,29 @@
       "reviewNote": ""
     },
     {
+      "id": "eac725831c41ccf34a0698a9",
+      "publishedAt": "2026-12-04T10:48:52Z",
+      "title": "Menakar Masa Depan Kebebasan Berpendapat Pasca-Aksi 27 Agustus Halaman all",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaDlHV0FRcG9tQldMWDJ3d2NDMmdqclNCeXVEWnRXS2s1Nk84OWJIQWlQWHNyamwxTDkyQ0ZHMzJmdXVMMGtfZlQ4NDFpT0RvTF9GazZKM1VKSjNGaVF3UkZWWnlVTmRMamZEcE14UG8zbllRZXBKZ1FWclAwRzRjeGp0cjF2Tnc4Wk1WcW9sLTJORzhlQ2IzaFFsaE41b0s4Sk9tZWJtektIa1lQdjdhcm9TaWxhMmJKZm9kYy1pMTUxbHBJcjhDekZqOUxIZjNOVGxN?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-06T07:41:12.477627Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "dbd5c01cd3f100e20b70fe2b",
       "publishedAt": "2026-12-04T10:48:52Z",
       "title": "Menakar Masa Depan Kebebasan Berpendapat Pasca-Aksi 27 Agustus Halaman 1",
@@ -867,6 +1051,29 @@
         "Kebebasan Berkumpul / Berserikat"
       ],
       "collectedAt": "2026-12-04T07:58:37.536306Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "bd126f925df568e2d6a247f9",
+      "publishedAt": "2026-12-04T01:06:27Z",
+      "title": "Makar Harus Ditindak, Kritik Jangan Dibungkam Halaman all",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUER0MEdrc1htWW5BYTJ6VGpxOU11STV2aTVYU0w3Y25DblhRSkt1bVcxZ2FoX0Q2ZWh2aER5ZnZNU1NpNkQwSWhQeVNNWmhwZUVJTHJjTExWclllcmN1aHNVeW4tQ3pxS2kwdnRLUGZ2STVjSE9pUmtDVnRPUy01elVkUGdOcEx2NDhQSjBFcDd1RExzeGZVS1pLUHZ5SVNXdFFEOEJaeUtiNkxkaGVhQnQ1MkVscF8tZnlr?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-06T07:41:12.477627Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -35441,6 +35648,29 @@
         "Kebebasan Beragama / Berkeyakinan (KBB)"
       ],
       "collectedAt": "2026-11-01T13:35:29.803163Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "c84173645e522f4ed74a3076",
+      "publishedAt": "2026-10-13T07:00:00Z",
+      "title": "Polres Bondowoso Amankan Tersangka Penyebar Konten Diduga Penistaan Agama",
+      "source": "Polri",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX0EtbERFaXFEVTFOY2h4bXM1SlRKNmwzT2NYczUyRTVHOHhmcHgwbXR4NmdZZ3JWOWFJd0NQb213TXAwdFNoLXNObGlqTVFOQm5aMUdjS2xPZG5JN0dYQmFKYV9CWXZOX2ZqcnhUS1FyS2pFc0VwdWloRnpnQU9rSXNRcm5kc0tuZVUtbXMyakxUWlVNOEU4OUhzUjktUXFVUC1ZajdfY083YklqSGxLRldB?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2026-12-06T07:41:12.477627Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
