@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-07T08:22:57.235217Z",
-    "lastRunAt": "2026-12-07T08:22:57.235217Z",
+    "generatedAt": "2026-12-08T02:09:18.825508Z",
+    "lastRunAt": "2026-12-08T02:09:18.825508Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 3818,
-    "totalPublished": 3818,
-    "newArticles": 15,
+    "totalStored": 3828,
+    "totalPublished": 3828,
+    "newArticles": 10,
     "warning": ""
   },
   "clusters": [
@@ -135,6 +135,190 @@
     }
   ],
   "articles": [
+    {
+      "id": "7eaac05fe176addc0c61a543",
+      "publishedAt": "2026-12-08T00:18:28Z",
+      "title": "Katanya Toleransi tapi kok Mengintimidasi?",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdnVKVDFFaHJaNU9HQnJ0Si1FM2dySVpCay1oTlNVOVpNVUtCbTc1a3kwYWdHdm1QME1oLTlTWmFHazdZMzhhUnNjalI4VlQ3ckRnSFAtTUhyZmJ1N2V6Mnc2ampJV3RXc0tNUWhBbXNheWlpNFJjcmpGRVRQakQxU1d2eFNnU3NVbDNucEtaWTEzNW9MMXI3NndnLXpkMXRVc2Ezaw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_berkumpul",
+      "subclusterIds": [
+        "kebebasan_berkumpul"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berkumpul / Berserikat"
+      ],
+      "collectedAt": "2026-12-08T02:09:18.825508Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "1e0a8e2e8b8d11b8ba73ea8b",
+      "publishedAt": "2026-12-07T20:50:00Z",
+      "title": "bioAffinity mengantongi paten Kanada untuk plat...",
+      "source": "Pluang",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYW5FbHJRRk4wZjd6VEFGZHpucUpwNTVZb2JpVW1vQVR3ZzlWZUhoYXpUcVdqVVFSVlFnaVFpQWxyWl9GcXpOdnhIMmtXRjhiUjBrQXBLcEV4MWpTXzZMSDRpMXpDenM3VnotTU5QN2Q3d3NXeWdGdlhUcE9ISE1NUDZUTFYyaHdD?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-08T02:09:18.825508Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "da9375574891af36f5a5df69",
+      "publishedAt": "2026-12-07T20:19:30Z",
+      "title": "Peringkat Kebebasan Sipil Indonesia Turun ke Kategori Repressed, CIVICUS Soroti Penangkapan Aktivis dan Pembungkaman Kritik",
+      "source": "Kabarpolitik.com",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQa3lNNkVfeXMzRjlsY3BxUS1NZWpzZ2d3bHFjMTFYYktyQklFeng1emY2TkVFS04tM0FXTEw2QTlWUlRVZTdMUUdfcjVhOF9qdHQ4TmtDT3ZJMk5kaDcyWXJMclFPaE0tSzNQandHYU1JVzBwUy1SdkVudXVLeVcxcmhlb1R3T2VUZUpaR1g0MVllc2ZOWTh3WUxRZ2hSc0pUMzU4Wk54eTdkTWpPVVRSSXlMZG4zMm5DUk41QXVxV0NldFJpTFFiRllFMDJNSHFvTkhDd3Y5d29PX2xKbGN6bU5n?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-08T02:09:18.825508Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "d5601fbb7e086653cbe570f9",
+      "publishedAt": "2026-12-07T17:01:10Z",
+      "title": "Indonesia Turun ke Kategori Repressed, CIVICUS Soroti Demokrasi",
+      "source": "Harian Aceh Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTm53Q0xfRzdNeDhtaVdMbTgtem1DYVZETHYya0sxZ0NfUVlnc1JNOGhBNDh6YWNYUVdEMlNRWUZmZU9fRmJPdlI0VjQzckVnbDQwNzB6RUpqdlhXQzVQSWEycU1kYklIem9IZGZiQi1tQWdRMy12OXpPTzBKUnJ4eGZFMEdybFNhOXFmdWMwazF4MnZTZ1Z0bEQ5SkZ6T3N1QWxlLUNmYXlLcmJjanBuZ0hLeXNDSDFNSWY5U21pWjhFNEQ3eF9xeDl3WTV3VkxHWUNaYkJnb1NSSHM?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-08T02:09:18.825508Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "2cf6fb2658d1feee86a4ef58",
+      "publishedAt": "2026-12-07T13:34:00Z",
+      "title": "Pelanggaran Hukum, Penyebaran Hoaks di Papua Harus Ditindak Hingga Tuntas",
+      "source": "Media Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYTBBV1NTOWhDamwxOUE4X3B3OEZqT0hpdmRuNlhhUWpXcU12UWd1RjBydE9nVF90SEstazFTcE9rRTVDS3dITFY2Tjlya1ZuVHJGQS1aazVRMVZQR3pJR2JmSjYtVjczZ2tlby16SHo0ODZ4UENESTY3Z0JMb3RxZUwtUTd0eUZoZ3BMRWNjQkV4RmkzcWQ3NF9YMVF0ZmF6U0E0VThpclRLRk51SzVWbjM2QWRFTnYzLWhjT2ZaanhsZw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-08T02:09:18.825508Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "be7b5dbd34d7f55d824a9d66",
+      "publishedAt": "2026-12-07T12:49:00Z",
+      "title": "Muhaimin Kaji Moratorium Pinjol, Soroti Praktik Penagihan",
+      "source": "RM.ID",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPemRZak5NWkE5bGJoMUZjRGFhQlZVZ2loRHBKaEs1MVc3Z09MYUYxMTRtMzYxR0NDd3JRZVdUQnczTHpNUnpiNFg1YTk3TWZqeXRyRFJiTjFSZHhmQjZ5bVJudlQwUktBcExEb2plV2tjN19ET01nM2JNdEpsWVdjeGhqUjkySG9GTEFPcnRUVDJmZkI1OTFpWll2eW54QjQ?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-12-08T02:09:18.825508Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "0e21414824cf81e4a949e356",
+      "publishedAt": "2026-12-07T11:38:33Z",
+      "title": "Jangan Sampai Korban Pinjol Menderita Berlapis! Mafirion Desak LPSK dan Komnas HAM Turun Tangan",
+      "source": "BUALBUAL.com",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdHdycjNva1JoVnRDeUczRzlXSkhXX3o2aE0ydGVWNzlzbU4tbi0wOXlrcEU4dXBiMjNFQTlDaTRKOUxkYWc2cGhRTnZIVDY2LXZibEs4VzB0NUxfZG5qTzBGbVdvalpkeV8xaHJuZ0JmVDNaQlY0T2xwaXpqRzNuY0VHcVZWVjZTUnBYWEpQRGJlZDNMQ19QZWJUTFJSU1YtWUdkLTV3OXY3YXNsZDZzYm4wXzhEdkVSZzVBTXEzWHUtbmw0N3loR29B?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-12-08T02:09:18.825508Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "6bca5b9b7e0dd4691a6aa1cb",
+      "publishedAt": "2026-12-07T11:02:00Z",
+      "title": "Deng Ical: RUU KKS Harus Perkuat Deteksi Dini Hoaks, Jangan Tunggu Konflik Pecah!",
+      "source": "Radarbangsa.com",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS0JJbmVWdGVySUliMnBuSTFheHA5UG0zR2lCdk16V084X1dHRmNTSV90TE1kMFdmeHBIanhBOElGaFJqQjZJZzNyTnhlWDNaUHZGcVhDVGwzY3o2VDFMQ0drQTFhRlREOUpseW5WNm9hVk9IeW5jWVUzRTg1eGJYbUhDU2I5UXRORXFDVlhQZWQ0ZUx5cXh5RGRIb3Rrb0poc1hzc1FZa3ZRNmdtTkd0ZFdOTXoxc0Rm?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-08T02:09:18.825508Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
     {
       "id": "f7d97ccf34360c73c2d417ef",
       "publishedAt": "2026-12-07T06:58:00Z",
@@ -361,6 +545,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-07T08:22:57.235217Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "508df75cc9e0fccc733d5524",
+      "publishedAt": "2026-12-06T20:36:42Z",
+      "title": "Hoaks Digital Jangan Sampai Membakar Persaudaraan Halaman 2",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbkYxTU1nak5DZUsxaE1feW5kOUZZRGp2b2JMbnFwazFwOEtjY094WlI4SngzeEx3dVkyaFFsZ095SDVlZVk0ZkptVVdINTYzWDBpRFNaUXJxT2RyWXVRSVo2cC0wTVdXU0w0VmJMaXpLQmsxT1V5NXBTSkJxeEpBUFZXbDRDMWdXd3ZMUG1BNFk4VjExYS1vQm9KMUxDay13bVNWLUVPUlp5Rk1EQ01BekFsa1NBbDJRUVVUSlBYTDY?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-08T02:09:18.825508Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -1327,6 +1534,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-05T07:55:14.118115Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "c6fe89be83b08dd7018746bf",
+      "publishedAt": "2026-12-05T04:30:12Z",
+      "title": "Budaya pop sebagai expresi kritik sosial Halaman all",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdjhPRWc0VnFmRWNkZkh1NDVMbWpFT1I4MzVBdVNMT1JHUVlxbnhqNy1ZUHhpOS1DcUR4eFZMZnFpRXFZRnB1X1dKTGhHMXJENDFxM2VtS0tLWml2LXZiZTlwYW5Ddmc5RFplYzFTam9pNzJiNm1xd2dCcFFKbmZ4eTl4cWFnOFh3aXRLSjV5OFdGMDdPRFpNdFRDTE9CQmFFcVJiZ2FKTHEyb2pQcUxXaExhRlNfTzl0SDhB?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-08T02:09:18.825508Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
