@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T22:54:30.545834Z",
-    "lastRunAt": "2026-12-10T22:54:30.545834Z",
+    "generatedAt": "2026-12-11T15:14:38.820053Z",
+    "lastRunAt": "2026-12-11T15:14:38.820053Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 3913,
-    "totalPublished": 3913,
-    "newArticles": 30,
+    "totalStored": 3923,
+    "totalPublished": 3923,
+    "newArticles": 10,
     "warning": ""
   },
   "clusters": [
@@ -135,6 +135,190 @@
     }
   ],
   "articles": [
+    {
+      "id": "03727bbb3e1aa0ca039eb61d",
+      "publishedAt": "2026-12-11T09:19:50Z",
+      "title": "Menjaga Aib atau Menegakkan Keadilan? Pembungkaman Korban Kekerasan Seksual dalam Keluarga",
+      "source": "Islami[dot]co",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMEdPZzVXSk1rTF9mOXh1Y2hlRjM3UENhOGZvMl9YY3BrSXB0cnRUbWFXc3JGTnVCRFFJSzhLcm1fampIcnlSdmNxVUlpMXZwYnBac1ZkUlgxYmgycHFRTXdwN2lsbTR5b1E4WUM5NzVuUjcxNlR6SVV2TEFwRkxjMHZuZDZadHdidUdNSEF1TzJhR0J1SE5QWTQ4Q0RXcGZMbEhpUHVwdjBlTC1w?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-11T15:14:38.820053Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "209abb8fdf315f1896d7999b",
+      "publishedAt": "2026-12-11T08:09:40Z",
+      "title": "Mahasiswa UGM Bicara, Aldy Soroti Akuntabilitas Pemerintah dan Kebebasan Berpendapat",
+      "source": "radarjakarta.id",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOGhjSG5Oams3amlPbGJ5c3Vydmp6SjNkcTc5ZnU3R1Bfa2ZOeDdfMkZNTDRqY0dHNWl3SDZWUTVTOGVsa1Y5bFZlMTktSTNXNGlQMXNkdTNWc2lqa19USmZtYTg4NVNOSU9TekJiLVJpejNjOHd2akRnc2d4aHY1LXZTR2xLYm96aTFHc3l4TjNzYkpsczhjSExYaDI5dDZ0REdURVNBTWdnVzVH?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-11T15:14:38.820053Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "6089be5145179d0685c927bf",
+      "publishedAt": "2026-12-11T07:30:00Z",
+      "title": "Akademisi UIN Palu: Negara Wajib Jamin Kebebasan Berpendapat dan Beragama",
+      "source": "RRI.co.id",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTjZnb05zS0EtRk83WVR5N08xUVBTcHRXRXF3UnlUX3NjWWdQNi11X3lHWHhKNmoycGJ6R0RFM3pYTGZlV256bHZjZzNvWElfVzhFWGRJdThoc0ZSM1hKdERRT1pEaFlFdXBhRmdwcGh6SWRyRy1uSzVzTERJaFpjUm1LdVNxdXktUEo3TzNNSDAybXJTcEFLUkdLMUFIR3lWbWlwaURycWdZaGltaWgzb3ln?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-11T15:14:38.820053Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "5b3388fbf5b8cc5df9e95ea8",
+      "publishedAt": "2026-12-11T06:08:18Z",
+      "title": "Kritik Dibungkam, Demokrasi Membatasi Suara Rakyat? Halaman 1",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMDJuUDk5ZlhCNVJOOXEzbk1IeDhQMFNSbEZWN1gxMlVLVE54bkxvUWxxazlBVDlIS2wwd21vMVY4YXl6WVc4UE45SmFyYWlEMURjNXFEbERyODhOQXl6MlBwc0tXaEVWTjRuU2lyVFVaZXhxSFNxeHcydU9fd3dNd21TS0RJbFU1WVZ5VWtZcHBVZlhxeXZVRGF3ejYtNFJ6M3M5Tjdvd3RmNXJWQWtVX0o4UQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-11T15:14:38.820053Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "a62f8b57482f441d214a43a2",
+      "publishedAt": "2026-12-11T03:22:03Z",
+      "title": "Ketika Kritik Dianggap Ancaman: Sudahkah Negara Benar-Benar Menjamin Kebebasan Berpendapat? - Klik Anggaran",
+      "source": "Klik Anggaran",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcFlOcy03VndSTjY1NzZnOXgybmtkMlFYUVJnMHV4akc0TGVjQUFuRGo3cGlVU3BGeUkwdVhIV3c3bmU2ZU51aVVtU1M1OVROUFowd1hPbzdlc2NyNHlGS1NTZFB5UTVsTVFXMnF2MlZRaldleGtYNGxsRzBLTmppUV9IOTJQd2xzN3BEYlhxcHZfbi1nUnBfNHluV0JmRktrcVhXeFd6c0dRLUdCcGtVNXFXcmp4VjRWMWZLdzdHdTlBNjZGbXRSYmJ1REQxWDlEUlVsQ3hnRmtSU0ZXRGhz0gHkAUFVX3lxTE5WaWVGSmNZSDlsY3RLT0xERjhyTldDUndxR0dvVlNyTkthTldVVEdZaU9uUElFMVFHajdQSkRkMG1vWHZTQkEyelhZUjJ2ZXZROVBfY2Jjc2NWdTRLZ0dzRU5GUERReUd4bnhnLVV1OEVZUEx5OTlfYnExRVhZNkNpV1RuTEZTTUhCcFdkMExmU2VhcXF2R293ZjdyaS11dkk1amRpa2xWTWhxdHdyUnZpV2lPSXRTNklSd2pFQUJXQ3FSRXVQVlotU0dJTVRHN2hzQmltTGZBNXVFcEVBRHc5MGZsdQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-11T15:14:38.820053Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "0a83c715bdf85a61ba8c8139",
+      "publishedAt": "2026-12-11T01:34:56Z",
+      "title": "Indeks HAM Indonesia Tak Bergerak, Kebebasan Berekspresi Terpuruk - Indonesia Daily",
+      "source": "Indonesia Daily",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUVhxTGV3My1KXzgtRWVkS1hPRHdVVVVzUXpNb0VsYlhZN2VPWmtOSENDSUNaVUd5OXdFd2RtTmFNbnFEUTVRTHJ4bHhzeDZrNThrSE9LT3h2R3oyLWJET0piMWZCUFN6MnpqVXZQRUtuLWtWZDBqckVFVG9zcHJ2c1VMUEJEVHpCM3Q3WFI4aU5HZVFlNEdoMEF0VGxOTTBkbGhRQml0VkMtVTM5ZTN6a3RlMXhkTEFqa1hiR1FVY3JQU0RPaEHSAcsBQVVfeXFMTmdIZHlkbEhGSWFkYjh3NVpMVlBqRlREcE5XVzFoNWdXcjU1aXQtUHpWZ1ZXdzdmQ3h3eFF6OTlGVV9DdnM5YmZXeHE2ZVFqeDhLNk5OSVgwWDljb2lzVzdseHJROTVfOVdiNUZ0RjRoRVFITU1fSW1mWHZ0a2ZWbC1zckpNRV8xWVJIYjVhM1laQjNiTW1LR0Jsbzd3aEJIWU9IMUdENGVyeXlOMDFUc1Bzb09CSG9HX0pHWmc5Y0RROEQ0V001Nk0zZ2c?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-11T15:14:38.820053Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "6f08eb5b75beb047d414f607",
+      "publishedAt": "2026-12-10T23:15:46Z",
+      "title": "Belajar dari Insiden Hoaks Papua, Kepala Bakom Dorong Takedown Konten Bohong Maksimal 2 Jam",
+      "source": "republika.co.id",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPb1ROZVJKRGRhMUg4blVjZVBvaUV2RENhWERFN2pEVk9TckZOajIxWkFVenN4Rmx1R1VKVVRQYm5xN0NZenBsZ1YxVWhQbTY0MmRDN0FmZDRRSkx0b292WE4wUTFkbERjaHFIUlE2YmRXcktWb3dIQmppT1BuOEpBS2YyRTJ3ZHdpcHVjTE95bnpuSDRRNUx1UEVlOHBub194WHc1OEU4UkItbmd1cmdabWJiZXpmZlNOdW90MUh6aU9vblMtazUxYnUtd05qYVVVbWc?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-11T15:14:38.820053Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "9da8ea40c61f19c7fca4b918",
+      "publishedAt": "2026-12-10T22:29:17Z",
+      "title": "Penegakan HAM di Indonesia Masih Timpang, Hak Berekspresi Dirundung Represi - Halaman 3",
+      "source": "Tribunjogja.com",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRFBQZ0l0aXM4OHpxSTJFWVRIdHF6OGRMR3hjLWoyU3dBTGJsbnZDdHBiLW9GYlhFX0lnV0t4NjR3bDZhVmlUQ2wyV19BTHA1d0t6MHE1ME9KVURYMkhQYU9DMlJRRkR6THFodHA3REw1VjBmRmQtMkVRMndIQ2ZyclVMSWtyMGg0TjJPU3k4Zk5XcUZyMDM3SFZYcVVsd0pKZ3hvU0Vmd0RWRnVmUzVhbG9UbVFhSWlZUW1MMEx0dw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-11T15:14:38.820053Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
     {
       "id": "065a871de0d144aec5318928",
       "publishedAt": "2026-12-10T19:43:32Z",
@@ -499,6 +683,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-10T22:54:30.545834Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "c526d362cd7e5837beef0f64",
+      "publishedAt": "2026-12-10T10:28:23Z",
+      "title": "Catatan Indeks HAM 2026 versi SETARA Institute: Kebebasan Berekspresi Masih Jadi PR - Suara Merdeka Jakarta",
+      "source": "Suara Merdeka Jakarta",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQ1FHUFhLdXYtaXR5SllrbnJwUVY4cWZ4dUtvbnAyQWpWa05QWVV3UWsxUmR2VVdoYTZueUN2bXpYRUxsQzgtckI1aUNGb09Jcnpna3J1dWQzQ25peWNaTmstaU9zZWJxRzhjZzlsckRIeU1pQjlMc3FVMXI0dHJkRFdpdTNKYXNZZkhuRzg1SXBuM2lHYzRqU1B4aFM5X1lvWFNoT3NuRUY3MFVMZWFTdno4b0R1M19OaWU0V09fR1duU3FnWEN0eUNFZmNFanZfakHSAdcBQVVfeXFMUENIWGNHQTFmalRUQUZIbk9Fa29NSEZ5d2Njcm5zcVd3cEthWTJla2ZrdkYzdS1yWmJlVXF1NWhaeXVtZllscllDMW93T3I3M0FscDI3ODZQV3FJOUVWVS1YRlhSUGlTNHJVVjJHNmpldWNqN1ZIMFJYbHE2VjdSZEhJQ2tJdXk4UW1Vd0swYklDWkNLZ1dzbGFmWVl6c2gtWXJ6WHBheVk4dC03TVhxVUM5Vko2ZDVLb0hJY2Nnc3RlbFFJeEJGa1RtQmxKX3REMUJka2lJZjg?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-11T15:14:38.820053Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -1327,6 +1534,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-09T11:33:12.314462Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "19c9ba88f21f186c45acc339",
+      "publishedAt": "2026-12-09T02:41:00Z",
+      "title": "15.000 Personel TNI-Polri Disiagakan Amankan Peringatan Hari HAM Sedunia, Pangdam: Kebebasan Berpendapat Wajib Ikuti Aturan",
+      "source": "reportasepapua.co.id",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOdkd1RzZXUkg5d0ItS00weVVPcC11QXhEX2hCTFkzcThaeGZWX1JvLU1nOC02dUREWFptWGdWNVVwcjJUcnNWeGJRQWVILXdoM1NvVjhERFpJYUhKTEZrWTBPRHA2eDA1ekkyZnlzdk5qaVBPQnd6WTdjbTBLQmxGNDhpT3lNV2hKZWN0eEdtODF4WHk3WGJ5LW82b1lyVmRadjk2UjNnYzVHdzZ6Qm4zSjF1VVphQ1NnaTlKVXU4ZkVzYzIyeHRyeUJ0VlBqbFg3QXY0eURkcldyVFloVWRxaXhWRUVTTkgwMXk0Mml0S09fcTQ1eXhoT2Q5TnVhSTJU?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-11T15:14:38.820053Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
