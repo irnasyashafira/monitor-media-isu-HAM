@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-11T15:14:38.820053Z",
-    "lastRunAt": "2026-12-11T15:14:38.820053Z",
+    "generatedAt": "2026-12-12T09:40:24.303977Z",
+    "lastRunAt": "2026-12-12T09:40:24.303977Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 3923,
-    "totalPublished": 3923,
-    "newArticles": 10,
+    "totalStored": 3931,
+    "totalPublished": 3931,
+    "newArticles": 8,
     "warning": ""
   },
   "clusters": [
@@ -135,6 +135,167 @@
     }
   ],
   "articles": [
+    {
+      "id": "b018963ee80fbb8a54cbabdd",
+      "publishedAt": "2026-12-12T08:10:12Z",
+      "title": "Mahfud MD Khawatir Kasus Makar Listyo Sigit Jadi Alat Pembungkaman Kritik | ROSI",
+      "source": "Kompas.tv",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMXZna1lKU0NUV3FzUk5uX2JhVEVxQ0NzRzFIbUJrVVpuX1RFLVg2b0QtOTBPV25ETkpfaUVxUWo2c2FCMFJDMTZTWXc0NEluQnVEb01BVzRqMVRkS3lLLUpYeFJZbXNRQnlYSmRJMW1uTVFfTHJOVElzQmdPcl9qVjR2anZpZDVjVWQwV3l0SnRsQ1VMVlY5UkotUEhxSTFPeC1YWTVoTTZqXzlTYmpCYWd2RnVjWjjSAbwBQVVfeXFMUGpoWGQwU2tZVlV6YmNOblpoUjE5ZHVHbjZsRm1WTU0xQm9temhMelFBZXZ5eE8yaWROdXRoMlQtaWlQLTlmZllHRUxLQzliM0EtMTdnbmhueTBhYmlWV0xScDN2OG9IUGNHX29PWGR0NFpQbmZOZXVVa0h2ZUFjeUZsX0Fzbjc1cXVHZk8tenhyei1WaXFDbHF3TUpqS3R3R0Q1SC0wQUlFcV9fWlhLZDBudXVaN2VYb0tqWHc?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-12T09:40:24.303977Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "d39010e50e5619cf5e6000bf",
+      "publishedAt": "2026-12-12T06:06:48Z",
+      "title": "Dalih Perlindungan Agama Bisa Menjadi Alat Kontrol atas Kebebasan",
+      "source": "BandungBergerak.id",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcjA1WENIeldGeGJsN1VzS3J4LTlvZVN5MUUzUjBUSm81YVRhTUV6Rl9xZld0aEtPNndfc2FrZ182V2xmZFptd3VHbWtKd0JDUUpNOGRGWWtUTEVVa19jOFVpTGlLMkRyT0dLOUxYeFJMalFMdEdrVXB6MmlqenlPaE1DclBPZ01WQzJ2ZzJxVEJuOHZSOFZnUXB5Zi1LMk9qdmU5RWw0Ykt6NjJVUHUzczBrTQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-12T09:40:24.303977Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "fc11f9216d516f1ac210131c",
+      "publishedAt": "2026-12-12T02:25:03Z",
+      "title": "Sosialisasi PDD di Balikpapan Selatan, Hasanuddin Mas’ud Ajak Warga Pahami Hak dan Kewajiban Demokrasi",
+      "source": "Kotaku.co.id",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSnhsOHFpU0JHRWhuQ1UwOEZjM0NLWXVIOC1iN01oamlkVXRhRHdSYXZZaEF4RWNhb0ZaY21yNlhwYWM2eERlTEFPTTlQcDNzRzhBMlNIblZELUxGWlFYbWRiTU5PWEliVWFGTkxTSFpiajFXcW1qSDk3NGFzOUxtR1RzT3dmUmtGSTNOdmRUaGI2QkJWVGNvU0gzZmZEMXNVVTUtRVFRSFp0X3M5YjNzVnBkTTgtM3J2NHNfMHBSbw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-12T09:40:24.303977Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "82202ea959d1139c53e3a59f",
+      "publishedAt": "2026-12-12T01:19:53Z",
+      "title": "Ribuan Nelayan Aceh Utara Dapat Perlindungan BPJS Ketenagakerjaan",
+      "source": "AJNN.net",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWEUwRXZsdmlDcnpjOHZfYzkzdGhxVWQxUzdDMXBaN0g1U1NSRko4R0xST1lveGpuQzkzSHpaYmYxQUZ0ZTdIU3QxTVNWNXYwX1VKVmFpUmQ0eHFsZkY0alktdGxqYnZDU2RRdmEyX0Y3TWcwRG8wSng2aklzYjZjMHoyRkNMWE02dUkyME81Qmo0LWdZUmlMTzBfaUZhbTZJblHSAaIBQVVfeXFMTlhFMEV2bHZpQ3J6Yzh2X2M5M3RocVVkMVM3QzFwWjdINVNTUkZKOEdMUk9Zb3hqbkM5M0h6WmJmMUFGdGU3SFN0MU1TVjV2MF9VSlZhaVJkNHhxbGZGNGpZLXRsamJ2Q1NkUXZhMl9GN01nMERvMEp4NmpJc2I2YzB6MkZDTFhNNnVJMjBPNUJqNC1nWVJpTE8wX2lGYW02SW5R?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-12T09:40:24.303977Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "d7fd574abe00b20e9f7e9326",
+      "publishedAt": "2026-12-12T00:21:14Z",
+      "title": "Demokrasi membungkam Aspirasi, Islam Menjunjung Koreksi Penguasa",
+      "source": "RiauNews.com",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZmN6RUlWZldUWWZfbi1jTVBBOVJ5X3NfYkktcHJGZnBvR0dCcnJpeXUyZl9RWWV5SC1rRGdsUzJtQmRZb1l4NDdBbVRxTjBWRUZ2dU1WcmRBd0d6MGJxTjdVRHk4aUtiVU85SGQxdnh1STloaGFDVW04SURvblZlaG1CR1Zrdi1rbUtNNS11bTJqVUZ2T3VJYWZfaEItSVY0YzJyNXc3QUZ0UQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-12T09:40:24.303977Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "137f7bb3c0555561424344b4",
+      "publishedAt": "2026-12-11T23:00:01Z",
+      "title": "Amran Jangan Jadi Ancaman Kebebasan Berpendapat",
+      "source": "AJNN.net",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeUcxR0dqaTZiQ19LWEs2ODFNaGNFU0hvWkhfZnYydHRTWENyOW9PUlI5RzRtZmdTb1FLMmRwY2s0SUxjX0RaTUlRMHZGVEsyWV8tM3YyN0ZyTzdTWUNJaTNtSEJZN24ydkxrTGtVMGFyNV9MbUVwSnZWNVItaG5tUGhGMWJCZEREeFpEVdIBigFBVV95cUxObzk3NjBkczJRcXFHUzlHVzdTNldzWjY5UElGWjlNUGdFbl9EWXk0cEJ1ZXJZYUJkSW9Ib0JkaUJuMld2QUE5RUFrUFAxNHI3dmJRQjFkVW8xdVo4bDlMLUltbmY4bGh2d05KdmhuQ0pKV0VTbGlLVmQ4ZkdCOVZxRjBuNzl3Sk0tc3c?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-12T09:40:24.303977Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "fef1f56f9dafb75410ad8894",
+      "publishedAt": "2026-12-11T14:49:00Z",
+      "title": "Bukan Cuma Kebebasan Berpendapat, Makan Bergizi Juga Termasuk HAM",
+      "source": "Medcom.id",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSW1QaXNwZmR4dlM2TDRhRGRzXzRuTFFXc2NORVE2dkFuYlZfV3kxWmoxY1N5dUwxX3RYdXd5QnFMMVo5eFdZZTBZZGRMZ3BHTVdVV1Z0TFdqaFpjOG5oTVdtVjlNWHJIbGVmNFBLbjE1R0g3TjNxY1l1M0JDcUwtMlNFcElUdlZYajNtYnFTSXM0cVJXYWJleEFHVzFqaXE1UExYdXpLbkxyLWY3RGxrbzN5Y0E?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-12T09:40:24.303977Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
     {
       "id": "03727bbb3e1aa0ca039eb61d",
       "publishedAt": "2026-12-11T09:19:50Z",
@@ -660,6 +821,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-10T22:54:30.545834Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "1009e6ebc94281d74937c6ea",
+      "publishedAt": "2026-12-10T10:55:59Z",
+      "title": "Polda Gorontalo Buka Ruang Demokrasi, Kebebasan Berpendapat Siap Dikawal dengan Humanis",
+      "source": "Dulohupa.id",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRDRzS0l2Rkh4Z3Nvc2QwVXFoVk03U3NxNVNGc1pCbUFiUkRLdEZoVHlSWmREbzB4cmktRXpkemJjWk9YMXhXbENBSUJoZ2hSczNJRUVyTHpqQlBDMjFESm1EeFlGMV9RaTdVcDhUdXZZYU5zNWtpRm1XT3lCVFNTdGVsRUtfaktHRUc3TEJuQnlaLVI3bDhXSko1dlN2Yk9UeXB4YUNJRDY3WEk?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-12T09:40:24.303977Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""

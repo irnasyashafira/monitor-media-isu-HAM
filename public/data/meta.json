@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-11T15:14:38.820053Z",
-  "lastRunAt": "2026-12-11T15:14:38.820053Z",
+  "generatedAt": "2026-12-12T09:40:24.303977Z",
+  "lastRunAt": "2026-12-12T09:40:24.303977Z",
   "startDate": "2026-01-01",
   "refreshHours": 6,
   "mode": "incremental",
   "feedsOk": 16,
   "feedsFailed": 0,
-  "totalStored": 3923,
-  "totalPublished": 3923,
-  "newArticles": 10,
+  "totalStored": 3931,
+  "totalPublished": 3931,
+  "newArticles": 8,
   "warning": ""
 }
