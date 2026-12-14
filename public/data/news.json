@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-13T21:46:19.590854Z",
-    "lastRunAt": "2026-12-13T21:46:19.590854Z",
+    "generatedAt": "2026-12-14T14:18:32.008210Z",
+    "lastRunAt": "2026-12-14T14:18:32.008210Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 3966,
-    "totalPublished": 3966,
-    "newArticles": 19,
+    "totalStored": 3990,
+    "totalPublished": 3990,
+    "newArticles": 24,
     "warning": ""
   },
   "clusters": [
@@ -135,6 +135,489 @@
     }
   ],
   "articles": [
+    {
+      "id": "32b7040de16dbdeec190fc8d",
+      "publishedAt": "2026-12-14T13:22:00Z",
+      "title": "Jalan MH Thamrin Berangsur Kondusif Pascabentrok di Kantor PBB",
+      "source": "Tirto.id",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeGxwT1cyT0tzYkpWNTBpNXQ1X2lxTXAtQ1RxS25oT29BRTBYSGtHbE1CbjZCQ1FDZFRkb21WMDlGa3dPdm1MdEh0SnlDNWxCRjk1SHNoQ1A3V3pVRjZmLUZiMDJQR2R0YnZkUFlubnp1OXF1WC0zOG1INEwyZEhleXlUdzZCSmlRUG0yeQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_berkumpul",
+      "subclusterIds": [
+        "kebebasan_berkumpul"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berkumpul / Berserikat"
+      ],
+      "collectedAt": "2026-12-14T14:18:32.008210Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "f7fffa84e13e21e1e4f77f3e",
+      "publishedAt": "2026-12-14T12:52:42Z",
+      "title": "Tanggung Jawab Sipil dan Etika Profesi Insinyur di Era AI Generatif: Memper Halaman 1",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLVA4NkRtWWl1dHoyMno3cXFEcE9SLW9jN3E4dS1yQWRHV2VpaUhGVDRnOXdKWTJJalJoMHVfMEx0VVBvajlneF8wR1puLU1UV0x1dXphQ0VEME1BUDRWOFBaYTlISTNCVF9qbjJFa21pcFFDUWgxNHhpaE1uWTJ2ajBFbTJ1dTVtdUI1WFA3NkVmaGVRbVpHTENqMWNBRkFtaGpHdGU4cGt6YlRjMDJEQ09uSWNJc0JOR0JPZ3NkRGF1MUplUzFIcnBHRE53S18zZXJuSkswRjAwOUlsc3V6LU5sYlJwZw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-14T14:18:32.008210Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "1ed5e2371b205f06f8fea9b8",
+      "publishedAt": "2026-12-14T12:25:26Z",
+      "title": "CFDS UGM Gelar Diskusi Ruang Sipil, Soroti Ancaman Kebebasan Berekspresi RI",
+      "source": "Yoursay.id",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaXhuZGt0ZEV0WnZNeG5JeXB1RU5FN2dNRnlJWHZSbk9FNjk1YVBwbENkaG80TUM0MDBFYWVjbWR0NjRqMzVELTJoclhoNXpPRUN4WTl5Yk1TMUh1UUFyZEF2WkF1Umt6VHlXbWdlUlJ5X21OSUtkZXRud2RWVHpWNk85V1NFbVpUbjZFRjJOb3o4YVBKcWQ4YVpOOXRlUm0xejc0MmVUZm5KQWFKVVdvSFhPVmRvd0YyVzg1Q2RCNTnSAcYBQVVfeXFMTkEwelJhb181MFc4MlU1Nm9yRzVrbW51YjlLSTRnM1J1SzFsTHRmc1U2aGVvN0JWbWt0QnJnUGVua0lMYS1IWXd3cnBvRnREQ3pXdWRPbVlNa2hWODRhV1pwNEtsYW9DM2ZRV2tSQ09TeHlOSVpWRjNUMC04X2N4X0VMS2NFaFlNdkd6TWU4QkpEZVdzYkducEJEbC1PZlJPTG56T2daY0c4RWNjU1VYZ3hZaVZ4YUQ4R3NyaHpRSWM1bkpJb3NB?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-14T14:18:32.008210Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "51b7ce454c8b66e1bdcf3b8c",
+      "publishedAt": "2026-12-14T12:00:00Z",
+      "title": "Aktivis Masuk Pemerintahan: Pembungkaman atau Jalan Perubahan?",
+      "source": "Tirto.id",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUzRhYS1JRE1GVWpreDZkOWlyLTl0aFk2bUg2YUhqYUhRM3FXaUk2eXJld0pzSDRjeWstck8zcWlobHIxWGFOTmJEVTVNMHhSWTJIdm40ZHQ5NTZTUXgyOXB1MnBGeGRFdy1YREEyNm9NRzhBUkNJTjlpLTU0X0R3TkxNRmZoSUtzeUE?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-14T14:18:32.008210Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "3b2eb48120bd3d436ab2bd47",
+      "publishedAt": "2026-12-14T11:17:59Z",
+      "title": "OJK Sebut Ada 184 Pelaku Usaha Gadai yang Belum Mengajukan Izin Usaha",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeU92LVl4dGM2aEtHTG1DT3huWDJvbFg4MUxXYjNjZndVZDdvZW5RcWxTLXVmQVRoTzQxVllMdFBGenIyS055bUlHcjIyNXZzOXFSQzNhTTlybWJOU2J4bklMbWVVTDBiUzc1cFItWWJrWTV4a2FRQk44MnFBbHRjYmRYOVpKTlBIakVmZTQyZHh4bXppYmVlOW50cWFWZHRld2l4M3ktQdIBoAFBVV95cUxOVUhIZnJSY1FYX0NkLWZLaFNlTUNnWWZoVVNEV3FfUkRLU0xRYVlDeTg2YVg3MW0tcVU5SVQzVndqQnE3X0VJQ20tSmd6eC1EX0RqMkxIdUpNbTlEY0V0LW9IZjVNd1JPWkR4dHl5TFdtd092NnJVNFRoRW5nRWFDelFDd28xRUFoZ2NzdHpMYzBUcTdzcC1ZTTRoWV92YkZk?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-14T14:18:32.008210Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "21c72d8a0e2d40e7bbcfd4d5",
+      "publishedAt": "2026-12-14T11:15:49Z",
+      "title": "Demokrasi Tidak Cukup Hanya dengan Persetujuan Wakil dan Suara Terbanyak",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZWF5OVlFcXlyNVM5Z05PZkM1WnNqWVZqUnBiaDVVSS1CUFMtZGdoNkNXUzBrUTJWTDduNkdkb01lS3FNandXbld0TnQ2cjlqa19PSmRvYzk2NXlQampHaVFGeDZ5eTZUSGNnMHN5RDZqYS1YTWpMMTVCYlEwUWFYS1BNOG9Gem1qbkRjekxLUVJQLTNXWEN1RGNsNWx1bF9HMFFELVRJZ3BRYURIWVV6NE8yZ0x5Vkt1VmltVlN0b1F5WG5HbG5zMUVPU2hhQXNqQ1Z1RVktbUdVX19NZjVB?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-14T14:18:32.008210Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "48f89fe0d7047d3e51b60e9e",
+      "publishedAt": "2026-12-14T11:11:44Z",
+      "title": "Demo Papua di Depan Kantor PBB Ricuh, Polisi Tembakkan Gas Air Mata",
+      "source": "BeritaSatu.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUlBQRER6RzgxR05uLTc4TnpuWVZDQk9iTEYxbGQtNmVpUUtCblVGODhZd1pzc3hmS0ZhdVZoaEk1QVFNc3ZHQ2l2ckpmbzh4Sk5aU2loMm9Mbk1zT2x5bEg2a1pSMy1TbWFkeUpjckF0d2pabjRXeDhSTENMSWlWQmpOMDc2QUpOTW5Zdnhzcm50Q25UenpFWFRTQWdOenJld1dDMnc3TGpKQm9KWndPZFdfOA?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_berkumpul",
+      "subclusterIds": [
+        "kebebasan_berkumpul"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berkumpul / Berserikat"
+      ],
+      "collectedAt": "2026-12-14T14:18:32.008210Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "0e28cab451ae7362eb793a70",
+      "publishedAt": "2026-12-14T11:08:11Z",
+      "title": "Di Balik Anonimitas Menfess: Ketika Kebebasan Berpendapat Kehilangan Batas",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWTlTME9UN3RFTXV0a0VPaU1oNzB4WjZTS3RlVTBESkJXbXMxaXNOSTRKZWdkYW5FTV9qRjlhdHNtUTNtZ2ZLLVJCeFhFd19QWElGd2ZNeVNIV0RCMkJDNC1QVWRlUS1kOEJ2ZDNHNXhDTVl3Z3BWSTRNMzBLV3dlaGk0QjBsdXJFTkMyZi1ybXNpcTluWGlDN09LRUgtOFYtLWZ1ZHNvRDlKbTNXcmwtTzktU2JNTHAyUXZnOGdlM1JiazBFRENGUHNQWmFiaGdCZ3pzQTd4cnZVU3pLRkE?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-14T14:18:32.008210Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "09abe5391b0d22418fd6297e",
+      "publishedAt": "2026-12-14T11:03:35Z",
+      "title": "Polisi Bubarkan Balap Liar di Jalan Raya Jakarta-Bogor, 6 Motor Ditinggal Pemilik Diamankan",
+      "source": "juru ketik",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObWRHWnhFMk9qM3R2SnhPWU05bzBYbDhZQ1JLVFFZOHNMYzJZQVFVbmRWdkkwb29mRHF4QThPQm5ZVkJJMlNxMXU1NURMSm84VTQ0a2M2b19iWGhGcndCckNELTdyN1pqOUxoUjBiNEk5MGpqYVJGOE9kYXpsZUtCSDdKMG42NndueE9WZE04YnpWZDdvT0lZb0NXc2V4TE55Nmd3VVdVNkZrVjdTa0J0UGlCSQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_berkumpul",
+      "subclusterIds": [
+        "kebebasan_berkumpul"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berkumpul / Berserikat"
+      ],
+      "collectedAt": "2026-12-14T14:18:32.008210Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "da2eac3f6c1d133c2b2bfe1d",
+      "publishedAt": "2026-12-14T10:50:48Z",
+      "title": "Waspada! OJK Temukan Ratusan Gadai Ilegal Bermunculan",
+      "source": "CNBC Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdFFaaVhwLXZxVGRZMmYzNWE5NGtSRnp1akcwTlhEbnBpUE5yWGIzRnU0Zk5Ibll4R0U4RFZGa21hQmRxT3BCeldkeFQ0dlJIb2pibDBWQ3NNbXdKMGZOaHJJdnN5Q3ExUzlseHhmVG52RVJoSFRac0RMWDFHLUc5TUxldVhnaFkyV2d2bW9CUF9LS2p4OHVyV3g0Vm1VSzhTNHd1VUpoQk1QMjNwbTRXWWVLUVVXalowSmfSAboBQVVfeXFMUHRRWmlYcC12cVRkWTJmMzVhOTRrUkZ6dWpHME5YRG5waVBOclhiM0Z1NGZOSG5ZeEdFOERWRmttYUJkcU9wQnpXZHhUNHZSSG9qYmwwVkNzTW13SjBmTmhySXZzeUNxMVM5bHh4ZlRudkVSaEhUWnNETFgxRy1HOU1MZXVYZ2hZMldndm1vQlBfS0tqeDh1cld4NFZtVUs4UzR3dVVKaEJNUDIzcG00V1llS1FVV2paMEpn?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-14T14:18:32.008210Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "00cd073a3c2cec987e6c440a",
+      "publishedAt": "2026-12-14T10:05:06Z",
+      "title": "Balap Liar di Jalan Raya Jakarta-Bogor Dibubarkan, Polisi Amankan 6 Motor Tanpa Pemilik",
+      "source": "Bogor Update",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMFlyaE5xcHFpZVlBbXFSN3J0VWl5M195ZUt0bmZnMGRyV3RYVHdpVk55VE1DYkM2eUJabkxkMDlZd2lJcURXZTNXdTJxdGo5bTdHbUFORS02QkQ2cXhjUU9FLVdHMTFiaTNoVGxFay1Tc21UYjRsMmRGWG9Zcm45VjFaRDctNG9oc3RIVWdaWWcybHJ2VnZuQWI0blZxU3VjSFpxa2ZySVNuVzBOWXYwQ09XLXRlelRCcWpVNnluZ1daanRG?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_berkumpul",
+      "subclusterIds": [
+        "kebebasan_berkumpul"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berkumpul / Berserikat"
+      ],
+      "collectedAt": "2026-12-14T14:18:32.008210Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "9206bd5552216170253e733b",
+      "publishedAt": "2026-12-14T09:20:00Z",
+      "title": "Wamen HAM Mengingatkan Batas Kebebasan di Media Sosial",
+      "source": "RRI.co.id",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaTBneF85cmF2U0lRTllLdUI3dkF0bzVNMjR5al9wamlEUWZJdjJtWDRVcGxqS2NjanhTVjk1NFdRMHJvMXBybWpXZkJvcDdFaGtNWTQ0UUlQbGJCZzNNal93Q1gtamJvUS1SZ3V2TVI1Q184ZTNFbnpsSG5ObkpKcHN1djdFTHVOZUJsMnMyNk5KTDg?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-14T14:18:32.008210Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "a271cd9ae4700fe93cb72fc5",
+      "publishedAt": "2026-12-14T09:06:36Z",
+      "title": "Polisi Amankan 6 Motor Milik Pelaku Balap Liar di Jalan Raya Jakarta-Bogor",
+      "source": "Bogor24Update",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcThLVTdtbXhTZlQyVnpBU1o2V19zTWFjOURpZ1pEdWFDN2pzNW1SS2FpOWdIUDJGY29sUktfRWRlRmJxb2dyajNmeFRqdlczSlY0VXN2c09ZRFEwZUVEaDdUSVR2ZlVlX2ZRcEFJTzdnTVNaNDYzRVAyZndVQmEwRFBlaGtTaEYtNUxJcEw2QXdEVW5jcXRwYU1UNERhSzE3LXc?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_berkumpul",
+      "subclusterIds": [
+        "kebebasan_berkumpul"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berkumpul / Berserikat"
+      ],
+      "collectedAt": "2026-12-14T14:18:32.008210Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "02099f8f260cb20cddaa853a",
+      "publishedAt": "2026-12-14T08:06:28Z",
+      "title": "Microsoft Tanggapi Ajakan Boikot Xbox dari Dev Big Walk: “Kami Menghargai Kebebasan Berpendapat dan Serius Soal HAM”",
+      "source": "gamerwk.com",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVmJDb3ZvdUJKN2ZZUmlOZTRiV1VoU0ZIa0hKUzlEVEQ0bW1ZMnNnaGNxTUZRQjNfdmhlaTQzVnRQcnRZYlRRSFd3VkFydTNWUXh0WW9NbS1odjJqQ3ByV0ZyRVo3TkNoQ2ZOLVFETjZVRDlPQklTYmstakdSUFR0Vko4NTNhd1hvVjJDSHY5c2VsS1ZmUnAxVU56bXBqblh3UXZ1X2pNakFwWjRhc01WSTJGQnJjdjl6X3pGYlFhQUF4VDM3X1Y2N1JmeFJHWkU?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-14T14:18:32.008210Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "0443209bb6b6860964e149a4",
+      "publishedAt": "2026-12-14T07:52:00Z",
+      "title": "Temma Prasetio dan MEN/O/LOGY by ZAP Hadirkan REBEL MANNER, Padukan Fashion dan Gaya Hidup Pria Modern",
+      "source": "Industry.co.id",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZVlTY1N1cHhhUVJtM3MwRGNyQUsxOGRMcGJfQ0lJYVhmZDAyVVdOSWJFNW1zZW8zX0ZIcm9ZRXBYd1RsWjA4Q0RlVlU2ZkZrNkk1Q3hHdElhVy1BZmVoLThGdUdxRUZEZ3NlX0lySzVpQk11ajR2cndXWlYtenBrU0Qwdi1WVG9sS2tVamROdkF0b2VpcFpRZjY1UnRtaElwV3ZvNXIwRzVkWDVHSmJRNm00djZjdkhZV1pHUFpjRTJuSjNFdE5ObkRqNFZ2YnBFc1dvMA?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-14T14:18:32.008210Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "0c5fd2708383f51e73bb2aed",
+      "publishedAt": "2026-12-14T07:48:45Z",
+      "title": "OJK Temukan 184 Usaha Gadai Ilegal, Begini Modus dan Penindakannya",
+      "source": "Akurat.co",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQanVSMzh0bFVBZHQydEp0NmpZLVhOV0Y2bl9uWmhLWHR5R2doYm5Jd0N2cGhrU1FLbjQtdDFBYXVCbnRMTTEtSTJhMWt1OFRud1l2UV8xRjRMaHlreWdFWHNrYVlDbXo4dEM4eHdjOGk1SmV2YmhwME9HVGxjSWtLYTA1U2F2OEI4Vkwzc1U5Uk5LN3JvSV9VeUVxbG1vUmpO?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-14T14:18:32.008210Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "7b19fb6abe37a999ed2fc7b4",
+      "publishedAt": "2026-12-14T07:37:56Z",
+      "title": "HMCH UPI Gelar Diksi Talk II, Bahas Tantangan Kebebasan Berpendapat dan Ruang Gerak Masyarakat dalam Demokrasi – Faculty of Social Sciences Education",
+      "source": "Universitas Pendidikan Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbGgtTGRWZWRkRFNwNmVMQWFSYmxGMzFhYTlja01oS0loLS00cVBJdExCRWhJWHhXdno4Q2Vwd2N0SjBNdTVCdS1vY3lDRWZOcTVjcGlaTllHdGNMWm9xMFFYN1VZM05KaVpfbW85Ym5JMzROZllfQ0FwZmlCZWxjdXVTX2RHVFUwMzgxclhnbDdLQ2tsN0VlbGRKakFNTmd6MTk1eWJxbmd0dlNKSHFqUl82UHZmYkNJenBjdXhWRkl6MFQtUkxOMUJpRmM?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-14T14:18:32.008210Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "ae623917fce1a08b3509e74f",
+      "publishedAt": "2026-12-14T07:10:00Z",
+      "title": "KY Tegaskan Batas Kritik dan PMKH, Kebebasan Berpendapat Tetap Harus Dilindungi",
+      "source": "Monitor Pos",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00N3hLMld1eXNKUDBfSjF6Mk9nRXJ3RWVodngzSk1UeFlSN0xzSW95WlE2ZlctTVBLNWNCdEQxVzZaMTBBWC02ZEpfeDBfeG9nVmNyRkNUOVRYWThMQ3BRNzJGUlg0VEdOR2xUbDNMbFdUaHFmLUx0U1Uzc2ozdw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-14T14:18:32.008210Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "ca95aa58eb37beb967b59005",
+      "publishedAt": "2026-12-14T06:22:15Z",
+      "title": "Polisi Larang Musisi Lintang Utara Tampil Saat Peringatan Hari HAM",
+      "source": "Kompas.id",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYzRxdTFPUndrZW83U3dHalFOY2tQUFgwNWJtODRsMFpsUFNhaHdJSmc3MkxxdmIyQmNMYVMtdEJrUmxuOVJDWWg3SmVHYmJqTkdMNlJOSjJkZEpQZmhjbURIZXp5OUZaZlVrRzA4bWd3Zzh1Um5XQi00VGp0RVJva05HQmhxd2pPcVlYRjRkM0lWUkljMjQ0dTd4OWtNM1NmSUhJ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-14T14:18:32.008210Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "4226b4c51304177aec13f246",
+      "publishedAt": "2026-12-14T05:24:04Z",
+      "title": "Kebebasan Berpendapat di Media Sosial Ketika Kritik Berhadapan dengan Batas Halaman 1",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTFpJWWFBdkxTZDhZbXBCZGUyRERrSTJna1JZeHNmMWQtYnBzcEN4YkhRc0g1dDNGZ2NBVURHelRNdGt3bjJqVE12LTdQYzFPckxnMXp4MGFKTXY1Vmp5WVpuUjZFek9kLVc1V2h3el9sdmVIZGJnNTJJcVc3VWVQRk8ybl9XcXZlbHBoLWVoWWszaUhUc2Z5eWtoMTZzSGhxM25IOGdrVUJGaVVELVFKRHJiamxqT2E3R0QtWWtKaTVqOXNvazR2aDVaMkVWQURXalBFQnhKRQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-14T14:18:32.008210Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "3c02900847c5fac7c30d65cf",
+      "publishedAt": "2026-12-14T00:55:00Z",
+      "title": "SAMAN dan Ancaman Kebebasan Berekspresi di Media Sosial",
+      "source": "Katadata.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQazhBcjU0ckd4V2pURVR0bWVYR01VT2ZzeWFRNFFTazNQMl9meGhwd2NGX1FtZzVtZXRkSlVIejN2UDhNZlBFSUh4SGJ6LVBZUHpOd1h3b2loVDF5WUF0Ny1LMllFa3l5R25NSjdsVmQ5ek8zZUI2cXM5LVFWR3BGMWFXRktQU2VHTHdjMlUtQWdJeXRUQjhUTDB0dkU5eXNHa0k4cXhyNzlYZ9IBrwFBVV95cUxPbU1FMjRqMGszdS1MM1lyOHBBX2QxSk9YMDNwb19QZm90cUo1MGRKNUw3WlNHbE44bGVMQzRma0FLZkJZc3dMa1BON1d3TVh6Wk5fbFV2MVRrY2o2cDBXdUJfTWZ6NTNMX2VCb3VJUzR5S1hITnE3Rm1SZDRPUDRLLUVGVjZOUFk1b1VHUGQtSXdwY0Y3d2lyLWlpTDJtazJzb2htUzBBUHBkVWxTWDBF?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-14T14:18:32.008210Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
     {
       "id": "37fc2a58b6faf51ce17fe3aa",
       "publishedAt": "2026-12-13T15:45:32Z",
@@ -269,6 +752,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-13T21:46:19.590854Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "647d258e829fa691a00b829a",
+      "publishedAt": "2026-12-13T12:26:32Z",
+      "title": "Judi Online : Kenapa Penindakan Pemain Saja Tidak Cukup? Halaman all",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMG4wY3NUYXl6SHdfMWNSSHAtaTM4ZHEteGtXZmhkR1VSZExiZmNsVEVab3lBMjJsa0ZjdmhZbmRQUGNQMVdqaFl4N0k5MU9IdmM2ai12Z0tIZWhzZy1WejViVG5lR2EtSkozN0VjRE1adDRISjgtYURpa0x2aGJKWXJHTTNncmxUa3RCaVRKcG1tbVhKdXlvSXV0SHBXQU1nbnp3VEd3a181YzdPSFlXaTN6ZDFJWW50S1BvMXFlVU9LNzRl?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-14T14:18:32.008210Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -844,6 +1350,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-11T15:14:38.820053Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "970ecd91bdda755c1dcbf196",
+      "publishedAt": "2026-12-11T08:00:00Z",
+      "title": "Pencemaran Nama Baik Digital dan Batas Kebebasan Berekspresi - kumparan.com",
+      "source": "Kumparan.com",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaVBEUThmZFRKcTJBQnVIS0lHRjdnbkRGaUtVTG15TDlIcXBHQmdqWmV0Y3EyWGhlX1RSWi15Wl9OazdtUS1ZdU5mZ1hPQWlBM1M5NzJKNWVRMGRlaDNIam1MNDhPR0dwYVZlblFhMkpFVDNpUnU4cDNncTBFSDZqMXpXanNjNy1ycEQ2UWM2T0R0blB0RjRaZ1pVdnNzV2haY09KM2h1cWVqbUdtbHE3QTJYWElDTy05NXfSAcIBQVVfeXFMTV9FZVp5d3oxU1VKQnFlVWdKVFNCMk5WWFZ1ODZTbEhYaUNKYlZZNThfa3h1OXlvd2pjNDF2TkxBU21YTkJjaWs5aTloVFluYlROUEx5WnNYMHlIQ2tkSTUyTVBOemhiLTRYRWMxVFdmcGN3TkVLMUdnSkE1Ty10RGlsdFQzbGh2X0RHRUZsTE80WndBa0NxQWhNX3VGM1pGQWxDWTN3UnRXLXd2WXZZVmJvckVWN25iZzBEYmF1WFYzc0E?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-14T14:18:32.008210Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -74234,6 +74763,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-09-01T04:22:26.622593Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "656948e0783cf3f13d3a8b80",
+      "publishedAt": "2026-08-18T07:00:00Z",
+      "title": "Ormas Islam Geruduk Pabrik Miras di Bogor, Buntut Skandal Penistaan Agama di Event The Sounds Project",
+      "source": "BicaraIndonesia.net",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUHViWWhvUzBmeDFJYVpvVFNRMWU4ZjdEMTdtNk9ZazJEWnFFNDBjdm4zcWNnTFJrS3YwNEplY3p2YXJTRXhkZWdvVzhQd0Z2bTJUSkwwOXZJaVlyRkJnWC1lQnF0bTZwYmdWVTFnZnBrZmxNLW50dFlCUlBtT3J1WTVBMkRaSVZLRGgwOUxxMjNRV2JNZHNKSzFOYndPMFFtRDE2a3BoODF6blZLT09DX3cyZWxFZ0x4ZXloc3ByUWMyUElUWk1lYkF4a290Zw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2026-12-14T14:18:32.008210Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
