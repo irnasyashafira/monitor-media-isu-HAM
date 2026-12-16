@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-16T08:38:36.579117Z",
-    "lastRunAt": "2026-12-16T08:38:36.579117Z",
+    "generatedAt": "2026-12-16T21:08:26.030647Z",
+    "lastRunAt": "2026-12-16T21:08:26.030647Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 4036,
-    "totalPublished": 4036,
-    "newArticles": 19,
+    "totalStored": 4049,
+    "totalPublished": 4049,
+    "newArticles": 13,
     "warning": ""
   },
   "clusters": [
@@ -136,6 +136,190 @@
   ],
   "articles": [
     {
+      "id": "c6c2cda6ecf53fc2fa3d730f",
+      "publishedAt": "2026-12-16T18:56:54Z",
+      "title": "Penyelesaian Status Politik Papua, Mahasiswa Desak PBB Buka Jalan Referendum Papua",
+      "source": "Suara Papua",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd1VDalFQMnE3ZEh3c0tEWGFGYlcwbjRpYjN5bFpmazJhNENTdjduTUpLcXJtN284S0RYS1g2eDZPUmJ4UlVOWkVvVU8ydUxILUhxWjljX0dzNmF6OFlFUTl0RDZoWHREMTZDRGZSSEw1WHJOaVQzX3ZvNDhHN2oxNjVPbFBVWkpxYWNEVWl3Y3FNa0t2RGt6YkJRSnZsN1lhU0tlQkJidENBY1gxMU1yeERFRy1xUHM?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_berkumpul",
+      "subclusterIds": [
+        "kebebasan_berkumpul"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berkumpul / Berserikat"
+      ],
+      "collectedAt": "2026-12-16T21:08:26.030647Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "c8e8aa45249f3028a44e514a",
+      "publishedAt": "2026-12-16T18:28:28Z",
+      "title": "Menurunnya Etika Berkomunikasi di Era Digital: Antara Kebebasan Berpendapat",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNlJ6OWZDNUVXeklmMEFfN3JHckcwcHVJTmFTMXZYMFQ2SC1USF9veVF2c0ZsbVo1V2tUdVQtU1NWYktTUzBXNXZnRm9pM0VTeXF2Z25HMUlyaHo5cWxHWE43MTVabnFEbDV6SkR0M3NNc0RzcmdSSHlFQUx3VGVNQXgwTWdXUG1OTm4zcEtiWFJ6bEJjTFhVUnU3VkZJNU5jU0JCejFDbFpCU2VHSkUwWEhRRHptaG41NDNLbkJPVm5uOG5ERHltNDViaDVhWnVXV0RqUg?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-16T21:08:26.030647Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "c8d9170e619682eb82cfcd80",
+      "publishedAt": "2026-12-16T15:54:11Z",
+      "title": "Batas Waktu Demonstrasi Masuk Meja MA, Kebebasan Berpendapat Diuji",
+      "source": "Kabarbaru.co",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ2dNemd2MzZONnp1N3I5eEczbXJjVmZKWExRUTdPRFRva1BaekJDbW9COGZwNG1CQ0lDWkRKOG5rdDhUdmlUc1JSQTVQbHl5UGt3Y0Q1UUI1c2x5N3RlamlXSUhHS25HVTZ3UHZsSXNWZ0pnVVZIMWJ6bmZJOW1BemlYMnduMmd2d0t0NThEX0s?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-16T21:08:26.030647Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "1906c0195b4f9451e11ead85",
+      "publishedAt": "2026-12-16T15:43:22Z",
+      "title": "kebebasan berpendapat bukan kejahatan : ketika kritik terhadap pemerintahan",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNWczRWhGbFFtNnR2VDZGM0tWRzRpbTdyV3RSQ3pKNUptT01FRmZMZi01Q1FoSWFmX2RnOU1YaEZNRzJjWFF4N2o1QklLSVRmTUNrcEtCWlFZNm5LY0s1M0RMVkpWMWQ0NVVwb1RsZ01LQnUyTklpOUJJc1BtamlSQjZjUVVNSDB1WnZHVUFRQWZhQU1JdW9ITll5VHA1MjY4MFpuTzJqWWFkS3Y2dGRBRnE0QVplTEdsZ0RhdmFuRzlWLWJHZ2hfTTR5Y0o5eW1UZjNkLU13QzRodw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-16T21:08:26.030647Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "a99e6da4697c84f0e1e5b019",
+      "publishedAt": "2026-12-16T13:07:20Z",
+      "title": "Janji Dialog Diabaikan, Mahasiswa Papua Dibubarkan Paksa, Amnesty Pertanyakan Sikap PBB",
+      "source": "Suara Papua",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWlRCSGlUbHp4bXJFVmpzSG1XaTdlelloeUdsYmJHaVdzWG1yWnMyOTR4NnlZZ19vMmEzTE1RdGIyWW05M0w5eDFjVTg2b3RDOVlGRmpiLVprTFdjVUVWR1pRTDc3a3Jta2trbVlsNUVNcU5kWXpiUFVzTWtfNENiaWYzZjVWekxuSDZCT3ZZYkxYNzM0M2xiM1ZhUHV6azFQSzdxZmpEdzFsajNsUEtLOTFkckJOVGE5a3FMMA?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_berkumpul",
+      "subclusterIds": [
+        "kebebasan_berkumpul"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berkumpul / Berserikat"
+      ],
+      "collectedAt": "2026-12-16T21:08:26.030647Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "3575a951cc91e59fffb88078",
+      "publishedAt": "2026-12-16T11:13:28Z",
+      "title": "Teknologi Semakin Maju, Bagaimana dengan Perlindungan Hak Kita? Halaman 1",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeVp3ampWalpLRWg1WjI3b2dRa2hqVWQ3TEJ3aXYyUlNLek9vcnluSGxmdHdiUnNxeDhSaThMU1hMLW1Zb05oUWUxTFZPb0RJdkRzelg2U3pIZ01ZV2lJc05Xa0dXSmpPUlpJZWEtQjVZUUNBWUtGQ3lBX012eDBJMVVSbV9Odk1jb1J4QU1vUDR2UEJncjlZS1N4UlduMjdpXzBMSDhSeGdoZG9hWDJGQUZOalFGRFphdm5mUGZSTzFIcXM?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-16T21:08:26.030647Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "3c5cb02bb2c76d6b479a4bf8",
+      "publishedAt": "2026-12-16T09:23:05Z",
+      "title": "Perlindungan Hak Konstitusional Warga Negara di Tengah Transformasi Digita",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQa3NPalU3dkRBdlJrckdIWFJ3NUVlNWJtcnFoN0RJWDdleGhnWV8tVEt0M3RNNVZlbHZsMFJibEZYNXg2WUJhb3F4eHZubzdZczJQNEFjMVBXbGx5d3FkMWxva3AzS1ZuS2prYmhPWE01bk5rT2gwOEtpUXhoQlU3WVNQSjRHX2k4UEpfOXQ2WkZzSWdqS09Ib0xhSXRGaUhNd1ZLN3IwaTU1UE1pVkNTTlduaUZQak1qVHNQb2oyTHdRMGQxR0UyLWx2eWFWS3N1WVhr?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-16T21:08:26.030647Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "c1572a48334c630ea3c9d1e2",
+      "publishedAt": "2026-12-16T09:10:03Z",
+      "title": "Ketika Nama dan Ruang Publik Dihapus: Wajah Politik Pembungkaman Perempuan Halaman 1",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcWwwQmliOFVVTkxyVkJNbE1HeFRmczBhZWo5VG5ReW5oQWhhTnZRZ0p2bVlhUmFQQ1hONGVvRUZ3amRCelhCN1NILXFLTkw1Z3FnMmtqMEl5T1pWVC1hWFlXZXNsMjljLTVwcnZXdEF6bEJnb2FURHVpaG85TzFzdFZxTzdwTUV1bDRNLW9VTzMxUV9TQjBMdF9Xd3VwUHpYQTZnQ01nV3l4d2phT0tiZGtobXpBak8zRWFWbERWRnVhVnFUbEhsbGhDaGFCM0NjbzljN0JqTm9jc3o0dlhN?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-16T21:08:26.030647Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "d466342e464b389d64d7518f",
       "publishedAt": "2026-12-16T06:42:00Z",
       "title": "Perlindungan Hak Konstitusional Warga Negara di Tengah Transformasi Digital Halaman 1",
@@ -154,6 +338,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-16T08:38:36.579117Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "51a9e4b7d3519e65116f9a3c",
+      "publishedAt": "2026-12-16T05:52:32Z",
+      "title": "Komnas HAM Soroti Doxing terhadap Pengkritik MBG, Minta Kebebasan Berpendapat Dilindungi - Radar Depok",
+      "source": "Radar Depok",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYk1MU082dURIZzVxZkV6b0xncHVHRFVxSVJqNzJzQ1huWTI0X2lidnV0TkRPUVlCbmVmME5qXzE3YmtOcmI1WWw4RzNDVm1qV0stYkJqeU9XdXVOUktES2VOSnhCLVhvY0M3cm5vNXpuZzJYMUU2aTBhc0VuZW5iUlRRZzNxNndyZk9INzNjUXdwUzRDS25uVWd5eGpvbk5PZ29wb25tX3lya0txeWJLNko0dnRYcjNpcFpwZnVBY3BMazlGejVscl96LVRoNVh20gHWAUFVX3lxTE9xQXVjZk5ZTThpM1pJTjhObmtIMEhjVDlUWjVTS3VzSFdYT1dTVHowajNTRWpxblpNek9PcEFQaFdFeFQ1R3FLM1MzVzBtQjRObWdNbkIxR2M0MFFfbC00OV9JZjZfTkoxZldQb2p2QTRaQnVGMkJ4UUdFdFFrTG9kSEZKRTcya1UxbXRxUHNfQ0RWVE9oNlZFU2pIQTNiTjVDdy0zQldVSVZNeXUyYmJHV0FfQTVGMWw3eVRXY3dKUkJXbExFYmFiX3lWSm1NcFBCMGlLT2c?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-16T21:08:26.030647Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -412,6 +619,29 @@
       "reviewNote": ""
     },
     {
+      "id": "6a2db8f13f5bc9231713c2a9",
+      "publishedAt": "2026-12-15T16:23:14Z",
+      "title": "Dari Kebebasan Berekspresi Menuju Budaya Menghakimi Halaman all",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMEJwQXNGUEgtUkdJOVZaZmNfS0JSWXhlU3FUanJOT1dQVXdnN3RqMV9YNm1PQWNxeVpnSFAxSmZ4LVRfN2V0VkRENTFTdjE1Y2NwaHIzVWJ2NUNwX195aThNVVg0d3NGWGJwUWdCbmI4TmNQLWpNZTJ5UTkwVmpUMVR4VXlZRWhia2dvT3ZiaEo5c2N4T195STY5Sll5aFdOZnNZWEc0amRZWDBibzl2SjZiWDc2dHluRWthQXdveUZoVlJrZDFVUnVndG1pU2hxWmxn?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-16T21:08:26.030647Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "5ed3f68af997c076acb0a224",
       "publishedAt": "2026-12-15T16:23:14Z",
       "title": "Dari Kebebasan Berekspresi Menuju Budaya Menghakimi Halaman 1",
@@ -573,6 +803,29 @@
       "reviewNote": ""
     },
     {
+      "id": "3a2e40cc58b1a15546a1a096",
+      "publishedAt": "2026-12-15T11:36:44Z",
+      "title": "Menjaga Hak Konstitusional di Tengah Derasnya Arus Digital Halaman all",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaUVHem9nZjFURzVXQ1FScVFaUXRrM251T3dXbkl1cmZEMnBCdGphX0d0M0dvUXpvWkI3N3V3THBIZUJIQVhnekY4dnVUeEFDbVpXYndxUFJmQ1hqZTJ4MFJjZEpubEVnNkdwUlZ0MGRGcElFVUtYVnhJU0VfR1VoWFN5YkU1Sm1IMWJCY29xNUwydDJCbDJUYzZzOEtMS2doN2sxd3VQaE4xYVU3amlicXNuVkN3VndYMVRpYzM3V1VWRUFObElZWlo1ZnBlYll2b2M0R21B?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-16T21:08:26.030647Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "156ca6cb6138a7f30ed373a8",
       "publishedAt": "2026-12-15T10:01:38Z",
       "title": "Sound of Human Rights di Depok: Kasus Marsinah hingga Dugaan Kekerasan Negara Kembali Disuarakan",
@@ -729,6 +982,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-15T13:59:48.163686Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "f4dfe3306ce629a8b024dfb4",
+      "publishedAt": "2026-12-15T02:31:21Z",
+      "title": "Kebebasan Berpendapat Perlu Diimbangi Lawan Hoaks",
+      "source": "Technologue ID",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pMDRia1h1Q01DeUtFZGU1Zm5hcDdVS3ZON2xaTjBDNkFXWm5KMzdQOTE0ZjV0RzZtNVphaHBraGVuUTJ5OHRRV0w4Q2s4ZWNNeERyeHNaUHRuem5Xb1V3YWxUckN1MHM?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-16T21:08:26.030647Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -26945,6 +27221,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-11-02T16:15:21.676395Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "68f23e80a3ca49008e4bc89e",
+      "publishedAt": "2026-10-31T07:00:00Z",
+      "title": "Polres Pamekasan Tetapkan Perempuan 62 Tahun sebagai Tersangka Dugaan Penistaan Agama",
+      "source": "suaraindonesia-news.com",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObWE1T1FnRkZ4UC1rQ09YckdFVjlPeUNkQW5WRkNDS2lmSENJelRhQlRET25TajNuTHZyVVg1d0djUnhXYlpucmR2bGRJdGRrUmFwT21XS2ZiZjlRNlZNdkNxR3FuWTh3SkVfZXItZ1lSZjJ3XzVUNnBIc0Rpb0x3S0ZBTnpPTlF0STVxb1VDZHljaTJzcjhhQ29CRmU4TVN3LUJvWGJKYjJCRUY3djJwQTUtSS01WEtob2c?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2026-12-16T21:08:26.030647Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
