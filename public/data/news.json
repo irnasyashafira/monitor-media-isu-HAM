@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17T22:09:30.259787Z",
-    "lastRunAt": "2026-12-17T22:09:30.259787Z",
+    "generatedAt": "2026-12-18T05:29:34.389530Z",
+    "lastRunAt": "2026-12-18T05:29:34.389530Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 4082,
-    "totalPublished": 4082,
-    "newArticles": 7,
+    "totalStored": 4092,
+    "totalPublished": 4092,
+    "newArticles": 10,
     "warning": ""
   },
   "clusters": [
@@ -135,6 +135,144 @@
     }
   ],
   "articles": [
+    {
+      "id": "f11ed044bd0dcfb040daa710",
+      "publishedAt": "2026-12-18T03:20:53Z",
+      "title": "Kebebasan Berpendapat di Media Sosial: Ketika Kritik Tidak Mendapatkan Ruan Halaman 1",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVENYWXlhRDJDNDV1X3N6QXEyTy1wUkJVb3UzYzNYeEQ3RElXTlBzb2kxejZDaXFtNW1aSWN4Qm0wODF0M1pMZ2hJaXQyUWEtUEJ5Xy05RkxsVkRhZTlZVFBaVTFUX3N2SHEwSU1PMnFSeDRxcm1ENW1QNWN4dFM0SEQzdWg0Q0JYYXJLUXg1UzhveklnT1k3ZTNTbEpHandqVmN6X0dNN094SUNLNHY0QWNQNXlPa29WaHMwU3QwaFhUU1ctdTl0RVB5dWlNLUh4azkxV0ltbHJoTEpN?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-18T05:29:34.389530Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "1479c07396d3dc17316f7eab",
+      "publishedAt": "2026-12-18T02:06:48Z",
+      "title": "Kritik Sedikit, Dianggap Tidak Patriotik",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTGZjdGc2aE12aXROd05Sckx3X1RMSklaYzhHd3BIazZiUmRZM1V1RDU3aTllVEl0eXBuNTRSd2dGaE9kNWlzdllqUkg1OV9CQUpJR1ktMVY2WktyVU9rb1RZdWpZemg2NFdpa3lzVkd3MWtuUVJpMktkc2VwVE9jNFh1MW1EVTlZM2pJd2hnUi0yeWw5MkhMbkR0Ul85NTlfVHFUT0dtTlVJYmgtNldYZ2lNMkVXNlVr?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-18T05:29:34.389530Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "326c57fdc41bf866973756e8",
+      "publishedAt": "2026-12-18T01:56:00Z",
+      "title": "Pemberhentian Pimpinan LPEM FEB UI Dinilai Pembungkaman Akademik",
+      "source": "Kompas.com",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWkpRbmlPODJEbTdGNVlEWVBlZ05LSm90WFpnaDdUZTBzSS1lNWZFLWUyajFWX1I0MzB3Q1hZOEl6cXVXMW5nTmRFc19fYUxpa2JCQWhCay15dkhnb0kxaWxQa3JBblQ2ekFuZTRkQnQzZkJkVUx0bGVkN0pDMHJRcVVGVjRCOHVDYW1HQ3pDd2NLeGRXMjB0bWRVamFWTmRYaWkwRXZLMy1Zb2tfdWx4WDJ4VGh1ODVu?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-18T05:29:34.389530Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "f4a4d3b5a13ba53b92e351ae",
+      "publishedAt": "2026-12-18T01:12:41Z",
+      "title": "Di Balik Transformasi Digital, Masihkah Hak Konstitusional Kita Aman? Halaman 1",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeG9hSEFXYTUxWjdkS21MT0JfQUxnQWR4WkhBMnpyQ2lRRXVNMXRQaldRSWlxLTU0d0tBcWxzZlBNVGg2QXpOZWpFYVF2NUI1VnpMMklONWktYzdKQ1ZOM291bmp4RjBETk5pdEZfeVNqbWtwVzZZWmNIWXlNSU94Y25TUGVnbDN4eTFIQUNWeTBfdFVCRk84d05BMk05M2pzbGdoVVFSbHdqOG9jS0l6S2RnWUtDQ0l3XzJFdTJTNS1yTlpsd0xES29fV3RGLWc?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-18T05:29:34.389530Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "b1e89de869c79120529c8a5d",
+      "publishedAt": "2026-12-17T23:28:35Z",
+      "title": "Makmur HAPK: Kebebasan Berpendapat Harus Jadi Kontrol Publik, Bukan Pemicu Perpecahan",
+      "source": "Portal Berau",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNUhUVi1LRlZLNGFhQVFKVzZvWW5ZMlVGeTlEU24wUVo5NDBTMmp6OW13MW55MldSQkNYRGFEei1oVmlYOEk3cWxLLWYtVGJTdmRSSW5PZGdRMEQwOUhGY2ViMjdPT0QxOVBldGFHQm81NWVybHZ3NTVBTGFNOE1rX0o2bjZ5UFpHRmtRZVgtZXJvTVZWQzFnMzc5SUJZYWpNdmNtSVNXZTFMVEprSlc1dHNYV0JnQkRGTWlDel9PTQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-18T05:29:34.389530Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "a4ebaff67bc7ae87ed493b24",
+      "publishedAt": "2026-12-17T17:06:24Z",
+      "title": "SAMSUDIN DISOROT, MABES LMP BERGERAK! H. WAHYU WIBISANA INSTRUKSIKAN LBH KAJI LANGKAH HUKUM: KEBEBASAN BERPENDAPAT BUKAN KEBEBASAN TANPA BATAS",
+      "source": "https://actualnews.id/",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOYjlaTWtRRzZiSFRZc085cHZBRFVsQ2dWa0pDWkl1LVBhcFp0c3djemQzNkJaRnVXSGNDWExXWldoVnVyeUtBY1VVNm5hR0pYWHZSRDhQZEw3SEt3Y0ZRV3ZFLXFncFVUd00tV24wR0Vfdk1seWRkeUt5RVZUd01KS2haMjMxR29VQ09vdmJRUXFMUzdIcExyMVQtUDZ3cm00cUFnYmNhQ0ZYSm5ubUFORGx5VHE4NjczeVNFSTBtSDlzMy1mQzVRZHlCUmk2WXNHVG9uNTc5cEpCQ1BaTDNXYS1mbi01RUFhQ2N6S2tsbzZaVzdCS1RtMldvaXY?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-18T05:29:34.389530Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
     {
       "id": "440da237ca48c0d11382a1e7",
       "publishedAt": "2026-12-17T14:24:44Z",
@@ -568,6 +706,29 @@
         "Sensor Konten"
       ],
       "collectedAt": "2026-12-17T05:58:36.643003Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "168048802653a23de2a01060",
+      "publishedAt": "2026-12-17T03:38:55Z",
+      "title": "Ketika Algoritma Mengancam Hak Konstitusional Warga Negara Halaman 2",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTGU0T0NtUXdMSEEtVzU3cjZZTmlLampqelpFb2tQbEdTWG5vRXUtVTFTaTdtVWl3eWEyWmFjNjFIRms4NkkzYjhBamQ1QXAteVlpbE5CT0VLRkpFRnE2NElXWVUxR0FnaDBlNlRpbDNzbnFtZVhxTi16V19nRDJmdFc1cHRkelYwX0hLR0dWcEZOaEhfZlh0YW1PVzh1QVhXeDRMb2NrVWQ3SnZveUE1MXpZZFBDbXVvVWo3LTEydnk4X3QwQjEteFRUeXcycjZSWGk0cg?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-18T05:29:34.389530Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -1516,6 +1677,29 @@
       "reviewNote": ""
     },
     {
+      "id": "ce1819f87053c8c2a6da3633",
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "title": "Kebebasan Berpendapat dalam Demokrasi: Hak yang Dilindungi atau Dibatasi? - kumparan.com",
+      "source": "Kumparan.com",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ2hEV2hycUZMcDBOc0tDeG1vUXhFRVJhZ19QZ3dZUEQ5SEh0ZjZuVDB4QjdQMWhNcWwzR19rVW5OcmttdGhqLUM4U2FsTE9LbS1FM3pjeWNwWHQwbGxac2xBbHVNZkV3eGswWFAyaWtTcE1SSVNESmFoSVJfeGtHTkI5dFRfTVpOUWpjY3g3NExHWW9CS3lqZFpMN3ItN3lwQ2ctNmRFeHlSOE1rcGlKOGxzbkEtZ9IBvgFBVV95cUxOa3BrelJ6OF95cjAyU2dhMnNrV2lTNmRjVlJRYnJsaU1uSWNrV0RsRDZ5S3NaM19oRWNjcmV6ZmVYMzJnYlEzbU44Ri11Y2thXzJkSUNKb19kMFhwdEdHV2d5dmZvbTI5aWp2ZTJqd3RxQUdhR3JfVUNhalJVSUlpYi1rcjd6ZDJFU0ZSeU1pYktITmtDME1Pb3AwbFVtTzBCcjVpd1M2aUhFZ0ljcGotVUlzbjR4a3p1YkQtQVh3?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-18T05:29:34.389530Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "89928d119567d34b3d0cbf5f",
       "publishedAt": "2026-12-15T07:39:59Z",
       "title": "Normalisasi Kebencian di Era Digital: Saat Intoleransi Dianggap Biasa Halaman all",
@@ -1879,6 +2063,29 @@
         "Kebebasan Berkumpul / Berserikat"
       ],
       "collectedAt": "2026-12-14T14:18:32.008210Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "ba371ade9612ddda07d6cba0",
+      "publishedAt": "2026-12-14T12:52:42Z",
+      "title": "Tanggung Jawab Sipil dan Etika Profesi Insinyur di Era AI Generatif: Memper Halaman 2",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSndJSEowTXYzTFlucE9icXEzS1MxeDM3aWUwcUk4OXEyeGQ1Q1RtNF84T3BBcHJCRHhiVlk0MUIwc3RVcmtUXy1uZmhrTnczVUtqcFM4UFdrVDdmVjFWc3U2V1RmbzlOZkduX2NHQnFITW91TW42UEVDNkhjemVRclJhNVAzY2l2djllazZIeXpvVnB6Wm13TWFlWHYwRmZxb1JwV0NoSzhRZHA2OWdUNmtOR0haZU9iY2hIRThwZ3R0MlJBNWxhZnQ4MWhaRUE2TW0wcEpxV0NZZmJvSkhxRFJvM3h6UkJaa0xQUXBfNA?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-18T05:29:34.389530Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -84607,6 +84814,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-09-01T04:22:26.622593Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "577f21b61781491bc05bcc2b",
+      "publishedAt": "2026-07-27T07:00:00Z",
+      "title": "Tinjauan Yuridis dan Historis: Dugaan Penistaan Agama dan Distorsi Sejarah di Pulau Kemaro",
+      "source": "SumselPost",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ1pzcVgySnE0TzY0aWJFbXFMUnhXV1pGTzk1Qzl5M2FUOE9ySTZuOU1IUVRLNWlQeXNpWHlSeTE2ZHFCd3VuN0RCWU90d24yeG9FcDJhVTV5MFVLb0dwb09HaHc1OGI5TVFQcmxaTUp2VzdZYlRQYUdKMlpFUG5HNmx3Z0Q4MFFPdU9JalR3RzV0S0tTQW9waXVPUTdSZzlQTkh1a0tQc3phUkdkcWh5SG5nT1BHdw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2026-12-18T05:29:34.389530Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
