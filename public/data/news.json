@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T05:29:34.389530Z",
-    "lastRunAt": "2026-12-18T05:29:34.389530Z",
+    "generatedAt": "2026-12-18T12:53:53.961454Z",
+    "lastRunAt": "2026-12-18T12:53:53.961454Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 4092,
-    "totalPublished": 4092,
-    "newArticles": 10,
+    "totalStored": 4101,
+    "totalPublished": 4101,
+    "newArticles": 9,
     "warning": ""
   },
   "clusters": [
@@ -136,6 +136,98 @@
   ],
   "articles": [
     {
+      "id": "79de10a1c989db0c50cca169",
+      "publishedAt": "2026-12-18T10:07:39Z",
+      "title": "Problematika Pasal 28 ayat (2) UU ITE terhadap Kebebasan Berpendapat",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObFQxOWROQlVYcC1ZS2hlNzZCUGVNMENLZzl3NFlUZ29WQ1NYZWRETkJlc1cwNi1MRnhIckRJYzRPWFdBeXVyazZ5QzN5WXljRWJhaTFfOVE3VUlrOExVZmJqUWxjQnY0Z0VucmZ0NWcxZUlFRlFKLVhaSXdRU0NFLTdKVjRUV0UzbDdpa2tpZklQSldYcXBkWHhHQkpKZVNreGpzckJOZ1hsR0hUZDZpa19OUTYyVnNOcHcxWU1FbWVlLUNZY3ZNZDQxZDFoOV92UUk3Qmx4OU51ZkRlVGtXUmJSa2xCUQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-18T12:53:53.961454Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "39245e4960a570ac72f36da7",
+      "publishedAt": "2026-12-18T07:50:10Z",
+      "title": "Bebas berpendapat, bukan bebas menghina Halaman 1",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ1BkR1QwS2pqTjFDbEdaUmV0RHIzOElnVnk2ZFF0NnJrYWlKUTNiZUFXMVZjMk9ZYUx6eWJZczc1aGhuWERuX1pjYWdWY2M3cjkxMU9YMVdyZU0wSWNLQWN3dXkxZXNYYXBPSEFDdkhKa3pBbklVQWZWUW5aaWhKWEFCNzItVDU3bTNkZTJvT0ZYY015YWdXWGlzUF83ek9w?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-18T12:53:53.961454Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "efa8220903d736d3af19111a",
+      "publishedAt": "2026-12-18T07:30:00Z",
+      "title": "PULUHAN WARTAWAN DAN ORMAS GERUDUK DPRD PEMALANG, AUDIENSI PANAS SOAL DUGAAN PEMBUNGKAMAN PERS OLEH PT ADONIA",
+      "source": "DETIK PERISTIWA -",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMUI5bTJaNnBYZjhfUmlpX21KSVZXTjFaaXItZFV1MzljdHVZNFBmbVF1TWZPZEJWR0NEVk9teDVRRHRSSkx3WmhlcmYzVGdEWVNFLTB1NWVpOXBZQXYzYTNuOWE5aHpQVG9VZzFWbGc2VEx6U3A5ZXIwb2NfUk94dFFrYUw4SWxiRTFucVFIUlNQSVBNZXVzcFJ4Z09ndjBJZURmYjZVbDZxWmJtdWhpU1ZWczRXZlY5U21FSENRSU9WeUJUYzF1Vmp2dU9NNm1FY0RRNQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-18T12:53:53.961454Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "8702a4094563679a37087cae",
+      "publishedAt": "2026-12-18T07:00:58Z",
+      "title": "Perlindungan Hak Konstitusional Warga Negara Ditengah Transformasi Digital",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbWk3cEQ5OWVGZXdsUjVUSlJZaUI3VUxEMzdsLXQtLWpZYkxaS08taVNSNHIxZlVpWUZEU2VLX1Vrb00yM0FiWDlyZzdxZ1hhSTFzd3R0U1JYWWtfZWZFZ2cxeVRta1IyY2ozM1lIQTdFVGEwV3ZiWlctUXlrRHlRUVdFcHhpRkw4SmozRUZnSlJCb3E5bkJqNEw1VnVZeHR3V1VDN2ljc1BtbGI2cDgxeDJqSEE3UEVfdmw3WTd1enpyUnowQnFYWG8zdGZFNndCTkVHcDY1VEZQUVlVVmVRaQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-18T12:53:53.961454Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "f11ed044bd0dcfb040daa710",
       "publishedAt": "2026-12-18T03:20:53Z",
       "title": "Kebebasan Berpendapat di Media Sosial: Ketika Kritik Tidak Mendapatkan Ruan Halaman 1",
@@ -228,6 +320,29 @@
       "reviewNote": ""
     },
     {
+      "id": "169b0dc9bd4a53b9db69bb60",
+      "publishedAt": "2026-12-18T00:09:16Z",
+      "title": "Menjaga Hak Konstitusional Warga Negara di Tengah Arus Transformasi Digital",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWGJjbGFVdF9BR2wzWnZ5eFc2MXhhS29vaHJXSkhFM2FEUUpnTzFpNEtNR2dEREtfTC1zZ1VXWjJPTFpZX1k2cXMxbzcxNkZDaC0tS19EUlVsdk9oMDIxdHlTenNmMjl2MGN4SnlpbTJzZTBlTkRMeHFGVU9QaXdDYVIxV3pqbF9oZ3N2dkxXSnpfdDE4VkRlak5EckQ3V2JSNWN6cGZhNTJRNDhvd3pTZW5fTnRkYm8xSUtPUnFBZnJCXzV6SnZoMHBVOUtCY0NvQkpxX21CSXVuQQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-18T12:53:53.961454Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "b1e89de869c79120529c8a5d",
       "publishedAt": "2026-12-17T23:28:35Z",
       "title": "Makmur HAPK: Kebebasan Berpendapat Harus Jadi Kontrol Publik, Bukan Pemicu Perpecahan",
@@ -274,6 +389,29 @@
       "reviewNote": ""
     },
     {
+      "id": "2b1bce668483de464df1e5fa",
+      "publishedAt": "2026-12-17T16:30:41Z",
+      "title": "Ngomongin Kebebasan di Sosmed: Sampai Mana Negara Boleh Ikut Campur?",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVk1nQXM4Q1FMd3BPTHJEenVOdUJVYW5iSThTbHNTTnlvNHhIandzRTU3Wmh6RE5nWVZUZHVRSEZLaHBua2dRQTZILTlfaUJNWG82YXBiQnA3ME1vdUthTDhlN1VIbmMxUTJ6Snl3RHVsS0F0TkItdTF5S0hSSEFfRDZ1QWlFNU5UY0dvT3J5cTVoSnJmWndWdHVlUGxCN1dyVW5vNUg3cXhVRS1WVEJEeTZLOWx1c1dZNV8yQTJyMVNncnYySnF6cnVIUHdjRk9MdU9hZzFUQ1hvV0I1aldMbHd3?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-18T12:53:53.961454Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "440da237ca48c0d11382a1e7",
       "publishedAt": "2026-12-17T14:24:44Z",
       "title": "Ruang Digital dan Ancaman terhadap Kebebasan Berekspresi: Menakar Perlindun Halaman 1",
@@ -315,6 +453,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-17T22:09:30.259787Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "3e8d919d713c87c75e2862e7",
+      "publishedAt": "2026-12-17T13:34:00Z",
+      "title": "Didik Agung Eko Wahono Ajak Warga Tenggarong Seberang Pahami Batas Kebebasan Berpendapat dalam Demokrasi",
+      "source": "Arusbawah.co",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2ZOSTRQcmNSaC1WWEFkZmhYN1dXVTcwWHNkTTk4Unh6ZWZ5TkZGR1FxbHpzaV9BZkNEdlc3VkZXSFR6RzJLbXpfd1Rib3BJck1BVHFxTG5VeEpkY1REVlctOHVXLUFDVGo4UUtabFZiTnN0U01PUEpjbzQteDFKX1czaW5iam9fOFZnS2RsUF9PUGh0cWRZeVZBYXRZRWVMbFVnWHByVDh1aWdUUTBlemxGMjB4eU4wN0otREFwWmQxZk0?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-18T12:53:53.961454Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -1672,6 +1833,52 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-15T13:59:48.163686Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "e625faa4c3a6fdbf60ef596f",
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "title": "Siapa yang Berhak Menentukan Batas Kebebasan Berekspresi di Media Sosial? - kumparan.com",
+      "source": "Kumparan.com",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUVp4WVEySGZBMUZvS0drRE11c1lMNUpDS3NQb2tNM05Kd3lIMmpLUTNuYkRTMVhCM3RGRWg4VEJiZFpmQ3RENFhTNWpHb2lleXF1cjktemJJMkxzSTdQOWlrWndBd3V1MW1UbzQyT185aExBZXNrQnZubjZkSmxIbG5DUWp5Sm5SZi13UjIwYzVCdzY4dGxyYk0tbWp1V2l1VVFsa25ac1N0bmdsZHBEdXZuX28tM2I4VjJv0gHDAUFVX3lxTE1VRUdWVnlEMGlPeTNRZUpxOU5CcWdwS3pvbk4wMmxPZkVabW4zOFRsUmhVSGN5V2EzWFVNMjVxdk92bnI5dVdMVTRMNU4xZVlCV1lGUFlCbVI3VVBhcE0tNVNNa0h2ZHA2bjU0Uy1WbzA3M28ya0xoRlRiZUhfbEZIcWRuUlN0UF9GVkx0cHN4M1pDVU5tZlN3QVh3WXlzYXRrVlQyQm0zZDFYY0toTzBnLWluQlZRQXZUVk5BczZkeEdxdw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-18T12:53:53.961454Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "5ee934416901261fc708e281",
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "title": "Perang Propaganda di TikTok: Membaca Taktik Teror Digital KKB dan Dampaknya bagi Warga Sipil Papua - kumparan.com",
+      "source": "Kumparan.com",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdE1CS2ZZbDgwZVI4U3VwbFNRTTgtaXRxUXlfdGN1OEZsYmRzVEdvNWNmQkhMYm1GU2xHZ1k1SWVzM0VUNG9uWjJXejBqT080eGJ1SWE0WWtJLTVCM3RCN1pyUG9pc250bVpVWXpzVUtYYS1BS0V6WXRDSmtzSEFDVXVuYVRlZGdZNDVyZ3FLQW5xQUpOb083dUVjYkRhYlQ4MEUybnlhZVhpcXJfRFA2amptWkVPTHpRU2dLQkdXdEhfYU5xNGRONnYybXVFR3JFQ0dWLXlSSWfSAeABQVVfeXFMUHg1dDU0M2hHZmR2ZzEydktNaTFrTnAzSkF6SFNadFhCQjJoMTJKcXBiNGh0VWl0bnRYRGxyRnZtR2hNZmdiV2hjQlBKWUZITkdsWk5KN1ZKQWZqQ2lUMHZsM3IxdUV4ZDZ0c1hEQUJURFpFS29wTEtiSlhnZHViU2FPYkQ2cjdfS2hmNGQyNk5XdjBBc3VqakNvbXNkUUIwamhzbDhFVjBnY1hPT0plSXlrMHFOQkNoX25KZDZxdDMyWWVLRXZhMDVibHRFblc0MGF0b3V4eWFXZXBKTWwxVkE?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-12-18T12:53:53.961454Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
