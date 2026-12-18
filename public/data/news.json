@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T12:53:53.961454Z",
-    "lastRunAt": "2026-12-18T12:53:53.961454Z",
+    "generatedAt": "2026-12-18T22:04:15.748021Z",
+    "lastRunAt": "2026-12-18T22:04:15.748021Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 4101,
-    "totalPublished": 4101,
-    "newArticles": 9,
+    "totalStored": 4104,
+    "totalPublished": 4104,
+    "newArticles": 3,
     "warning": ""
   },
   "clusters": [
@@ -136,6 +136,52 @@
   ],
   "articles": [
     {
+      "id": "0afcf742e6b0a692bc1bd5e4",
+      "publishedAt": "2026-12-18T17:50:00Z",
+      "title": "UNESCO Dorong Kebebasan Pers untuk Masa Depan Perdamaian",
+      "source": "MediaKompeten",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wTnEwRGtPelM5YU5CSTdXZ1Ffd1RJTEtHOWlzeXlGQmxBREdfU1pRckZfY3V4RGRqeXZpZ0ZkWGVoMUdoY1dodnAtMnQ5M1d1UkVoMVJiUlZGaHNnVWJseW9fYnJxdFBvcnBQaUIzWVlhZw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-18T22:04:15.748021Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "e4f72bc882b9a42a0bc8cd66",
+      "publishedAt": "2026-12-18T15:54:10Z",
+      "title": "Pemberhentian Pimpinan LPEM FEB UI Dinilai Pembungkaman Akademik",
+      "source": "gadget.qoo10.co.id",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS0VDRU1xS1ByNFl6cm4tbHFJNDhwVkc3aTNWQ2laZXBwa2NoTmNrVG1uZGV0Xy1CQ2lXRVJPZEsyWkxGcjRfSnZtN2VMVGdyb3VTbko2eFpZYTd2YmRJTC1hd1l3N0dNZEc1SGw3NllFdHdjaGFZaXozRmxmeU1RelJwdktrLTZiVVkzSHI1emZablE?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-18T22:04:15.748021Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "79de10a1c989db0c50cca169",
       "publishedAt": "2026-12-18T10:07:39Z",
       "title": "Problematika Pasal 28 ayat (2) UU ITE terhadap Kebebasan Berpendapat",
@@ -223,6 +269,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-18T12:53:53.961454Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "8f36f959fb70a2e1bffccc23",
+      "publishedAt": "2026-12-18T06:47:44Z",
+      "title": "Foto : Pemberhentian Pimpinan LPEM FEB UI Dinilai Pembungkaman Akademik",
+      "source": "Kompas.com",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMVZ3alBONlZLSkszZVB1OEtmSzgxTXZrcUdfZ2VlbDgyeUdBSW8waVA5MXRkeXI4SEZzVkdOaXNFdFB0a2hsd2VFaTMwNE03XzRDRFFuZnM1UHVjMkV1LTdCOVpOaUQ3ajZtQ3Z6VDZoRnJscUliT3R4S0JNR0h6YVhyQzMxdEFDaDdCV0RIYjEybEljR2VLckZ2Tm9hZU9iWlAwXzBoUjhuUUdGNmY0QTZGeVRzMldCYkE?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-18T22:04:15.748021Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
