@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-19T12:19:41.753327Z",
-  "lastRunAt": "2026-12-19T12:19:41.753327Z",
+  "generatedAt": "2026-12-19T21:26:34.860896Z",
+  "lastRunAt": "2026-12-19T21:26:34.860896Z",
   "startDate": "2026-01-01",
   "refreshHours": 6,
   "mode": "incremental",
-  "feedsOk": 16,
-  "feedsFailed": 0,
+  "feedsOk": 0,
+  "feedsFailed": 16,
   "totalStored": 4128,
   "totalPublished": 4128,
-  "newArticles": 17,
-  "warning": ""
+  "newArticles": 0,
+  "warning": "16 feed gagal; feed lain tetap diproses."
 }
