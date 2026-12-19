@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T22:04:15.748021Z",
-    "lastRunAt": "2026-12-18T22:04:15.748021Z",
+    "generatedAt": "2026-12-19T05:20:27.325405Z",
+    "lastRunAt": "2026-12-19T05:20:27.325405Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 4104,
-    "totalPublished": 4104,
-    "newArticles": 3,
+    "totalStored": 4111,
+    "totalPublished": 4111,
+    "newArticles": 7,
     "warning": ""
   },
   "clusters": [
@@ -135,6 +135,29 @@
     }
   ],
   "articles": [
+    {
+      "id": "3e1d5821e48f79b235890b9b",
+      "publishedAt": "2026-12-19T01:53:17Z",
+      "title": "KETERANGAN PERS Nomor: 70/HM.00/XII/2026 Komnas HAM Komnas HAM Soro...",
+      "source": "Komnas HAM RI",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOU3N2QVlLeF9Nenl6dEJWNURCYlZJbERFY0ptWmZ1eVEySjB5Rkw2ZENLbmloRU91TXZFdzVIWGRfLTh6YjI3UGFwOWprcUFYdFNQMUlBLWEwYWQwOWlFMkhGWU4wWFRtVGhiVjdZbUdjR1NQMlZ2SkIxUHZEdWxrSU1zYnlCY0I0ZkdRMG41ankycVlVUE1FWHJNeTVySmwyNlVPMi1fTUgxT1VWTmktSEFQam42MDl2aktXd1oxa2RIUWtkWUlTTl9yZ01xNzFHSy1aTTIxNmUzSk5sUnh4QnNvZkw5akZYeEdPeTBmb044TWVmT05tWnY1NlF2MzhQSXJ6VHRJZEhiNVExeURvalBHbGxyVHdxc29FMGVrdw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-19T05:20:27.325405Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
     {
       "id": "0afcf742e6b0a692bc1bd5e4",
       "publishedAt": "2026-12-18T17:50:00Z",
@@ -297,6 +320,29 @@
       "reviewNote": ""
     },
     {
+      "id": "7f574643a9c2d433d03f95a7",
+      "publishedAt": "2026-12-18T04:32:20Z",
+      "title": "Foto : Pemberhentian Pimpinan LPEM FEB UI Dinilai Pembungkaman Akademik Halaman 1",
+      "source": "Kompas.com",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcjkyMk4yUGVid2xvd2hkenFEODQ2T2stcTB0N2JVc3VtSGlZVTA0N3Fsd1l3VURKY2s3N3NRNThKWWFvU0ZfYkpxZC1qZFVPT09nc0Z5UDl2dnVhbFdEUkZSQ2ItOGpPLWJDbjdobzZQWkhEQW5jWU9JdWJvQjBtQS1MdjRxeHhITk9SX2FMdE1rS21kNTZBRUw5M0wzWEVweGlZODVuak0zZnZrdmk0R2d1T1llbmdPdkszVUwxTWp5V3M?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-19T05:20:27.325405Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "f11ed044bd0dcfb040daa710",
       "publishedAt": "2026-12-18T03:20:53Z",
       "title": "Kebebasan Berpendapat di Media Sosial: Ketika Kritik Tidak Mendapatkan Ruan Halaman 1",
@@ -361,6 +407,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-18T05:29:34.389530Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "a9b12c95d2bc257a44c9d103",
+      "publishedAt": "2026-12-18T01:12:41Z",
+      "title": "Di Balik Transformasi Digital, Masihkah Hak Konstitusional Kita Aman? Halaman all",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWUVfZ2E1SWkxa3V2dWNLcUpXOGJkRmhYcVZoaWV2MktzdU9ZNksxTTN2Wk9DM3hJaWRRMFZWankxMEVLV0tGN2VVX202dFVUcllRX1h6WkJpZVdXYWdZZkU1ckVtcjR3eWtaaGY3OXN4cG9oemYzal90aEQyNjNINzV5LV9rVmUtODAtaWw0OEZCQzVvSGhRWVBXVXJjTzN2eVVPMW9VTEIzUGtlTjFRZHctVkFVa1pORnltN1lzVlgxVF9FRlZlaXFnV3A3WTNEY19Xb2RQTFNsT0U?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-19T05:20:27.325405Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -1194,6 +1263,29 @@
       "reviewNote": ""
     },
     {
+      "id": "dd69b4b74a8ddb8a796709a7",
+      "publishedAt": "2026-12-16T11:13:28Z",
+      "title": "Teknologi Semakin Maju, Bagaimana dengan Perlindungan Hak Kita? Halaman all",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUUFVeTE1VzJrLXhIc1IxS1BSRm1vM1o4WVgyeWxLcU5tVW80NHpsRjY5dXdVSnRsVjgtTHRTUUQwM1BkVlE2VzRHMTkyX3VFZlNET1JTbTh0REdFSFQ0el9hdERyb0hnOWtDMUZXVExrcnpWQWl6NmwyZzdPQ2RLWjNnZTg5RFFsLXV1ZVA2eVhwMWlrQ0dfQVAyZkRpZERKeTFQazJvQ2dkQmt3NkxVR0FrbkJiVGMyZmVRelFxbTBYT1AwRXBxVm1ESEZaNGc?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-19T05:20:27.325405Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "3575a951cc91e59fffb88078",
       "publishedAt": "2026-12-16T11:13:28Z",
       "title": "Teknologi Semakin Maju, Bagaimana dengan Perlindungan Hak Kita? Halaman 1",
@@ -1907,6 +1999,29 @@
       "reviewNote": ""
     },
     {
+      "id": "6a6862685e0308b7338b1979",
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "title": "Suara Dibungkam, Hak Diabaikan: Potret Masalah HAM di Indonesia - kumparan.com",
+      "source": "Kumparan.com",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSVlLZ25JdjdvbWI3MTY3Vk9tT0NBZFJVbzdFejRwNl8wOXA1YlRrYXhkeUY2RWp0T0VKTkxBV2R3cEd5MVRlYmZOd2NJNjYzSkh3czV4amJxcGxXT1BDQzVBUWgzM1BxQmRkbEI3LVZFUUtsZmRXRlRCTlBjeE5YQkhCQnl1eDBpY3BFOVJlRHFCTTF5RjVXZi1FV0JxeF8zb1FjZGVma0RHbkpVLVRHdFdidGlzR3pJc19FdmpVcVlvLXlLZVB6c2RCQjR4QdIBswFBVV95cUxQcjhMXzcxUFpMS0tNMW5QdVV6MU9SeDRVOGluOVR5cVdFREZESkdSeEo0aGl3WXlvY1U0dWtwalZaMGFEb1pqbmhYOW5jM1BrVGpHbDY5SER5LVRVSW5zVWpaOWdGaEMtaVVRSWtIalNqQVlqYUZGdVVRVlhveGdTVVFSRFFtNFNYM0o1WHU2UTZkdVVqT1R4RjVpOWVaTGtSRVQtMjV2MVNLSHdER01WTUxBWQ?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-12-19T05:20:27.325405Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "e625faa4c3a6fdbf60ef596f",
       "publishedAt": "2026-12-15T08:00:00Z",
       "title": "Siapa yang Berhak Menentukan Batas Kebebasan Berekspresi di Media Sosial? - kumparan.com",
@@ -1953,6 +2068,29 @@
       "reviewNote": ""
     },
     {
+      "id": "4cb8fa5d4d24e5edcd9c5756",
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "title": "Penghapusan 19.372 Kanal YouTube: Antara Pengawasan Digital dan Kebebasan Berpendapat - kumparan.com",
+      "source": "Kumparan.com",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQmxkM0Y2Ym5KbzBoNUc3czhLQVF4bmVUUnF1eU1LVzNRTWhwa050a1JqRzVjNXlXdThna0k4YldCblhuTmxoVzhYendxQjVnUW1LbVhwSExwOVIteVU0bTVDS0paQ09YdDJab25pNF9RMmE5UTZxWGhxVGNRWG1LQUtxY3dwanp4aEI0TmlZR2RrX2k0elYteXJVWlRVbElVd3RFY1lwd24zQXQyZVNZckVIdTlyc1phanR0Y1EwQVFFN1d0dENNYjRKN3RPMVg2emN3Nk8tcGQxZWpsQ3fSAeYBQVVfeXFMTWpKVWlzVG9hWkZleGF0eXVuT2trQXJpbmN0WjFyNFJDTTl1aFhuVUxIeFZDQXY2NEJSd1NFMVJDYUVONWFvcklNelpHVGJuTkFoR0hLUzlSYTMtRF9KdnEzdHNzanlicmtobzhSTWE4ekh6c3ZaQXR6dUhvczUxZjF2T0FnVW5SZi1kNm80YkRvU09GWkZEMUJZTW0tRWZGTFR0WVNkbVdqb3YyV0JJY2E2RkxGV0JZYnE3VllZSHEzX1VDVFRnMFU5eHhoeUFGRHJJUE1uT3RaTlA2b3JmVkNpUWpLRXc?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-19T05:20:27.325405Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "ce1819f87053c8c2a6da3633",
       "publishedAt": "2026-12-15T08:00:00Z",
       "title": "Kebebasan Berpendapat dalam Demokrasi: Hak yang Dilindungi atau Dibatasi? - kumparan.com",
@@ -1971,6 +2109,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-18T05:29:34.389530Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "32f14636e417d7910ed22458",
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "title": "Analisis Perlindungan Hak Berpendapat dalam Demokrasi Indonesia - kumparan.com",
+      "source": "Kumparan.com",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb0EwaGl3TlV1M25RdnhkbFlHc0d4ai1ySmltOEtKMGoxMEhza1dWVnJwdkhnYnpQblE3WmQwLTliNTRXMHhsOHpURlJ3bC0zMlVURmNGQ3dMeXA3WGJ0NldsMzJBNEhUQmxSaEVoNTdLdUtxeTFQUENGbldJLUlTUWh1Zl9LaWJBQXZKcFhnU21hVFFiVV9GYTRTSk1Id2hibF9zaDJ5VUdhQmc00gG0AUFVX3lxTE9UYkJqXzF3VHRPS2h5OGpfU1ptUFo0dFY3NGd5TjNPek1WSWU2R1V5YmxZcVR1aW1tY1k3LXpHS1B4NEI0b3ZNdUtka0F4SjZNV0tZQ3FhWm03djhYUHRDY1FDUmJENnU0Tl9jWkQ3UVRPRU4wSDBtQzUtU1hEdzRuSjBaUE5HOF8xV0k0LW5JektCV1luZzNtZkw4X3VRenFMZzVCWHg3M1ctaGNUWTBRdlVOZQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-19T05:20:27.325405Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
