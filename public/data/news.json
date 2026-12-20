@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-20T05:10:04.771750Z",
-    "lastRunAt": "2026-12-20T05:10:04.771750Z",
+    "generatedAt": "2026-12-20T12:27:09.154658Z",
+    "lastRunAt": "2026-12-20T12:27:09.154658Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 4140,
-    "totalPublished": 4140,
-    "newArticles": 12,
+    "totalStored": 4158,
+    "totalPublished": 4158,
+    "newArticles": 18,
     "warning": ""
   },
   "clusters": [
@@ -136,6 +136,98 @@
   ],
   "articles": [
     {
+      "id": "26cffd06360da8c5fda1ce39",
+      "publishedAt": "2026-12-20T09:11:31Z",
+      "title": "Bareskrim Ungkap Judol Internasional, H. Jalal: Momentum Penguatan Pengawasan Ruang Digital",
+      "source": "Kedai Pena",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR1hMOGUzSnpQYXRuMFJhWXU4MDBnczJjRTBneDFUSURnOHl5LXVCUDhvNHpBSlNPZ0Q1T0VFODc3TnlfTXhLcm9kbzF1anhVd05YdWpfdi1SNG85TTYyYWpFSnpNTHJZenVRT0k4SGpyRkwtd09ERDVMZTVaRjRLVXprTENlNG5JbTdpU1RxQ3JtZ2RBVEJTVE5LTjJKSTBZdHREcFFpNVdpWDVmU3UzdUJLdmxidw?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-20T12:27:09.154658Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "95f5abc47a1a906753ff845b",
+      "publishedAt": "2026-12-20T08:56:40Z",
+      "title": "LBH Bali Kritik Pembatasan Salam Tiga Jari di Festival Musik",
+      "source": "IDN Times Bali",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQejRUU1o5VXcyTXJsX2wtTXpIb3BybjV4WXNIRVJXdmRfLWthNE5iYTB3SnZKMlRoYW9pME5OM2ZyS0NQMzc5di1TSXlUcXRBMTQ4UWJJRVVBQjVFbmNjemZIcERzc1JDOHZKMHRRSmRadHRCdko1dG9mQUNLSTMyclFQYkxTRzNqWUU3R2s3bHpWcjdoM21XNzNJTWh1Y291NlVCeVltc2dVUjhjRUFlaW5B0gG3AUFVX3lxTFBuZThlNm5yMVJ6LS1fb2RwVFJSd002MVVVNEZ2QThST09xYWNiT1dzaWNlaW1JbVNndmg2N0J6WGNQNFoyaGVuRFFiby1uTnA2a1Vrejc0alllOW53VkV0dUxkSVRocGhyVl9abFBkcmdEYURJcnlBenh5X0Y4cmh6b2dkTXhuQXNVV3BYcnNVTExaMG9jYmZhV2pEeUhTbnNNZkxtUEdUcU15a2Q4al8yM2pFQ2lMTQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-20T12:27:09.154658Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "80dd2bd166223ed612140b75",
+      "publishedAt": "2026-12-20T06:07:36Z",
+      "title": "DPP NCW TAGIH SIKAP DEWAN PERS, KETEGASAN POLDA METRO JAYA, DAN TANGGUNG JAWAB BUPATI BEKASI! KASUS DUGAAN PENGHINAAN WARTAWAN KIMSAN INDRa SIMAREMARE JANGAN BERUJUNG PEMBUNGKAMAN PERS!",
+      "source": "Warta Sidik",
+      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQS3FsU2c0VHhYcGxZODR3aVQ1TWlySkE5eXY4djZQSy1SRy0ybk9BcHJ0bXdaVlNCdkFuZUNsUHBWRmx5R0NSa1JvNHBKblh1S0pFYkI4MDRQOUpaUFdjQ3pFX0laNUVHbTc3cmJIalZ1OHo5akRPYjFkdE9VOVRvR3F6b3VnVE85T0x1cjdGZ2N0NUQ0aGl5ZzlQaHB3clhPQWxmWVlxNVZYYzRxLVA1M001Y1psT1dQVXdCZnpEalVVR3FnODkyNjJUb05IWTVod0xUTEk2TkNzSzBRdEdXNXFzdGRUbkVDN3gxRV9YcGZNWTJEcUxzVHlaRUphUmlYX1l6Tk94Tkp0Y2F1LTZ4Sk1mV2stWm9vZXczWHBOZEhTcTZQSWNZOXNaUjI?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-20T12:27:09.154658Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "29592570646d3d8bffd0bfc4",
+      "publishedAt": "2026-12-20T05:19:04Z",
+      "title": "Di Haul ke-17 Gus Dur, Anita Wahid Singgung Kebebasan Berekspresi Komika",
+      "source": "Bali Politika",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVWJrRlU4MVhZUTdIUVBSWmFzOG5GQXBsSFB4cUV1XzhibVQ0VDI0QVRMbjM3LTBWYm54MFdkeFN1V2hTSEZ5OTJoZEp2QzJGV1c2bkFqV3U5WTFTZlhPM0dwN0xvWE02Z0R5dXJCY2I3QWNMVnY3QzJjN21SS20xcVk1N0ZWelBHR3NQTkNDSVRDYWJ0VDdKR0w1NW43NjF0cXdGX1c3VURhUU5N?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-20T12:27:09.154658Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "962815e2dbca3a036e544ae5",
       "publishedAt": "2026-12-20T04:04:54Z",
       "title": "Polri Kembali Ingatkan Laksanakan Unjuk Rasa Dengan Damai dan Tertib",
@@ -159,6 +251,29 @@
       "reviewNote": ""
     },
     {
+      "id": "e2b282693da82292b6abe2d6",
+      "publishedAt": "2026-12-20T03:31:18Z",
+      "title": "Demo Jadup Jilid II, LMND Minta Amnesty International Lakukan Pemantauan - Serambinews.com",
+      "source": "Serambinews.com",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcWl3YkVuSE02ZzdlSVlnZHdKRVpEYlpDUkZ6MDVyaDIwcmNmbjQ3ZHN2SUxUQnlfUFVNYmNLOWtkQ0VVOWxsUV8zX3lXZFZ1U2wtVDhJMks5Q05mVTJYNnRaLUF2dVRsUGZwLTVmWHQwUUlTd0l2dUdGYW9NLUFYVHBJZy1HdWNGOVVRZVNjNEhMQ0NBRkFOaGZOdEptb0hrb3hnYldfaThkQ0pTanVaTFVGdUJwUk0?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-20T12:27:09.154658Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "bcde8b5444e1ae21fc69fbe8",
       "publishedAt": "2026-12-20T03:31:18Z",
       "title": "Demo Jadup Jilid II, LMND Minta Amnesty International Lakukan Pemantauan",
@@ -177,6 +292,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-20T05:10:04.771750Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "cf909b630489051a07d59c00",
+      "publishedAt": "2026-12-20T02:58:58Z",
+      "title": "\"Pancasila dan Kebebasan Berpendapat yang Terus Diuji\" Halaman all",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNenZIc3hXTjhzbDNEVjV3NU5xdm1YcG9FOWpCY2hOZm1MYnpSdzVqSHB1UEZQR1dkdVlnU0ZHdUs3LThlcEY1YmJVSGRyWUkwSFhhLVRjU091azhRREIxQU40T21IZHpiYWgxRnVNTmkwQ2NtV1RNVGpUYTB6TzRTUklTWlpKc3g5NzA2QnhFcVZhOTB6eDUzV0xfZmRzbk1QbEdxTk5lWlhTbEpLdlpMUVlMTmF1SENtSURUYkxfa0FOUQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-20T12:27:09.154658Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -292,6 +430,52 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-19T12:19:41.753327Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "5a3b60ce0a5c634f722062cf",
+      "publishedAt": "2026-12-19T09:40:00Z",
+      "title": "Guru Besar FH UB Tekankan Pentingnya Patuhi Aturan dalam Menyampaikan Pendapat di Muka Umum",
+      "source": "Tribratanews",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZndpN1RMVzE5dVVrWFd3cG9WTHZTYV9scHMzTEpnWHgzajZvalo2bGlLR3hQa0g5bGVQOG4tbXdwVm12STR1VG9KSFFJdmhjVmo1cDdmMUp6RUNlVUFFbERVdDFESE5JY2plclFjQmVnZFBLUEZwMDdMUXlqUjZfVlZJMmFLYkFRbmZoRHFOYTQtY0NOakQ1VmNyLTh6WDluMXA0Qmk4ZDAyblUzRUVyU29PdzQtaWdZekhOWG5OU0x3dDIyakh0ZkpqdGI?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-20T12:27:09.154658Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "992c65a2bc39553437bf61a1",
+      "publishedAt": "2026-12-19T09:04:20Z",
+      "title": "Musuh Demokrasi Bukanlah Perbedaan Pendapat, Melainkan Manipulasi Informasi",
+      "source": "KBA News",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa2otS01LVnVUSk5CelhlSkhkcUphYV9Cck53OGRMRW5wbW9zWVJPY2N1cjM3R2lhb3VJbUJkSmdSY1hncWotaTJpSFR3ZU4yVjdwb2pCUktGT3psZHRhNHFnNjBjS0tPM2F5VVM4S29fekxMRElLQWI3V19MT2FwYWxDTE8tUHZkSXFOMEp6eHFhZEpiTkY2SFBmYXNHbjZwMGlNVTY1LTlzc1RHNDlXSA?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-20T12:27:09.154658Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -504,6 +688,52 @@
       "reviewNote": ""
     },
     {
+      "id": "fd434eca69af4eb3692a6900",
+      "publishedAt": "2026-12-18T12:33:23Z",
+      "title": "Perlindungan Hak Konstitusional di Era Transformasi Digital",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWWp4TnVNMWt3VUl1NTNLd1c2Qml2TmtXX0hSYzFxVTc0TlhNRG1VNy0wQVVsTHdsc1VnX2xsLUp4VGFLQjdmRUNGUEQ5UXF4OXR6UG5YMGFHV1JIZTVvdnl5dTFPWGNGWHpLVDN5Um5QTzZfRWk3MmY5clJWM0owQ0N5Q0puaDBnT2Z2eXM1d3RNbWY4OGlBWnZSU0VfZlhxdjYtejh4c3dBaXNFbUlMajR0LTF3N2dzb2NYVw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-20T12:27:09.154658Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "03a02f63f342cd7d84578da6",
+      "publishedAt": "2026-12-18T12:13:52Z",
+      "title": "Jambore APDESI Kabupaten Bogor Oleh EO Adara Belagu Lah, Tutup Pintu Wartawan!",
+      "source": "Bogor Online",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN213WXFOT2NNNDI5MlBVdFVJXzRMZ1cyOUtGcEhjRFpNaDNyZGhhcHd3aDl5U1BWbnh3RHh3ZG5PdGRBVFpZWV9qMEdpelBiT0ZBWkVLa0FtVS1qaEZrYzRQd3lfbnp6aWo4VW9zMy16QUdMdWNqX3ptME4yZ1JZQ0FFcGlPcUdudFppcnk0LVM4czVTNnVNTjY4SUF4cmJoei1YUmRrMDNySTN1?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-20T12:27:09.154658Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "79de10a1c989db0c50cca169",
       "publishedAt": "2026-12-18T10:07:39Z",
       "title": "Problematika Pasal 28 ayat (2) UU ITE terhadap Kebebasan Berpendapat",
@@ -545,6 +775,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-19T12:19:41.753327Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "59276e65d5255dbb774a6957",
+      "publishedAt": "2026-12-18T09:28:32Z",
+      "title": "​Pengamanan Nataru 2026 di Wilayah Rawan Konflik, NasDem Soroti Deteksi Dini",
+      "source": "Medcom.id",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcXJQaWRXNUVBcTVJNzBVbmtVaGtBT3dQLXRnZVNTTEFrS3M2QTlISDhIdW9TcUlNMWJacFFfUDJCUWlTWWlHdkNCVlZFdHF2S3I3cUtKVkpkT3RkZFEzWV9jWi1MbEdOVXpZdXZ2RXo2VjZMNEpBSDUtUkdDalFzNWFReTlmRjg0SEF4WFZPcGx3WW4xMnFvbE1mYlZkRVBSR1VzVDhqYVZOSTAzZFJnM3g5clRubGl4NXZtSEVSZnI3Zw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-20T12:27:09.154658Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -614,6 +867,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-19T12:19:41.753327Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "4f0b671f3dadc520e3cc66fb",
+      "publishedAt": "2026-12-18T08:13:58Z",
+      "title": "Degradasi Etika Berpendapat di Media Sosial dalam Perspektif Pendidikan Kewarganegaraan - Melintas",
+      "source": "Melintas",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbml1aU9jMG9qWVRXVVhFcDg5b21wSU9FdE5ncXZ1Vk9RcFdKYzVXZHp4QXMtV050X2N5SUhZSHE5TTBnUGhONWZHbUZUa1dPWnhZdm9zcDJXTDNzTjdRc2ZRTG9ORVlSbEhmUW42bU5YaWRyMmFBWk1raXlQRVdCS3AtTzEwcHlPM2ZKMHAzRFVHNkZydW43SDB2TF94dlhEdGlOTjg2em5tUE5USlJndVVDZEt5dVhXeTJ3dEVWcG1CSks3dEHSAcsBQVVfeXFMT3dWTG9jUWw1bUQ2QnlYXzd3U29LMWw3OWpKUWFwU3MtZ1hfMEtveDlaWFBrMzFJX1diZzNqem5hYV9sTV9FclhCdFRrRDJvcTVSTEVCS0FWZkp3cEZvczNPbm82bVdBZXJRR3lfRlE0MFFvOU00WDdwcGViaFUxOXdBZWtzQTIwRE05SXVGT0lJUmw4ZXFfbmt1eXhRUU5hZUh6bzB6eExYN2trWGxGVEFtOXpEaU03QXRldl9sV1h2TGQzY0ZyX0tBVUU?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-20T12:27:09.154658Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -729,6 +1005,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-18T22:04:15.748021Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "30719e8ede06fb0e3f066e3b",
+      "publishedAt": "2026-12-18T04:46:27Z",
+      "title": "Dulu Puisi, Kini Naskah Stand Up Comedy: Lagu Lama Sasaran Baru Sensor di Panggung",
+      "source": "https://www.ruang.id/",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMTZRc0kyamNGeWhjd2FhMUk5WkI4aXhEY2FDb2R6bFpJZ3Q5dy1OSm5SVG9OMkh0cXJlbjlUZjktaTd0OHNXM3g1OHNpYWdTVlNvUVNaMUNvbjBVRGNWXzdVclVoSjM3ME16Q2lvNXZ1X1RPdnUxS2ZoX0FvNzdVUFFTaWNEekpMYVVUTmwyV1Y1dDlfdFU0WTFmeGVIRWFkZ2RhZw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-20T12:27:09.154658Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -1286,6 +1585,29 @@
       "reviewNote": ""
     },
     {
+      "id": "ee527b1b8afb36f9d5927391",
+      "publishedAt": "2026-12-17T08:59:46Z",
+      "title": "Abdul Rahman Agus: Kebebasan Berpendapat Harus Diiringi Tanggung Jawab",
+      "source": "BusamID",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMXhqNzFRcUhEcGpza0thX1RwaHc1azdGQ1BsejN1d05uOXRteVQ3SV90el8tTWRvbFdqeTl6SHZaRTY4UDlycFdGaXRXbWF0ODJ3djVhYUExUm1xOGM5aEdaclF4SWhUTzYtZ0tmOGsyOUVpa1dzQmp5eTlhQ1RrOVFZaDh1M1BRcXBQbXlIaHQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-20T12:27:09.154658Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "8281bc3efb60376787d3f9ba",
       "publishedAt": "2026-12-17T08:55:14Z",
       "title": "Ruang Sipil Kian Menyempit, Remilitarisasi hingga Represi Demonstran Jadi Sorotan",
@@ -1304,6 +1626,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-19T12:19:41.753327Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "8a97433662cadf84dfdd5462",
+      "publishedAt": "2026-12-17T08:42:00Z",
+      "title": "Viral Selebgram Bergaun Mini di Bromo, BBTNBTS Ingatkan Nilai Sakral dan Adat Tengger",
+      "source": "BatasMedia99",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbGg3Wk1laGxhVmpoUVJ5bjM2bnE2WFFGbXA3djFoeWtwb2RjanM3V3Fqa2hGOHBrM1hMYVlBZlFQY01FTkYyWXFRd2d6X2gxZjh1eTVnSjMwMThPaXRjZEYtX1NwWVB6aEtTZ0phLVJuN3ZGNlNBLV91MTA4a3NSUnpOLVMySEQ2ZHB4YTRJaV9FeHRiTTBCSVJ4ekFKaVl6aGNrT1hHTUxrYVJPTF8xNUlCbFB0MHJjaWJTckRSOVpLbFlPMHQtdFRlU3I3bU0?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-20T12:27:09.154658Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -1350,6 +1695,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-20T05:10:04.771750Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "719b1c19aed7cd63ca02a331",
+      "publishedAt": "2026-12-17T08:00:00Z",
+      "title": "Demokrasi dan Batas Kebebasan Berekspresi: Membaca Polemik Opie Kumis dan Dongker - kumparan.com",
+      "source": "Kumparan.com",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNejJzNU81YnZiVFN4X2IxSDhkeUVtakY5U0NDY3MxX1lwaUFaaUpJdXlKckpqd212VjlMQzRYOGZ2dDk2TEpQc0RxRUJ0MlFCcU16NGJwTUlfWU13SWdkUGJUdUJMTTMwQnhKVnE5eDZXZzVuYUQyNXNOdDBvTXdFRElhdHRsc2w3aXAzTk5ERmFnMlU1LUlQbFY2MmdEcVRkQVRNdHZDUWs2ZTJKNXlQckpDNmtNakdzYTJCdEVnOUpCSHc1WGfSAc4BQVVfeXFMT19VWEpYdmFENDhKN0tFaVZUc0tnRmpCSFNyZGdLcG5fdWJQaFZkaXhMS1IwdmdVNlNiRFFhT3BITTJ6TTdmWFlWSHFFYXJjdmVhN3R2UUVBM0JqTG0zQmtObV9DelphcHktY0VDSldkVWItdW5IR1VvSnFPX2JoQ2dISjNQV3Q1LTU0XzhmQzg1VGo5cVpiNkhSQVZSTmNKMlgweGFuTTg0bE1BTDZGaV9la25jRjVxSlV3TlpqZ1Z5RThzd3FiNEhfTW9Dd3c?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-20T12:27:09.154658Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -42608,6 +42976,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-10-14T17:15:59.442287Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "4c8c642151e29c366912f4f7",
+      "publishedAt": "2026-10-14T07:00:00Z",
+      "title": "Polres Bondowoso Amankan Tersangka Penyebar Konten Diduga Penistaan Agama",
+      "source": "Indo News Daily",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdXVLSFZvUXBGNFpDa3NldmVybFh6REJUclo2cjQ1UXZwbzdNZjRVckJXTkhGZnZMTHpzVnFQOVRhbVhweVRILWktOGVCVXNMaW9ONW5qOFJlN1ZYc0ZmclU4WWtGRjQ2N0psd3RFbjE2c2pmNkRnbmFsLW5Sby10YzNxQUFWUG0wZ3psREw3ellGLVlWelZoV2RvX1pRbG9B?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2026-12-20T12:27:09.154658Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -94251,6 +94642,29 @@
         "Sensor Konten"
       ],
       "collectedAt": "2026-08-31T23:07:12.746081Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "a56823e71b422fa3b5fd376e",
+      "publishedAt": "2026-02-27T09:18:33Z",
+      "title": "Presiden Prabowo dan Seluruh Ketum Parpol Bertemu di Istana, Bahas Stabilitas di Tengah Gejolak Aksi Massa",
+      "source": "Presiden RI",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxON2dzN2xkRWk3cllxZjNoY2tPdWItSlBENjlVWUgxaHVXRjNIbzJIYThOZVp1ZjBVUi1LTWhNYWMwYnoxVm9mSUN3cEw3aUNJeFNmSHdMdWZPcHRWOXpzRFRjMTJNdVNzVS1KYXJxOEZTYTdBTERrOHVVd1MyaVhnVEZtWDM0aFN3eUlDcmxCRjdITE44ZWYtODB2ckg3REZ5QlpPTzdYU1l5TkJiN1pvUDUxdVhJYnVhUy1xY1FJbnRVbjVJay1HeWNETEgwN2UxY1otYmlmTXB5RUnSAd8BQVVfeXFMT0l6YmgyMHZYYW41TVhiM1c1Ui12WjA3dUU3QlJLak5jbGJzbkdJRGZndXQyR0hXZkVsNTN6S3QxVG1xRUdMaWFHUjRNLTRIa2pfbTU3UWZNaVpodEk5YUMyWFNpM2RkWkRDLVI3X2ppdzlqdG5zWlRyZmRRREpoZDVpbWFjNmpjVGVPRFVXbUVQTEU5S3hVTjdpQjBJVDZDYVdWVHdaeC0wNmsydFZDbDlpZHN6UjhxREhKVkxuZFlobG9oSzBMOEt6UDQ0ZVlXSGtLLUEyS1dfQzFpSFFOdw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-20T12:27:09.154658Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
