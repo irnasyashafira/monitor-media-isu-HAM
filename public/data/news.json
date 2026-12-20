@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-20T12:27:09.154658Z",
-    "lastRunAt": "2026-12-20T12:27:09.154658Z",
+    "generatedAt": "2026-12-20T21:40:18.206289Z",
+    "lastRunAt": "2026-12-20T21:40:18.206289Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 4158,
-    "totalPublished": 4158,
-    "newArticles": 18,
+    "totalStored": 4166,
+    "totalPublished": 4166,
+    "newArticles": 8,
     "warning": ""
   },
   "clusters": [
@@ -135,6 +135,121 @@
     }
   ],
   "articles": [
+    {
+      "id": "92e7f64873bfc1870dbe66ba",
+      "publishedAt": "2026-12-20T20:30:00Z",
+      "title": "Soroti Kebebasan Berekspresi, Anita Wahid: Kalau Gus Dur Jadi Presiden, Kritik Tak Akan Di-Take Down",
+      "source": "Warta Ekonomi",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdnFNQUlaT0FvT3hRUU5KR3c0V1dkeGF5anF6V1RLaTJnZ2djMF9GY0d2U1lBSVB5VUdHVEJYTkROdTMzN0tOYklvUXJJc2tTSExBOFlKdlFqZGVYRXhNUjdmSDdZaUJzTnBfTHg4Y28zRExELXFfaFVtWHNlVjZvUVYwQlZuMmZvRG9kbHh2c3VVdUtYUmsxanQtVWgweWxMTXFmYXZTYlE0YWFPSV9oR0FuWFVpTWpLeWw5NkhsVTVySGVMd2tZMjJqNG1uenpM0gHWAUFVX3lxTFBXU3p0T3VCYnVmZ3VtdEViU0tBemVBdEtVNUtaR0dyWG1LSWpUVjB2dEtMbXJEMWdqYzNKaDI4cGVJbm5XTm16RjMzMk9zdTNkb19iVmEzZkhWMVNOTXVIYUhKcGVkaTlhTlEtcmpGQzJnamxBX0FPcC1acHZBeGozU2ptLVgwLUNvbWdoSTZ0Vllnb1FCaHVWeWhNNVJnOFh5SG1QQlMwZGFiY0tmTEtZdFZmZkxqUmRMS3RGeUJqZ1VqRzZCSDJOZmpicjd1VmYtZ0IwSWc?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-20T21:40:18.206289Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "de17e6e71593e92c4239ad42",
+      "publishedAt": "2026-12-20T20:27:46Z",
+      "title": "Situs Judol Masih Bertebaran di Medsos, DPP KNPI Pertanyakan Kinerja Komdigi",
+      "source": "Kicaunews",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSXF0d2dKbWVmRzB0bXdNdFJVQl9uU2R1SXA3N0hnVWt3MmpZMlhaUWp1WllmZGtCOW9aUDR3OVFfMUJBYzNIT2ZYR3pHU0V4ZXZldGpJT0VXYmhPVVJZZnJmSlhwQy13NGIzSXctWFVpclpMbks3OHg3Slg4dkM0UEJkck1Ua1hYVm1KQWZWNG9nYWNOMHFhbEU3a3hoeXNjT04zT0dTb053OHRQWWc?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-20T21:40:18.206289Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "b7f146053d2d381ea9fe9564",
+      "publishedAt": "2026-12-20T18:55:33Z",
+      "title": "Polisi Terima Pelaporan Dugaan Penistaan Agama",
+      "source": "Tribratanews",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdWUwZmRza2owZE9wMlFqck9JRWduMG1zN1RnVGpiTnlMUFVIX0dNSmlrU29NamJHUDJ6VlptTk1ZNHdSMUJQUEFMN0VQTWkwN0dFZDJTdzJtRHk0bGVSVF9CRktOUkRXWWMwem1jVTkzTG5rVFNXd190dDJnMVUyOEFrcVJ5cGRjMWFqcFBub18?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2026-12-20T21:40:18.206289Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "bbf5b73d5872bdd6a1064a56",
+      "publishedAt": "2026-12-20T16:51:54Z",
+      "title": "Panggung Dongker Dibatalkan, Apakah Kritik Lewat Musik Dibungkam?",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUVVZWVJ1NVA3a3BXU1FxU081Nkpaa21paGNFTVc1N1FwbHF4NUw0SWFFclFEbWlFNlc1THd0SGo0aDZrd256VGpTSHk1U3Z2YVlMNVJUUGNCeTlFdnlPU0dNUzhGYXFNRFQ0TjBZd05QTy1BLVpxa3J4NVZwZWZXZG1GUERXOXFuOUZEa0JBbTR5NV9PczJuWXg0TVViYzRnaFVqV1VZR0lKSEY3cTEtUW02T1pfUTFlWDZ2M3NPY2I3bjNDa2lr?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-20T21:40:18.206289Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "c6ed7a14b45f66f5bc475863",
+      "publishedAt": "2026-12-20T16:25:00Z",
+      "title": "Menbud Fadli Zon: Kebebasan Berekspresi Komika Tetap Ada Batasnya",
+      "source": "RRI.co.id",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRHN1MURCaG1uSzNWWlMybFBrdHZRc3ZpZUZ2OVdTSk9Tb1RJOGVNSlFMYjlsWnV2bG52OHJ0NGJGNWVQX00yUEpkOE51WmpFQ2xOb0paMmozWWtVLXFrZVlxenlVQmNQbENMajV3YUxpUF83MWhPeU85czlzZEt5UUd5RUJ6Nks0OEozQk1PejhFUmJVZ3lpRzByT3JhSUZS?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-20T21:40:18.206289Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
     {
       "id": "26cffd06360da8c5fda1ce39",
       "publishedAt": "2026-12-20T09:11:31Z",
@@ -1378,6 +1493,29 @@
       "reviewNote": ""
     },
     {
+      "id": "eb4b50aa7e149429b076094d",
+      "publishedAt": "2026-12-17T13:34:04Z",
+      "title": "Akhmed Reza Ajak Warga Teluk Muda Jaga Etika dalam Kebebasan Berpendapat",
+      "source": "Kaltimdaily.com",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNnZqbWNxeGR4RFpyajAzc2xFOC1fWnpzRmdTb0NFQTFBQkgtb1ZfR1FsUmYycUNIWEVvajl0MWU1LWZKQTQybXA1WFVlNVN0dUtaOWhweWdSa0dOdFVIRlNKbXlQb0hCVFhLMDFOcWVOV3Qwblh5ejR4SzcwdjVVcjVyX1hzS0tRbHNCcEpXLUgyTEdBSk1LZUh6MXBPd9IBpgFBVV95cUxPa3huZ2xielB1ZFZ4NDJCYzZjdDVpS1hOM2N1UlVyNDByNkVSYWFjYmF1U1lrcld1NmhKSUFGaWNJYnRkbDFzTDFDMU1LSXhVdUVlZksyMWRvU3FrUWlGQWp4ZWlBTW0xQzJCTldYU0ZEV0xNczROSjlyOXJfYVV5c25mekl6Wi11VFdFT2dKZ203YVhwUjhoOVNrbHp6R0t6dHo4V2J3?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-20T21:40:18.206289Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "3e8d919d713c87c75e2862e7",
       "publishedAt": "2026-12-17T13:34:00Z",
       "title": "Didik Agung Eko Wahono Ajak Warga Tenggarong Seberang Pahami Batas Kebebasan Berpendapat dalam Demokrasi",
@@ -1396,6 +1534,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-18T12:53:53.961454Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "731f74fb0fb9042b125df531",
+      "publishedAt": "2026-12-17T13:30:00Z",
+      "title": "Polemik Promosi Wisata Bromo, BBTNBTS Tegur Selebgram soal Penghormatan Adat Tengger",
+      "source": "jatimnow.com",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcFJMY0NrOHhwTE5KeHJ1V2pCY0MxenVtbUMzN0RRY24tNWFpQ0ZrS1VKSVlMNjgwYVNKM0U2MEIzVEEtNXBmUjdIRjZjN0tudEthQ0FYMGFCeDRNeDFmOC1LVlRTNkpmUklDaldtTXlqTFdwWjItV1cyT3U3eVZTeWhjU2owOXVSVU84S3dQSWdTcEFwNmdGR05hMWtPUnRwQ3hCY05tN3YyeEdkRURmUFpmdHA3UQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-20T21:40:18.206289Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -1672,6 +1833,29 @@
         "Doxxing & Intimidasi"
       ],
       "collectedAt": "2026-12-17T13:15:43.284857Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "7c4654064b211d68e513dc47",
+      "publishedAt": "2026-12-17T08:00:00Z",
+      "title": "Ketika Berbicara Jadi Ancaman: Dilema Privasi dan Kebebasan Berekspresi di Era - kumparan.com",
+      "source": "Kumparan.com",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaXAzajhxRXVzNHNfN1BUNGh4WFNHZ0cyZlZMVVNOcmY4ZllaMVJSMzk4UHhlMnJXd2xJc2Nha2NTZnhmdFZsQ2hfRnpSZ0UxYlJiY3BmT1djMFBtRFdQR3NfMEdHYzVFNDd3OEs1TWpBenAwUkpndmMtNTBKa1VTNlNjcVpEVm44ZU5PMjNoQldEX3pCVjFGOVVVNWV6bFJnSlQxVlRUN2ZpX2hrNkE2a1pNSU9zeHFF0gHAAUFVX3lxTFAtbWRqNkRTSzBHcEMxcUQ2b2Q5V0NxZklsTFdiMTY0ZFdhODFoMHFIWVVDb0dwcG9KenZhWkhkeUZ4Rks1RVJBUUxuV3dEZF9XNzlkZHdUdVV0a2diTHVkS3E2NG5Lclg5WG9Qc015c3JIRnZwN3NvMHlZT3NQYXBvSHpybTA5dkp1aXk4WG11OXUyQjBucnJublJRQ09reVdPUDI3Ul9FWjBtR29obUxBeHptV3dqU0hyZzFCdzRaTg?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-20T21:40:18.206289Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
