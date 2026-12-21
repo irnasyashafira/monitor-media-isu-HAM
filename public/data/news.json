@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-20T21:40:18.206289Z",
-    "lastRunAt": "2026-12-20T21:40:18.206289Z",
+    "generatedAt": "2026-12-21T05:47:19.599461Z",
+    "lastRunAt": "2026-12-21T05:47:19.599461Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 4166,
-    "totalPublished": 4166,
-    "newArticles": 8,
+    "totalStored": 4171,
+    "totalPublished": 4171,
+    "newArticles": 5,
     "warning": ""
   },
   "clusters": [
@@ -136,6 +136,75 @@
   ],
   "articles": [
     {
+      "id": "624c1c9feb0fdc81891d57cc",
+      "publishedAt": "2026-12-21T05:15:09Z",
+      "title": "Kapolri Klaim Jamin Kebebasan Berpendapat: Kami Bedakan Kritik-Pidana",
+      "source": "IDN Times",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLTMyTmFYT1JySVZCbjZlLXo2TGlaemxPYVdNREFKMlZ5aGliR3FXM19WSVNlLVhjQk1sRmlqenJNaUxYX1UwOEhHcU01Y2ZqNzJhQWtXX0ppSjBGX3FDTm03Wjd2MVJsajJIOWFTVG9kSHhUS3lDUklBamhDRmo3OXR6UXZFYWhRSG41VlJHUldjSThMVjRuTnFTenM5dnpzLWo0ODRDd3dBRm1lcjR6Q3dIV3ZrQjlxbVk2bHdwSjJOd9IBxwFBVV95cUxPRkJWWEt5anZ6RTZnOW5mb1ROR0lKWlpHa1c0ZEhOeDFXMWtFT29vMWR1M2xfc1J4T2ZmLXF2ZkNKdTlLS2I2cWkzbDd3bk92TEJ1akNFMGEySVdEWENkOVZPVVBSZXhMV2hSWExnMUNsbXdMWXlZZ3BjVEZEOHVVWDZCUkE0ZDE2VVNNY2xQYlZzTjdLQ08wS2dWR3RhbF95dGwyMnNIUjJqMmlYVVFTTkNJTk9ZZXRRRC16ekRzbUUzbXE0VW5B?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-21T05:47:19.599461Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "b41a76c18eee733dc415fe0b",
+      "publishedAt": "2026-12-21T01:37:20Z",
+      "title": "Batas Kebebasan Berpendapat dan Dialog Papua di Mata Gus Dur",
+      "source": "Samudrafakta",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeUVjWWctcHhRU21Bbm9Yc2h6YU0wQ0tJa1A3ODVUWGpqVm9paE9mc3JKWk81RUR2UlJ1d1hyTUNnX05XdEhUQ2NqVzBQT2lkdkJFdkROZGRVUkdzWGpwVC1ENU9Pemk5ZW5USVZmeGxNbzNqbElHb0VINUJsRTBESnhHbjR2Mjh4eGxBWTZZdw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-21T05:47:19.599461Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "bb1d34ce4b56c02ce2cc24f3",
+      "publishedAt": "2026-12-20T23:55:32Z",
+      "title": "Link Judol Makin Berseliweran di Medsos, Waketum DPP KNPI Pertanyakan Kinerja Komdigi",
+      "source": "TEROPONGSENAYAN.com",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTmxUSDVpbVdqeE9ST2FIX09YX2tZblFrSGRXSFJXRnFyV0lGeWFmOEFEZGRBdkhNWDEwOGFSamdudHpVdkdFaW16M2psazRwYjlBT2lmdTJOUEd3LW54X1NjbkNITFBEUUVRa0dqcGNHNm1FSjhXSHRrNWk5TWhNeEt3dDZUUWxnT0RpWXBmblE3NmVzT3dyVzM3WG9VOWk2YmFPQXZpMkQxSGhXR25aTmktNF9lWmZIUENEM3A5d3I?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-21T05:47:19.599461Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "92e7f64873bfc1870dbe66ba",
       "publishedAt": "2026-12-20T20:30:00Z",
       "title": "Soroti Kebebasan Berekspresi, Anita Wahid: Kalau Gus Dur Jadi Presiden, Kritik Tak Akan Di-Take Down",
@@ -246,6 +315,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-20T21:40:18.206289Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "b35e6eb8d6b607e4d2f08e45",
+      "publishedAt": "2026-12-20T14:30:00Z",
+      "title": "Kapolda Jatim: Polisi Dalam Tugas dan Tanggung Jawab Harus Menerima Kritik dan Masukkan untuk Perbaikan Kedepan",
+      "source": "Tribratanews",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUTVySlZiY1pSRUJpUjdLM19oRnVMbm9OdExQVXVYa3BFM3VncGllRGJ6MlViS0J2aWt3VTVNQThneWVjQXRPT0Fhd0VEbWxqQnVkQ2ZyR25CZ3FlX1hNVEpkUHNxNDhpdjVRajNOc3BKUG1iTDM0YTZRM0tLdkM0dTJydjBkREUxcGdZaUx5MnU0dUhVaEwwR3VCeEF5WVAtOUhEbkJUaEZ2WmxBR0VyaVhuQVJ5akJIZThwWG5MNVVka2k2bVN0dDBNWEYxaXUwNDgtbm9RTVI0VkJGSFFUZk0xMzdPQQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-21T05:47:19.599461Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -1902,6 +1994,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-20T12:27:09.154658Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "b899c3e2d9829a9b3507843e",
+      "publishedAt": "2026-12-17T08:00:00Z",
+      "title": "Antara Hak Bersuara dan Pasal Karet: Menimbang Kebebasan Berpendapat dalam UU ITE - kumparan.com",
+      "source": "Kumparan.com",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVWVjek9ndzRlVzdwa1hQZ1M2QWtacHhKUm5TR3MzODhjcVV0XzlKUzBlMXRodHlwWERmZmtpaEQtLWZ1UWZxNm9tUHdWZE5yQ2tHTEh5RVNfY3EtcE5HSmZWUXZUaVdHbGpTc2hxSHRHZDlhQThLZkpyMUdaU2hUam5qeUQtUnJhZ3M2OVBaR21jVktzdGNqNlo0RkFESnFVb2pkS2hTazRiM2J5YlM4dWFYbHFxclFOblZ3SU1pRzNzVkFvZkHSAc4BQVVfeXFMUGJWU1VGQmcxOU45SjZvbmFKTG5xZkpHYmhRamtkS1J2T1l1Z0M0X1Z6UmhLMnJPS1VjeTV1N3EzRmphR1QwcGVpc1otMnFlX2VLYzlyQUV4ZUo5NU92d1FuTDFLN193LVJnTjFGRXVjeEJDYnBEWkRCQ0VhbHZXSkhoZURtWTlicHJZSzY5VmJsNWRQczZ3dXVUQngycU5sU2pOWXFLQ0x0VHJpYUd1NURjQ1U5YXZ2Zzl0Q1p6OGpSUHpWbkFVM0pOcXNMbGc?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-21T05:47:19.599461Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
