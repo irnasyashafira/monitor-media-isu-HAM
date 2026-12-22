@@ -1,16 +1,16 @@
 {
   "meta": {
-    "generatedAt": "2026-12-22T00:43:13.520648Z",
-    "lastRunAt": "2026-12-22T00:43:13.520648Z",
+    "generatedAt": "2026-12-22T14:10:54.225783Z",
+    "lastRunAt": "2026-12-22T14:10:54.225783Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
-    "feedsOk": 0,
-    "feedsFailed": 16,
-    "totalStored": 4192,
-    "totalPublished": 4192,
-    "newArticles": 0,
-    "warning": "16 feed gagal; feed lain tetap diproses."
+    "feedsOk": 16,
+    "feedsFailed": 0,
+    "totalStored": 4208,
+    "totalPublished": 4208,
+    "newArticles": 16,
+    "warning": ""
   },
   "clusters": [
     {
@@ -136,6 +136,287 @@
   ],
   "articles": [
     {
+      "id": "8b9b34d8df0a05b486175337",
+      "publishedAt": "2026-12-22T12:51:07Z",
+      "title": "Sembilan Hari Aksi di Jakarta, Mahasiswa Papua Desak PBB Bahas Status Politik Papua",
+      "source": "TitaStory",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRjRkWDc0X3c5VG9HZVJCTm53cklDN2R1emlIY1I1R0llYTBEb3FZRVZSN2VmZURsdl9QSFRaYVlQMUo5NzU4N0JIUDhpS0lGaDgwUzdPQlNtZkdkTG9abVJVU3FGNVV1OEhJOTVWckdhRkpGalFOVEk3czVGUVNoOVZpdWRfdUNSb195TkpNUVJWLUwxbmZ3UG0ybVZNbHR2WUNZNUUtRQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_berkumpul",
+      "subclusterIds": [
+        "kebebasan_berkumpul"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berkumpul / Berserikat"
+      ],
+      "collectedAt": "2026-12-22T14:10:54.225783Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "7b1370173ef7578e02e8e17d",
+      "publishedAt": "2026-12-22T10:04:56Z",
+      "title": "Mahasiswa Papua Desak Indonesia Libatkan PBB, Dewan Keamanan dan C-24 Bahas Referendum",
+      "source": "Papuanewsonline.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOTd3aUxGbmRTRmR1blpOeW1NRkd5Qlhla0EyM1ZiQ2lCbVg0bDRKS1o2Wk1Jd3Q1WDlVZmpGc1Uyd2xTeWlxcGdKV25yR1gwc0hMWDBnR19LaHFwNVNOSTlidDZuaVZ4WTZ6ZWVGTzYxb1pxWXVOU24zUldWMVFoelF3emhXTGtRLTNqcW1SZ0dJc0xsOFYyRDgwdHlNTWFXa1Q4NmVDNURkLVNwN0xhNmZzZw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_berkumpul",
+      "subclusterIds": [
+        "kebebasan_berkumpul"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berkumpul / Berserikat"
+      ],
+      "collectedAt": "2026-12-22T14:10:54.225783Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "b6c500f0c34a7d94f2cf79f5",
+      "publishedAt": "2026-12-22T09:00:37Z",
+      "title": "Kaleidoskop 2026: Komdigi Kerap Take Down Konten, dari Kritik Pemerintah hingga Isu Karhutla",
+      "source": "Jawa Pos",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONUl2OVNGNXY4Q0F3T0VQbkNtRU5rVkNXUmcwaE1kN3BManN1UkVWc090Sm9BZWdPbUdvVUdaX3lEYXk4UTc4OEhtM3FLNkw1UFpITFBjNzJZX1B6dC1PLVFMQ3lTUFFwY2g3WTRTNkFxN2JtVWFxOXpSeWxyMTF4WlJlUl9RNVJZTHVMMVFQLUt6Uk1xZW5fcTFxNTVNdjgzNHVQZTRtTXRteHJsRGJmWVJIS2w2Umx4NWROMFZSaHI3NGZpYnlmcTB5bldhRlcx?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital",
+        "sipol"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten",
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Sensor Konten",
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-22T14:10:54.225783Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "f51c3a2478a15f962a9799f3",
+      "publishedAt": "2026-12-22T08:49:16Z",
+      "title": "AMP Desak PBB Gelar Referendum Papua: Bukan Cuma soal HAM, Tapi Status Politik!",
+      "source": "Journal Reportase",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb1RhU3dlZF9pTmIwdk1HWERZRm5tWHAxSkgtUGtCQmlNS1lzNmIxZ1psMHV3RHl2dEZKWnE4dmI0MGVqc3VBaHQyUWtKamVPVWNHaFZRRzVaREE5aXk2SnpCXy1PM1pic05OWkNVRjNKTmFnYjRJakJseURvc3V0YUJvWmRiVGxGU21tVVJCejJXYUV3M3VZd1UtWURqcEZBVEd5OWhaV3psenlDT2N1Q2RzS3ljX1RP?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_berkumpul",
+      "subclusterIds": [
+        "kebebasan_berkumpul"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berkumpul / Berserikat"
+      ],
+      "collectedAt": "2026-12-22T14:10:54.225783Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "57f4510dfce5162c171300c8",
+      "publishedAt": "2026-12-22T07:39:00Z",
+      "title": "Kedaulatan Digital Tidak Cukup dengan Pemblokiran: Mengapa Perlindungan Negara di UU ITE Harus Dimulai dari Hak Warga?",
+      "source": "PASBANA",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcjdmcHRJbmdpLVZIVGlYcml0QW1POUJDMk8zZ1dnV0hINmhiVEFaZzlvR01mRDJtbHNPdnJ4blNUQXdiWFJqbjZLOU5XWk1QenFOQnNBeXByUUNDdmxNdU01Z1BoMlE4Q3A0RVh0dHdBZXNkU2VvMDMxRElrVVZVWV9kN05KSUVkTU9ScGpCelROaWZ1Y1l3UXMzeEc3YWhPVDBuRGJJVm1rcWZBVEVPXzE2QTRwaEFxdzZ3Yk1yMmlFaEdWS29pSUNoWEQtRHI3RUJQZC0zWWRGRnFnY3M5VFdhLTRqNXF3?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-22T14:10:54.225783Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "38e47d99f3e296176bc931f9",
+      "publishedAt": "2026-12-22T05:54:00Z",
+      "title": "PP TUNAS Kunci 28 Juta Akun Anak, Verifikasi PLF Baru 60",
+      "source": "https://feedberry.com/",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOUFMSkxLMGpYLVBnd0lad296MnlEMVlLTWdyNkJMVzI2RTBpRzlxY1A4Q3ZhNm93YV9YeWZzNkNTN2hOSXU3a3VMRXlWNHQ3OFZpVm5lUjlqLTdQYWhtYnZsc0JmTW9vNTVWbmtwTG5uN1hZLXZjLVpjOEVCeXhnRkctdWY1MGF0Qks5NDdR?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-12-22T14:10:54.225783Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "5a02142478a1b24d468e2362",
+      "publishedAt": "2026-12-22T05:53:37Z",
+      "title": "Kriminalisasi Kritik: Batas antara Kebebasan Berpendapat dan Tindak Pidana",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWmZIbU9KendhUFRJdzBmZXdHbDdobVU5WXF4Ujg4NTVlZlF1OFduOFJwWEE3aTQ3cU5EbHoxUlI0SmNCdGJudXVRb3RrajhhZFJyX2hHc1NVeHAza01sUVBtUEJnZDlibnRiM3ZETW9Jd3JhSVQ1R0JDN0MwRlluTUE0bC1lSFlZU3hfR3pfcHFXVGgwaUhDRUF1bnM2dnhTaDZNanJSY3NVRllEZHhwTDEwWEVwcjRtV1YwdWRZY01vZFV5OGxqdkRnbDZRcXYzVVByWTJDSEtGa0E?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-22T14:10:54.225783Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "42894646c27165ae01b18f5a",
+      "publishedAt": "2026-12-22T05:27:42Z",
+      "title": "Polisi Tahan Ketua RT di Lampung terkait Pelarangan Ibadah",
+      "source": "Tribratanews",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSHNnbm9nTFBMTW1UWXBjTTBiX0ladDAzWThlZEMxb2k4QVZVZHJlM1QxWWRvWGF1SFZCLVRvWHFuUEMyLUdsYXBGTS0yczZRRlNSNlFTaHFEY1R5bFYxOXVJNWtYbUR6N3ZUdjM5cVlsU1duTFllVWpBRFNRanl2S0M2OVBydU9zQUFBS0tFQ1R6RFZOQkMxY0hDTFh1Tmdo?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2026-12-22T14:10:54.225783Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "83df334f0df9a31b908061c2",
+      "publishedAt": "2026-12-22T04:33:00Z",
+      "title": "Peringkat HAM Indonesia Merosot ke Level Represif",
+      "source": "Tempo.co",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYm45ZTlWMjcxZ0tZR1pvaW5BTE9jSlFkSGxPc2g4NkpZWElLM1F4SWZSUnVfaE9XUWVWQTNfOWdzNW1xYm5yS201aGhmb0dQblRSWVQ4RGdDc2NyN0hWM0lfd1M5SncxWXhBSnR0YWlJNzRkYW1LQWU3U0RWdzhhOVFhMnlBVzE5LUl4YWlVZUNEeGxnRy04TDFYNEZ2dldOUVE?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi",
+        "kebebasan_berkumpul"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat",
+        "Kebebasan Berkumpul / Berserikat"
+      ],
+      "collectedAt": "2026-12-22T14:10:54.225783Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "169071ed84abb76b87065d49",
+      "publishedAt": "2026-12-22T02:43:39Z",
+      "title": "Penghapusan Konten Kritik Karhutla di Media Digital dan Kekuasaan Politik Halaman 1",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWEUzeDJCT1VMbEk2eGZfb1RIV0Y5cU8xMU45ckFRNF9jSG1VMF9MQXRZQkF0TUd6LTlvdU5EcDJnWEVIaDhzR1RwRE9FX1NjV1lnX0tXb2QwSlhqWS1UTXV0Wms3TllIS3BULW45aTQ0UEctdUwtZElDQktTT05qc055NXpFZjllUmI4ZkY0eVJXcHdNazc3U25LcXkzRG02SkRzMkIzaG9id04xUDY3NUkzQlZ0RGt5dXVXc3pwQW5OMWs5YVVOdThGNEIwWjM3Q2E2Z1VqMFlsTWZa?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-22T14:10:54.225783Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "12120c8594d12a2f434120a3",
+      "publishedAt": "2026-12-22T01:32:00Z",
+      "title": "Balap Liar di Candipuro, Polisi Amankan Tujuh Remaja",
+      "source": "Rilis.id Lampung",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNU5ic3MxMXFGOF9vZUM4YWFtM3FFQ1NuSmJWcEE0X2ItTE85YkpPa09FTnh4YzJvMVhwMC1uSXh1X1NqdXRqMXVqRnBqemdvbE9fNkE4ZXpFazQ0UkItckgtZ3k0Y09qNTFQb3owZlV1RGo5eU5tMy1IS0RNd2NfcDZqSWVMRTk5M1I0VkNUbDg?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_berkumpul",
+      "subclusterIds": [
+        "kebebasan_berkumpul"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berkumpul / Berserikat"
+      ],
+      "collectedAt": "2026-12-22T14:10:54.225783Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "dd2ae7a37684850e6956e5f6",
+      "publishedAt": "2026-12-21T23:00:29Z",
+      "title": "Rekomendasi Tak Bergigi Komnas HAM RI",
+      "source": "AJNN.net",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HTXotM2xKRUxkVGgzREtETk9DZU9YZmtCcFJUdlYtLXJjTmlUZ1FxVF9kNHZ0aEQzdmFhRDVRN1NlV0hldEVCS2ZvODNEYndLeDloMEhVXzVtenpUUTlsQjVxcHY3emdRdFdKQ3BsUU9WZXBRaFRPSE9xeXRHZGfSAXxBVV95cUxQQUY2cmlybC1mQ1B5WDgxY1ZrOThBRjlrN3A0TmlON3c3S05GUXo1OEFRSmNtVzYxOGdkOEpTZE1qeWRkWTVpMFVKSzhuZEFuZk55MndwdzFTdDhKeGJLUEVNenhkeFZBN2d4YmdoSTdaSGJJYmtjaWh0NlA3?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-22T14:10:54.225783Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "55176a9994a02f61e7b68c87",
       "publishedAt": "2026-12-21T13:37:57Z",
       "title": "Kapolri Tegaskan Kritik Bukan Ancaman, Polri Jamin Kebebasan Berpendapat",
@@ -154,6 +435,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-21T15:34:21.126330Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "7d000dff5a14b217a9a09627",
+      "publishedAt": "2026-12-21T11:52:00Z",
+      "title": "Polri Segera Gelar Perkara Dugaan Penistaan Agama Panji Gumilang",
+      "source": "Tribratanews",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOHJhSGtNZENjcFAxNjBhMjNXLXNBdkdUMVZuNjZkbUFrQXlLN1cxUFlKclNCNTJZNVpnUl9IVlJCZFV4SkVDM2NueG1hME10dUMwdnlGb3NYbWNZR01zTVpCTFphWHBNdGN3T2xLYXdWcV9OVkVhYkNOdkZubmI4dnZ5SHNIT2p4SDJBUXBSeC05bjdINHFUT1hPTmo5Um5IeE9RQ01CRFM?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2026-12-22T14:10:54.225783Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -246,6 +550,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-21T15:34:21.126330Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "5da273bb0613c916dd32b1cd",
+      "publishedAt": "2026-12-21T06:04:12Z",
+      "title": "Kapolri Tegaskan Kritik Bukan Tindak Pidana, Polri Jamin Kebebasan Berpendapat",
+      "source": "OWRITE",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObURkSV9wallXMUpiWUhCRmJSb090blJZdDhneWxRVVFTUVVBbUxsd3FveW0zN1RmSkdXU1VaVmxQNGhMekwyU1dsUjc0SmVnTjZ0Tld2LUhHaDUtMWhLQU5VSWNvaC11RzMwSmd1Q1FIVmFWYWlKUFY4M0VlWGJEWWpHQ0ktVG84cnFSOXlqNng4OUFYYXMyVi1mWHcxSEx4ZjIxb2FweEs5d2NkbXFObTJYdmJEclBfOHBLeQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-22T14:10:54.225783Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -361,6 +688,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-21T05:47:19.599461Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "c0a133468bd826e5efc3dd4e",
+      "publishedAt": "2026-12-21T00:53:51Z",
+      "title": "Selama Dua Pekan, Polisi Tangkap 142 Pengelola Judi Online",
+      "source": "Tribratanews",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYU1rZEtrR1hKenB6YlhETjVqQi1rUnlHU1VnY0N4dURJcW4waFZpM1NWQUNGT09za3FkdW9WeWFPUGo5a0VOX0Y2RG5SbUdaSm1uM1dhRGRxVnR2YUxEUW9xelZPOGYxT3dtM0M2N2M3YWhZMXdncW1yamRWTWZYWlNMZWl0N1VUMmpkMWkwY1BCVm4wVFFYVEJVakpNT0E?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-22T14:10:54.225783Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -545,6 +895,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-21T15:34:21.126330Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "5e1e9aed0ffd6cee125d499e",
+      "publishedAt": "2026-12-20T12:14:26Z",
+      "title": "Kadivhumas Polri: Kebebasan Berpendapat Dijamin Undang-Undang, Mari Jaga Keamanan Bersama",
+      "source": "Tribratanews",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdnJpcTNJRWowbEhxR1hNRnBEN2RzcXNUaXp1VmNfbHR1cUU1V3FFc2dFWTQ3cDQyaVJLVHBfS3ViSWhlS3hrYllyLXZBUzVpcFdxLWhXZTFjTXp5QnpIYUNELU9EX1FfNTU5QndsVnJxc2dGb3NndXNBN2JyVlB6NkVvdlcxa2NoUWZLTVlwM1ZxTnVzaWtEeVFmVHRRQnZZZk14MFlkV2czbGh5MGN4UC11bnZfSlhyQ21DOWNEX1hfa2J5VS1B?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-22T14:10:54.225783Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""

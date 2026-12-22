@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-22T00:43:13.520648Z",
-  "lastRunAt": "2026-12-22T00:43:13.520648Z",
+  "generatedAt": "2026-12-22T14:10:54.225783Z",
+  "lastRunAt": "2026-12-22T14:10:54.225783Z",
   "startDate": "2026-01-01",
   "refreshHours": 6,
   "mode": "incremental",
-  "feedsOk": 0,
-  "feedsFailed": 16,
-  "totalStored": 4192,
-  "totalPublished": 4192,
-  "newArticles": 0,
-  "warning": "16 feed gagal; feed lain tetap diproses."
+  "feedsOk": 16,
+  "feedsFailed": 0,
+  "totalStored": 4208,
+  "totalPublished": 4208,
+  "newArticles": 16,
+  "warning": ""
 }
