@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-22T23:12:16.268789Z",
-    "lastRunAt": "2026-12-22T23:12:16.268789Z",
+    "generatedAt": "2026-12-23T06:07:44.524795Z",
+    "lastRunAt": "2026-12-23T06:07:44.524795Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 4230,
-    "totalPublished": 4230,
-    "newArticles": 22,
+    "totalStored": 4238,
+    "totalPublished": 4238,
+    "newArticles": 8,
     "warning": ""
   },
   "clusters": [
@@ -135,6 +135,121 @@
     }
   ],
   "articles": [
+    {
+      "id": "1af4f210a0746c19296f860e",
+      "publishedAt": "2026-12-23T04:46:00Z",
+      "title": "Dedi Mulyadi: Ayo Warga Jabar yang Malas Hidupnya Malah Main Judol Segera Berhentikan Kebiasaannya",
+      "source": "Pikiran-Rakyat.com",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWFdJT2w3UWZiczk3TlRlbGJiUGJEV2liQWZjUUFQYWhLbDlBTUFyQ3dGaWYwUGNGcklFSkJ2aFNLdDFJejBtVlhCajNwaXBPT3BvU1Rnd2dtS1h1VE9hOUtOVUozZlNnVmxKRkNNTVo2bUVGZm81SE5ab21vdmRkWWxnSGxaVk9IN183eDVvazNWZEZGMzhWbTFzSzhjRHQtQlRKMjQzVGpkdHVONzloR210VnJYZUMzNldaYzY2akRQd3JoVy1yVURHV3FyUFhBVnBoX2VVZDRLWEVLSW91Wm9QYmM?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-23T06:07:44.524795Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "572d1608442ce798b54125f7",
+      "publishedAt": "2026-12-23T03:00:40Z",
+      "title": "Seberapa Bebas Kita Berpendapat? Menakar Etika Mahasiswa di Layar Menfess",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVWI2TG94YTI0ZlRyTDBveWtXVVhBeGlpOW93YXktZG14M1BJVTBPR21wYmtsbjdZem40STJFdzVqaEpGUlZXSmRrcW1jTWlhX0tfenNrOTlfNFFNSXBYOEdaOTFONXBMSzlWbk01NnUxajFWNENUdllfVEZFaG9JOHdnc1o3LVFyaEl0SlhaWVVkdHFET20yR0xTNm9lX1E1S19XSllLcmpFRzNGTDZYU2Y5eGJCeXJKSWJhSlVWMjI1TnZiN29NQU9KV1VhSGZVQ3cxbzdVVk0?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-23T06:07:44.524795Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "29e6ac85f3af8e5f1d563efa",
+      "publishedAt": "2026-12-23T02:41:27Z",
+      "title": "Mahasiswa Papua ultimatum PBB dan RI dalam tiga bulan penuhi lima tuntutan",
+      "source": "Jubi.id",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZjFVNENRV3QzRGgyMS1JRDN2bWJaZFQxalVOZi1wcVFNMmxpS3dtLWlraFRneUIyVjEwVXYtUUtJWG9JbmgxdmUyRHFVXzBXLUlEOEdqbWh3X3RFdEdXQThUbHVkdWFUUWs0Wk8xeWlfLThaWDJIeDZ1MTdlZnJmSmw2b0tnX0Q0bkNXV01wa2tOZ29saHdrRkU0d2FmWDFZa3daNEVCSVV0ODlMZ2NuZkVKM0xnWnYwcUNj?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_berkumpul",
+      "subclusterIds": [
+        "kebebasan_berkumpul"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berkumpul / Berserikat"
+      ],
+      "collectedAt": "2026-12-23T06:07:44.524795Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "efc7eb646cbc2f8cf276b715",
+      "publishedAt": "2026-12-23T02:22:14Z",
+      "title": "Tautan Rusak Picu AI Agent “Meltdown”, Riset Ungkap Perilaku Berbahaya",
+      "source": "Telset.id",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2VqXzRucmFWRmhyRDR1Uzc2QXpyMTQ3QllUb1Z2bmQycUpuYTh6a3ljcHRyWFMtdHdkY0g1ZXJKM1N3bllEZzRHck1wenVrNGlUaUpkUFh2a096S1FMb3FXRnV0RTRxZklPbEJ4M1dUcEpnWkxXc2xlTnBlallNbDhHVUlUR1hMaGdFempEcXhyVjZvTWZNRA?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-12-23T06:07:44.524795Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "3d9939629949399a7ef74f1f",
+      "publishedAt": "2026-12-23T01:44:00Z",
+      "title": "Satgas Tim Penatar Pemerintah (TPP) lawan disinformasi mulai bekerja Januari 2027 – 'Ini seperti humas pemerintah dan rawan bungkam suara kritis'",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CWkxES1hHV0s1a0IyWER6czNORm9LekxwV1pkdHJJaXd1S0JFREpLWnFQQTdzclpKQWRRSXNNX2JSRlM1cFBFOGRYNzh6cEUtNjdxX1QtX1hYU2xMcXA2ZzZB0gFnQVVfeXFMUFBPUjh0VFpOX2dHZWlHYUtkUWcxaldMbUE5cFZvY0NaVnZjOWRMbTQwa0xNd1pZNVJmY09OV2FHWmhoUEMtRFUzWVdjYl9yNXpmdVZxY2x4OU5wT0RrUkpPcjJxcmtwTQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-23T06:07:44.524795Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
     {
       "id": "88dad6f75bb8b1c1c7a44b1b",
       "publishedAt": "2026-12-22T17:06:00Z",
@@ -619,6 +734,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-22T23:12:16.268789Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "44dee7bf497ddd1eaa345600",
+      "publishedAt": "2026-12-21T14:35:00Z",
+      "title": "Fetty Anggrenidini Ajak Pelajar SMK di Bogor Belajar Demokrasi dan Cegah Bullying - Ayo Indonesia",
+      "source": "Ayo Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNm43bXRoak5GTkF1ZnBBZjFXSFpfMEdKOFhlbUlZb2tRcUpzTExhbU85NWhzRVZub2VERnhmSXJwOXpsNEhWRnpfOFNzSi1VRHB0VnpkY3J0SEdadUVUeUFXRzREMFNWektMY3NNa191RzEydUdLeHZjRDFCdi1pb0VGZWpTLVYwcEEyYzQxVTJ3TW96N1N0b2JBWjN1Um9NU2w2R2RWV3VpR282ZWszUHIxMDU5eUNVMGxzRXZuODY1NDRaS2xmTDVn0gHPAUFVX3lxTE5TVXdVektzUGhUaVZzWVNxUl91SUhtNGxXMHZhWTVjWkp2ZjZ1YlZ1SzF0NHdCTllfdnQzSUpuOHZUektHUzk1ZlZtOERtakx5aHN3SEFQOXJ4S012X0hnR21xUFhrQ1Z6LVhIaDBNNlZGdlluQXVIT2F1NXVHbXFfMFdEQllNRGlVVVNKRzFaZEJRMTMxMDIxYWFVMk13NzN1MmZtYUdiQzV1TGpwZVVsY2hkRG5wZ0tkT2Nvd2U4Rnd3aUpoQ2hGaXZObkJ0OA?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-23T06:07:44.524795Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -67868,6 +68006,29 @@
       "reviewNote": ""
     },
     {
+      "id": "4977d1ae40aaa9550fd85678",
+      "publishedAt": "2026-09-11T07:00:00Z",
+      "title": "Abah Setu Minta Maaf, Laporan Dugaan Penistaan Agama di Bekasi Tetap Berjalan -",
+      "source": "Wawai News",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbzl1TC1TSHZmLWF1SUhYNkVsV1VyNnNJN2tDczRvZ2VaMlI2TU5qTXB2NlZwa2ZDcDBqLWVOVzFYNmJnNHgzZHhSd2dIaFJaTDVPVGhsemF6cFktbXJVTHQ4U1NZdmV5TVFzSm5SY0QxN0VGOTEzdUp0elRyZzRqdVp0eWJfeWtHVWtIOE54a0paSzM3cERQd01NWTJ0Yms?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2026-12-23T06:07:44.524795Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "c996364bf768ba43bc23691d",
       "publishedAt": "2026-09-11T06:27:34Z",
       "title": "Polisi Pastikan Kasus Penistaan Agama Abah Setu Lanjut: Laporan Belum Dicabut!",
@@ -89488,6 +89649,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-08-31T23:07:12.746081Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "e3ac1443b6370dd1fafc62cc",
+      "publishedAt": "2026-07-02T07:00:00Z",
+      "title": "Terdakwa Kasus Dugaan Penistaan Agama di Lebak Jadi Tahanan Kota",
+      "source": "IDN Times Banten",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRkRhNWJ0Q1V6ZmdLTmU3WGJTNzNXSlJfYVpBNndlZEx3X3BTYWxfUFROY2kwc3JGTDNLSlZzS1dwc0pfak9maWhWdXhISjJQeU41aUN2T0gxU2ZOTmFCUDkybEdqRGdzVkZaMzFtS2N5VUJ5SnlWNncwWkE5R19nYlhQczRPbmJEaVZldERVSEtlbGtfanowUmVsRkZiWVFNNXlhUngxM0JWeUNvdUxjME1yT2VZMGNZa3NQdtIBwgFBVV95cUxNTlhjd3lfeVllWl9ENlZHMkJjanUyYnV0YUdUQS12TTNVRzU5UERMVGZjamM2M29yYTktczFmY2lZdGR0cktXdDFpRER4UUJ2WHpQTXdYN3h4cHcyLW1HbHBVeGdSVEhSa1YxYVdoRXM0cTJTQ1RmeWU4WjlZeEc4UkJKQUtMeklpdU8wNzRpYTFDZEVHN2YyRC15Q0dWZWtsc01XYUh2VERHV0w2d1p4dEpVOGd1SV9NOHZ4N3BoWHhGQQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2026-12-23T06:07:44.524795Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
