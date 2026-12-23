@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T13:55:36.625713Z",
-    "lastRunAt": "2026-12-23T13:55:36.625713Z",
+    "generatedAt": "2026-12-23T23:03:58.106747Z",
+    "lastRunAt": "2026-12-23T23:03:58.106747Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 4259,
-    "totalPublished": 4259,
-    "newArticles": 21,
+    "totalStored": 4262,
+    "totalPublished": 4262,
+    "newArticles": 3,
     "warning": ""
   },
   "clusters": [
@@ -135,6 +135,29 @@
     }
   ],
   "articles": [
+    {
+      "id": "d679e65e9506b8ecc95a9ccc",
+      "publishedAt": "2026-12-23T17:33:55Z",
+      "title": "Rencana Diterbitkan Perda dan Perbup Media Bojonegoro: Ancaman Pembungkaman Media Lokal atau Sekadar Formalitas ?",
+      "source": "Suara Bangsa",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYnpKNm1PRk5XREFyUnBTZDdTVUF6MVA3XzJZeUVaaVNzU1ZyLVl5TTRNSnVpRV92dUZ2QUJXS002cEdEbERDb1FYUmlQSU9zaVE4MVJJVWx0T0szbFU5cjRsT3NQWUhRSHVQLUFaNDZYLXZETXdGeTlQMkljU29YZ3JkNVRGSWhBcDI5UTBveUVyMGZTVkQ0azhkN1JIdVdXNEJqYmc0SC13U1pHNVBTY2VNX0xhQUl5WTJxeDZmQTVrdjJ0Q2pnUE5zTVctUEdkNF8tblhBRG9tbmdLOWFTNjZJaVcwTE94?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-23T23:03:58.106747Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
     {
       "id": "93006878d0760fb128b026fe",
       "publishedAt": "2026-12-23T13:03:04Z",
@@ -297,6 +320,29 @@
       "reviewNote": ""
     },
     {
+      "id": "dd1ef33a8b18bbf07412c153",
+      "publishedAt": "2026-12-23T08:17:07Z",
+      "title": "Weird Genius Rilis Album Perdana dengan 19 Lagu Eksperimental",
+      "source": "Lensa Hukum",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HVWk0REtqR25SalVibnZieTMxVzBfOFk0UDF1RHdQVUVla1M1ZG1KSzFES1J6cFEwdElFeE0yX2tkYkhQOC1NNFAwOVVCTVk1ZGxXVkJ5ejhtWV9GeXlBQmM4N2R1THItdmY4UThpbkZHUkk?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-23T23:03:58.106747Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "0b15cfde2d19236c5b03082e",
       "publishedAt": "2026-12-23T07:54:00Z",
       "title": "Profesor UMY Tekanake Reformasi Hukum sing Adil",
@@ -430,6 +476,29 @@
         "Sensor Konten"
       ],
       "collectedAt": "2026-12-23T06:07:44.524795Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "4fb4d12d1a3b22eab0f567c9",
+      "publishedAt": "2026-12-23T03:39:00Z",
+      "title": "20 WNI Tersangka Judol yang Beroperasi di Malaysia Ditangkap Polisi",
+      "source": "law-justice.co",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcHNRWEtjaUpDc1dKUUJfdzgyOGFkczNfREU1Y1pJNkdCaGJyU3dBTFpSWk84UENtWmJVTERkZ0tKMTc0bDI0bkRJNjNVSkpJNTdqYS1YYTRTc1JZWDhvNWZySXJWYlRIc1ZReml5QkFmMThZWTZzOEN3Y3AxMUJZSzc4THdVb204Y3hwdXM4RlBoNGx0dEZRYVFYbnN3NmhPNXBadmFGQlhKWW92cVNz?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-23T23:03:58.106747Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -5232,14 +5301,17 @@
       "description": "",
       "primaryCluster": "digital",
       "clusterIds": [
-        "digital"
+        "digital",
+        "sipol"
       ],
       "primarySubcluster": "doxxing_intimidasi",
       "subclusterIds": [
-        "doxxing_intimidasi"
+        "doxxing_intimidasi",
+        "kebebasan_ekspresi"
       ],
       "matchedQueries": [
-        "Doxxing & Intimidasi"
+        "Doxxing & Intimidasi",
+        "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-19T05:20:27.325405Z",
       "reviewStatus": "Belum ditinjau",
