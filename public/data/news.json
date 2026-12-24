@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T23:03:58.106747Z",
-    "lastRunAt": "2026-12-23T23:03:58.106747Z",
+    "generatedAt": "2026-12-24T06:14:22.496567Z",
+    "lastRunAt": "2026-12-24T06:14:22.496567Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 4262,
-    "totalPublished": 4262,
-    "newArticles": 3,
+    "totalStored": 4268,
+    "totalPublished": 4268,
+    "newArticles": 6,
     "warning": ""
   },
   "clusters": [
@@ -135,6 +135,75 @@
     }
   ],
   "articles": [
+    {
+      "id": "510e75861b3eddaad71007ee",
+      "publishedAt": "2026-12-24T04:49:48Z",
+      "title": "Kebebasan Berekspresi dan Tantangan Penegakan HAM",
+      "source": "RRI.co.id",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY3JyaHNuUW1FQ0pveXRwcEl6WjhMb0p5WFo5bE1CcGxyTUZQSFU4Tmh3VXd6YkIwVzh5dldnaldQWjdMVnBUMl94cVYzbGJTNEFjTXcxVHFDMmxwOC1HVjZfWFRHZ3FxQ0ZxV1pyV0pQRjJQU2ZoaWhjZXprRXNYSDZTanpZVERWT3pqblFfR3RMMkRPTXFMQUxn?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-24T06:14:22.496567Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "4fed651a2ffbff4dc1d854e6",
+      "publishedAt": "2026-12-24T02:40:24Z",
+      "title": "Pengamat Intelijen Tuding Jokowi Kendalikan Dua Poros Makar, Gibran hingga Listyo Sigit Disebut Berperan",
+      "source": "Inforiau",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbU1iLWdNZlZ1M0J3MkNYeUU3V0EyZlJkbUJUWG15THpqSnBqUVVRMk1RT0hrQklTNVRvRmpuLWwxNUg1Zjh2S210Y05Rdk4xZU8tX3Z4NDJpd1A5SU9PTHlreEpid2k2Z3JFeEhLT0RiTzI5ZEhhOTFVMlJ3ekdzRGl4OF84TTR2NU9hZDdKZzZZTHpLd1dWYlRXME5OY1pjdXVjUGpDVGRwdnBCZVNBUHQtd3lJdTZBYlpWb0hrVUZlX0t2WTBqR3NVa2RoQQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-24T06:14:22.496567Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "d18fbadbd6894a1b7d7aff4a",
+      "publishedAt": "2026-12-24T00:30:00Z",
+      "title": "Bersih-bersih Jejak Digital demi CPNS",
+      "source": "Tempo.co",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSaVpvRGY5NEl0Sk9CS2NyblZMX0hiR0tFd25rSmZ6bHdPbUZGcjBpdzBiWFgzYjRBRk10UTVRVkZnUjNnOFNkdGp0OXh5U2lMMi1HS1hBZFJPWVBSbHA0b0ZWem5rSlZsaldKVWo4dzFDRlpvdmt4dW5ldXdKbzQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-24T06:14:22.496567Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
     {
       "id": "d679e65e9506b8ecc95a9ccc",
       "publishedAt": "2026-12-23T17:33:55Z",
@@ -476,6 +545,29 @@
         "Sensor Konten"
       ],
       "collectedAt": "2026-12-23T06:07:44.524795Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "fe1f37641bdfd917c634bfe2",
+      "publishedAt": "2026-12-23T03:42:00Z",
+      "title": "Keluarga Jadi Benteng Pertama Cegah Judi Online",
+      "source": "Katadata.co.id",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOTg3WXlrMHl1ZE9zclZEVGQ4dVBaUkl3aWVUX2JzUWxueHQyMGEwaDBNd1NzV0hiVTlIaXB3bWp0VjF2NDNWMzZpOTRlYUFXMDI2bW90bWx4ZndUaHQzcG9YWmdET29wa2xUUjV6ekNqR09YQnR2aFFZTU0wR2ktTzMzLUZveGFoUmRuc2FKbXpSY3RZVmhUSG5BU09ieGN1T0NxedIBqgFBVV95cUxPaWsxbGFybmhJYldURGlmbFNKdGlrSWt6aE9ZM2xCOW9vT21NODNudm5NeE9QSWhLWHlzVDB4aXhmTjU1STFBbnR5Vk8zaF9Zd01aX3VGdTh4WnFyZk5GUlUzVDg5dzdRVG5QV0xDSUt6UHA4V1lrVGZONTJ2ZjI0TTdSZ0hqclhCOWttVWpoR25qX2ZONXZkOWZKd1d4NGpicTZTN0xEMnRhZw?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-24T06:14:22.496567Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -962,6 +1054,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-22T14:10:54.225783Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "6cb6c132e998544b4359421f",
+      "publishedAt": "2026-12-22T06:54:20Z",
+      "title": "PDD ke-7 DPRD Kaltim, Arfan Ajak Santri dan Mahasiswa Sampaikan Pendapat dengan Etika Demokrasi",
+      "source": "Viral Kaltim",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUjBrTVh0cEFjbjZPMHVPYklFbHc3NjdNaDJoTU1MZ2w0dnN0OXJxMnRCQW5iYkw0X3JRVWgyYXliX1hxVXBlZWRTSGlqQ2hrYTZsOFZZbnJDWnowQW5ieFFJTlJfMEI2VV8tMHdJU2JnaDJXMDRaUWUyTWloVmVsaWRSbVNNUGh2dEx5cjZHSDNOYlhRXy16SVlHNmtyd3BBbWFTUWR4MkxQYkc5Zl8ySEtlWDJiSElwT0Ew?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-24T06:14:22.496567Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -33470,6 +33585,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-11-01T13:35:29.803163Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "2ed5907a1b6b9d11c6257bc8",
+      "publishedAt": "2026-10-29T07:00:00Z",
+      "title": "Polda Sumut Tetapkan RDLG sebagai Tersangka Dugaan Penistaan Agama Lewat TikTok",
+      "source": "Newscorner.id",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUTdPTTA2NHFRU1dLVFlUd3BCenBpaU5tZDlBbU1pQnZUVllPMWd0X1FNVkt5ME9sODFsOVI1MWJPTzZBWTBuci03YmZ1SFpWMWdCdzJiajNYT2lIckQ0eHlONzZmUFZUVDJkRlh3YjNrUzVvbVV2Ym5NVmdOQUJNV3dLQ251OURGb1I5c1doNWdZOTVNTmJ3ampFTVdPbldQY3JHRjFXR1RTUQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2026-12-24T06:14:22.496567Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
