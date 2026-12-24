@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24T14:03:11.409586Z",
-    "lastRunAt": "2026-12-24T14:03:11.409586Z",
+    "generatedAt": "2026-12-24T22:59:41.221951Z",
+    "lastRunAt": "2026-12-24T22:59:41.221951Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 4284,
-    "totalPublished": 4284,
-    "newArticles": 16,
+    "totalStored": 4291,
+    "totalPublished": 4291,
+    "newArticles": 7,
     "warning": ""
   },
   "clusters": [
@@ -135,6 +135,52 @@
     }
   ],
   "articles": [
+    {
+      "id": "25e61cb297bd80a41c6487b6",
+      "publishedAt": "2026-12-24T17:08:00Z",
+      "title": "Menjaga Marwah HMI di Tengah Pusaran Konflik dan Penggiringan Opini",
+      "source": "Nusantara News",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR1BOLVhoUlhvT0tDUHBnRTVnV1NiMnFXbWpzenNxWktrSTNxby1OLU5PQy1iLTF5QkphNDc1VkV2WUZvNFVuMFREOWZSTEJaN2VBbklTV0xTT29qeEM1S29kRXpRT0NVeDhJSXExV05WZ00ybzhpWWhUdG9iQm9SRDlQTllGcTkwR0loLXZBcTlhcHFEX0xz?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-24T22:59:41.221951Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "eeaf1ac214d008089dada9fe",
+      "publishedAt": "2026-12-24T14:28:03Z",
+      "title": "Buntut Live TikTok, Warga Puruk Cahu Diamankan Polisi Terkait Dugaan Penistaan Agama",
+      "source": "Sudut Kalteng",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWGNfODF1c054UWU3aXBuNmdYQS1UdGxTTWtnRjA5MEJ3aTFTQ21xRzlVbDBfUjBZX293VXhodWhxTUpPZXdYeGlzNXZxd2ZYdXJ2RWR3LU9menh3d0tfWFpIT3ByMnFVRUdUNkcyLVpEb0s5NmFIc3cxVHlKbHhmTmFGM1FONm0yR2VIeEF4aUZIYzdJVm16MFBrRmVEb0hYZ3cyMnczSUJzc2Z5ZTBkZHI5Z01oeW1vNXVzd0k0WmhnVU0?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2026-12-24T22:59:41.221951Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
     {
       "id": "0f66302e4b5f6ee829c9fe4d",
       "publishedAt": "2026-12-24T13:53:25Z",
@@ -269,6 +315,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-24T14:03:11.409586Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "6b77d4c8ab8fec0b99c2b962",
+      "publishedAt": "2026-12-24T09:51:30Z",
+      "title": "Eduardus Nahak Bria: Kritik terhadap Wartawan Sah, Dugaan Penghinaan Tetap Harus Diproses Sesuai Hukum",
+      "source": "nkripost.co",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR0swaHA3V29waElDc1RGYTVBS1hmbFJzWHl4Tmp3TWN4Snc3dlpFZE9uT3NOWGJJZ0tudWdPSnZTYnQ0Z1c4cnpDcVpsNGNUMVFzU3RrOUQwbGRIa0ZpUHkxS3J6T2JWTVhkQUx6UkxMT04yY0VNaC03THFNUUZOYnBZZWYtc0FPMHhGeUItajRyTlZDSEU0eTRyNVI3OWJGX29na1RxUW44VFdKMUVJcUFval85djZ4eF9YWU1hd3pZOEkwTDhuTG5HcC0?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-24T22:59:41.221951Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -550,6 +619,29 @@
       "reviewNote": ""
     },
     {
+      "id": "a17e628d1eb6785589706e2a",
+      "publishedAt": "2026-12-23T14:53:48Z",
+      "title": "Bukan Sekadar Turun ke Jalan: Membaca Gerakan 28 Oktober di Bundaran HI Halaman 1",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYXlwZDJvSmtCZDB4NGV5Z3puOHpDUHY0dnJlU3ljY25TQ01qc3JXVHJoRGdBMFlxRUFFQzBXbTNtRVI0MVM3WGhuOG0xbE1sX2tfcGNRUWpiVkZkRjJFWWpLeXJFaHVoRFdJY2kxS291OVVPaWsyQkhkY0UtTW1ET1N2QzN0SXNFRlB0d2lXckYyNnAxWm02eW1VVWl5LW5fMktmdGFFYU1QV1V4VWpyZ241US1pSnltZEhfQWZuWnNaWTZURjcweDZjbER0R2piNjV6bzBET3R2Ulk?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-24T22:59:41.221951Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "93006878d0760fb128b026fe",
       "publishedAt": "2026-12-23T13:03:04Z",
       "title": "Pemkab Lobar Fokus pada Regenerasi Budayawan Muda",
@@ -711,6 +803,29 @@
       "reviewNote": ""
     },
     {
+      "id": "f96c5c176a1c30897c079def",
+      "publishedAt": "2026-12-23T09:37:14Z",
+      "title": "Pemerintah Bentuk Satgas Antidis informasi hingga Kecamatan Mulai Januari 2027, Kebebasan Berekspresi Terancam?",
+      "source": "arikamedia.id",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUTF1eExUcXA0TnMxMGtXSjdGWG51b25VbjZvNkVValdzdUlCYV9FeTFnMmVVbW9vbTl4VzVFSkxmUHZmQTRSNmdKU01kY3diQU9NbE5iNkJuQmdYLUJHV0F2NXRQanVFaFBkdGRBbEVhQ3ZPSkF0eGc0OU5CQkdLbzFwbkg3TXVic2NzVEViS1h0R1pxazZtdDFUSXBvZzV1ZktnTWVEZFVjTzRaN21zX2VTYkRGT2FQMEc4V3hWLXYySWt2dGhuMFUzWG0?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-24T22:59:41.221951Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "dd1ef33a8b18bbf07412c153",
       "publishedAt": "2026-12-23T08:17:07Z",
       "title": "Weird Genius Rilis Album Perdana dengan 19 Lagu Eksperimental",
@@ -729,6 +844,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-23T23:03:58.106747Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "20e48c608a109e05273e9e4b",
+      "publishedAt": "2026-12-23T08:00:00Z",
+      "title": "Generasi Muda NU Ajak Sampaikan Pendapat dengan Menjunjung Akhlakul Karimah",
+      "source": "Tribratanews",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLUdfT1FrYUQwQ29TSVZ5YnJfNk9LcUFYdG1McF80cnViQzBiZDU5RkNhcWxITTVkajZIMFdtV21PTlVaQkVVYzNGaE9EMXkxLUNiZWRoWDFCVTdzRUhXT3ZWUkIwYWFZcWNPU19nNkI1dVg1RTFONDFBNWtfOElvUTAwSmplZnpWaDVENG04V3VqNWtzcko5bTJxY1NYbVcydlVBUFZ0MXdxQUVjRGE5Rkw0OWxScTg?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-24T22:59:41.221951Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -61998,6 +62136,29 @@
         "Kebebasan Berkumpul / Berserikat"
       ],
       "collectedAt": "2026-09-25T21:38:04.473739Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "cc86795e917141c8662b67fe",
+      "publishedAt": "2026-09-22T07:00:00Z",
+      "title": "Polres Jember Selidiki Dugaan Penistaan Agama Terkait Pria yang Mengaku Bertemu Allah SWT dan Rasulullah SAW - Bintang Tenggara",
+      "source": "Bintang Tenggara",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMVNGbW44S2lJUE90RkRIY2Nla2F5aWxHOHFrcTBmMThuVTdLYksxNUFFYzZyek0yanNWZ3U4RlNZRXlMRVlpYTVGRDJNT2owdm00RUk3dFAweVNhZ3ZFcmZGV1hoU0E5TVdCLVFOVDBxa0xObThUeGlnMXU1ZVpCUXRjN29HSDkyczRjMEVLYlVEa0VvaWFRMGhNbmh3cG8xU3lrNTh2MGFBUXBoX3lua3FLMWJ3eTVmXzlwOWJWamNFMzd5c1QySXlkcUxMMjMwZW53aEw0VkhmdXp4d2thWGVZV1JSWVZweWw2V2tLTdIB9AFBVV95cUxQdWFqa3FZVHl1SEdKZU8xVG1yVDJrSDRzZXc1NmtyUUxxazNQNFZVckNFVUNLckJfMV9fZEdoWlBtV0M4TVZZNzB3cEZ4Z1lpcGg4YlRNQWd6NFo3VUdpbktVRmZCLUoxUlU3UUs1UTc2S1ItM3Uyc1lzUXNDRDJQWFNJaDNTSnNNU1ZpS2hjelUwTFZYbzc0T3VGOEVmX29xR1RLLXl6UHNPcFNjN2JWWDhmazRPSm5laDJ0aXR1dUVJZkIyX0xaUjF3NnItdVVhNzVuY3Y3Q01VazJkWnRFRXloUEppY3hfdkdQUmV3dXV2UlJm?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2026-12-24T22:59:41.221951Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
