@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25T06:12:40.043938Z",
-    "lastRunAt": "2026-12-25T06:12:40.043938Z",
+    "generatedAt": "2026-12-25T13:57:12.340644Z",
+    "lastRunAt": "2026-12-25T13:57:12.340644Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 4298,
-    "totalPublished": 4298,
-    "newArticles": 7,
+    "totalStored": 4310,
+    "totalPublished": 4310,
+    "newArticles": 12,
     "warning": ""
   },
   "clusters": [
@@ -135,6 +135,190 @@
     }
   ],
   "articles": [
+    {
+      "id": "5d2abb5a17d8379afc9b6486",
+      "publishedAt": "2026-12-25T12:38:09Z",
+      "title": "Hoaks Menimbulkan Kerusuhan Papua: Tantangan Hukum Etika AI Atasi Deepfake Halaman 1",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMkY2dlNyeDRPSkE0cnlzaDRhREpnTFZWWWRONnZ3TEppTXdvN1BNdEQ2d1pWLVFMcjBJd1FlZzlVZ3pKcGVFOUFHTjBDdkpfd3I5VndSVllsQlp3bnZtN0pEVmRBZE56UmlFVG1jdGdIX0VDX01JVnROSFNlY092V1BTZDhIU0lvRVd3RW5OSURCS3hpcmFMem00Vmpld2MwbjVmT3QzX0VYUm5sRTJjN0lsdDhXaG80UWJxclJ0dDlIUUZBUUM2WHBTSVc4TXJ2NXdZd3NiT0NTT09OTk9MZlEyYw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-25T13:57:12.340644Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "f28c7693198bf5ccb0565d69",
+      "publishedAt": "2026-12-25T10:33:08Z",
+      "title": "Komnas HAM Panggil Dirut PT SCY atas Dugaan Pembungkaman Pejuang Lingkungan di Aceh Barat",
+      "source": "AJNN.net",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSzYyNGJ3T09mbkZUcXg0Y25DSWx2c09iQ29Xb21UQUFSWDN1Q05yR2FlVkd3VnBhLXRjV09VVGptZU5aS2JDSVhzSWJWUjluUWFjaGlsbnU2Z1JDUVNPRGVCNXVYTi1lZ056aHZkZXI3Q2lkTFEwMEE0VHNGSC1OYVJSZjU4ZHoxSDRITk1hb0tvNXFyVEk3V3A0X3ltR2QxLWk1V0JJT0lSM3FVSE04dzQzZWdFSFR5eHdic1lpeDJEQWJB0gHCAUFVX3lxTE01NVZuUm1OdzNoY21jS2tFdk1jVlFjc0lkcUNDTUtUZFRycy1QbXotT1dwa3dPSjZaYTlxYVROSmF0RloxMTZlUGR4NzlubWNQcXZacWtQX0tXdlR6eVdscHdpT3FrazdhNk9GaENBOUUweExyRW5VQUpiam1OMUU5NzhFSWVRNlRCT1l2X0U2cVhKblBTNDJhM1V3UWZMcGRneGJaSnVRVzZDSm9rSUhuTlhRSWs2bURHb2F4TVRzNExB?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-25T13:57:12.340644Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "264e334fa0765e4010bb46e8",
+      "publishedAt": "2026-12-25T10:13:19Z",
+      "title": "Polres Berau Perketat Pengawasan Judi Online, Diskominfo Siapkan Usulan Pemblokiran Situs",
+      "source": "Berau Terkini",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR0tieDJiZkY0Q0JJOEk4UGhWSVRnaG5rMlVsQjg0a3JJNlhvUE1PS0l5cWFvRWg1cVNfOWg1ZF92Zy1GdUxISWNKekJlcGZUY1c0d1lqZkV1RFhhUGs3V3FUTkJhR0RQbm9OZXpFSEZhWkVSYldSVlFUa1NzVjNtc0ZJUUVERnNkd2FWVVoySFZHVGNqdlk4TVBTS3A5WXpfX3NhNlJtUjI3MldVTC1HWTBNZ0ZXVHM?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-25T13:57:12.340644Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "7e850b3963b0c95c0e48521a",
+      "publishedAt": "2026-12-25T07:26:52Z",
+      "title": "Cinta Ditolak, Diduga Teror Digital. Laki‑laki Ancam Sebarkan Percakapan Intim, Keluarga Korban Siap Tempuh Jalur Hukum.",
+      "source": "https://seputarindonesia.co.id/",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZzB1YlVjSTQybS1FMUhiMzdYTkNkSWw0TGtsd2Q0dWdJbDdWOHZYTHpxU0otYmsxN0w5dFQ0a1Z3eEZjc1BTdmFTbUV3V0IzZjJublZmbHVQUTQ0eEhkNEdpaXNnM0Zrc1V1WTVpQ1lnUXVCc3hGbDhBelBKMUJXbno3TzhNd21wYV9EbldWemFyNXctczYxOFN6ZC1JMmdsal8xTzRXLXNldmJneHVOMGd4SGdzS0EwR3ZxaTNIcDhEZ2tlSWs5d2w5WU5Za0NFaGcyX1pqYVE1aXNWak9yOUF0M0ZkWVY5dDVseUxDSG4?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-12-25T13:57:12.340644Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "1b9fc81a545d9c916fdd9550",
+      "publishedAt": "2026-12-25T02:20:35Z",
+      "title": "Polisi Ungkap 5 Fakta Surat Wasiat Steven Stefanus di Ponsel Sebelum Meninggal di Rumah Enji - Sapos",
+      "source": "Samarinda Pos",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbVYwS3hJT3lCa0ZYR3pMQ1VGcEZzT1h0THVfanNZVm1ybGJXcHBvcXZXQjBkSUNrd2xHV2ppLTdMbVNNNUFIM05ScUY2YnlPVHhjTHBuUTBOSTlVVGRHYUswMkRsVUtHeEJUeVJwVmpVbTNWcVpDVHNoaDExRTdWQzlJWjd2T0ZpdV9GY3FEWDgxYnFJNmdkSGdGZWRDT1BhZWNpeEpMbXBHT3NvajNmVHJtMS1TNEpfa2ZjajZLcTZDV1JKbjFjaEcyNlRzcEFRd3VWc2E5ZVHSAd4BQVVfeXFMT0xmOUFVWE5fdTBrNm9LeGJJbHRjWTBHN0NYR2VVY0NJMTVEV1FzSUdDNUo0Yi1Fa0pJNWt5dldVLXZXSXByUWxhZlJtcWFWcEVLMHNPVUZoQWZUam9BSnhkWW94UnAzZHotRi1CTVVVeWRVY0xWc19UTEdRLWNkbXF0bzdWN1BnS1ZfRmVRcHYxTkE5d0tyaV9Qb0c4NU03ejh1MklMRHVRNkZmZlBkdUVlTUs3WEY0dkRlUHB1ZFNXbGtLVVd4R2tZcTdNZlBxbi1wRmRvQ1BZczBYWUJ3?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-25T13:57:12.340644Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "232476dadcee1f89c4c56d9c",
+      "publishedAt": "2026-12-25T02:16:50Z",
+      "title": "Polisi Ungkap Asal-Usul Pistol Glock 26 Milik Enji, Diperoleh dari MR Sejak Desember 2025 - Sapos",
+      "source": "Samarinda Pos",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNWt2bVlfMHlnQzdJTXlOZk5jZWJsWHdBQUxNX0hUZGs1N1ZOYXNGMDlMLXZlM3hDMDd2LW9rUVhxTkI1WThNTkRFSF80bU5NcEMyNmozTVZBMTVWM0Q3MzhoUjlWMGxhYlBBeERPLU8wb0pXQndvNll6ZmRjXzd4OTBUM3ZvTDdkR05ORFNDYjMxSjVlNWpsc0NiLWxsZklFNXlTRTZNbElJWDYtZElwdE5ySGdaTzVTVEJSNExodHFSd2ExYU1zbHB6cXBOZ2I0NFpv0gHYAUFVX3lxTE01M1lXRktwLWg4eV9BcUpfc3hyVTduNmlqa29JTEtTbHVpdHJVdGxQQWdKakI5WHpCekJqNnVjOGszelNhemktMktJZFF0VlRLNklPc0RGTk03dmdadGJ3cW5fV19BQzdTNFhkVEo1RHZhQnY1RjlDZDI3V0ZNTk52M0JGd3lhQTVpdW10OHBZR1lwR0p4MmhWSDEyQU1ueVdvdm9YVWNObzJnQnprWkVmbEdhbVp5VGRkN1dLOHBjNXZlS1huRmlwNGRGZlByOFhfcmFHYXpoOA?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-25T13:57:12.340644Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "7075032d13d375c7fc760ebe",
+      "publishedAt": "2026-12-25T02:09:16Z",
+      "title": "Kejagung Jelaskan Alasan Sidang Pembunuhan Silva di PN Surabaya Digelar Tertutup - Sapos",
+      "source": "Samarinda Pos",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNC14azlzMldFUmM5RFBXZ1dlYzljbmc5T3RHOG00Q0lPSDJIMkJmQU5INVJ3djJfVVhnYWZaczFtTi1FVDFPMlJadExSTEt3VXZhNmd1bjZoakJyUnhOSDBPc2JOVDQ0M2ZkWFNGWEs2QVluak04ZGNJYi1vRDd2UFM0TlJtbHprSFctd3dJbFg1M0ZjUlBSQ1JTTFpoQnJIRnRaQWNERHZsMUZqOFlkZUlySEI2alh0b1RST0NtTDFjeGRiSzJDZNIBzgFBVV95cUxOTUVQbDNlYWExZXJpR0J2NjVQcG5reGRIblVOYXgtckgwSDBEckJtbFg2U2p0ek5CcE1MR0J1d3I0amIycm0tbEgwamhVRmsxQU5ZX1kwWElWRDlFZHNGWlJyeVpvbDJ5dmtySlRVeTg2cGlxMGhBS1BqOXByME1TMlByel9LZHpLNS1ETk44SUZQNlMtbmJiS0Q0c1FGaDV1VEdCM1VZM1FWRS1ZTzlXUXFyamo4X243eGl3Z0dNOGZyNGZmSHNxQ0p2TTJVdw?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-25T13:57:12.340644Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "c651a282a57a3048026e7383",
+      "publishedAt": "2026-12-25T02:05:30Z",
+      "title": "2,6 Juta Warga Jabar Teridentifikasi Main Judi Online, Dedi Mulyadi Desak Pemblokiran Situs - Sapos",
+      "source": "Samarinda Pos",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPanhLSzBUbjBmVHVMTWxOUEZBVkRyRVJEdXZNX2RaTVViaWFKTERPNHpuZzJXSndTeUh1aVY1Rmhja0NWeXNsUFU1ZlpMdGhlV2FGRmxEMkV2MWZEM2VmTGdiMy1ocVNqVTJIQzhHZ08xMDNDQ0ZvU3hKelBXSTdVMGhGMUEwOTdsdjdwZDcxVkVVR0NlNm5oUk1ZS0dDQjVORXQtS1RPb3htNmVPbkRvOWFmYm9tNjlBNnZSYWtMbVliYmNvdFFPZFA3VdIB0AFBVV95cUxOc193dlFEZS1wUmZTQU5QZExpWnN4eU5DLUVwcHFSRnFWMnk0QWNVU1hNVUw3bFVxMGVldDRCTmJ2dzlwNzJISkUtWmVVXy1pTEFEMEI5WGFpcUtOYUgwUm51VXdUbUpRY3VQM0pQZktMWnl2UGVnVDc1UnlvUENfdHBTVjhONzlhZ2V0S3hTbjB4R1hiVDVQQkpRR1djbWVNQ2hGajJnb3J2MDYtYzl0SkdaSHhjQi1OU0M3cWhlTmhkaW9XdV9lcWwxLTVSTW9W?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-25T13:57:12.340644Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
     {
       "id": "d2a3dbab16d1ce61f16ca3c8",
       "publishedAt": "2026-12-25T01:54:52Z",
@@ -412,6 +596,29 @@
       "reviewNote": ""
     },
     {
+      "id": "46ebb0cd51c2dcc43ead2fda",
+      "publishedAt": "2026-12-24T09:56:04Z",
+      "title": "Kumpulan Artikel Terbaru curva nord 1955",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WeWl4YkFHUnNkTVJkcWRidWpYVy1wWVp0cEdDcGVYa2tJMDBPZ0t2TGlxTkFzMHJSSWRPUHRwLUMyWHl3alBLb0hoQmxoeXd3N1gwVXFDcE1YUQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-25T13:57:12.340644Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "6b77d4c8ab8fec0b99c2b962",
       "publishedAt": "2026-12-24T09:51:30Z",
       "title": "Eduardus Nahak Bria: Kritik terhadap Wartawan Sah, Dugaan Penghinaan Tetap Harus Diproses Sesuai Hukum",
@@ -660,6 +867,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-24T14:03:11.409586Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "22c505c793a73fffee5af9ec",
+      "publishedAt": "2026-12-23T18:37:01Z",
+      "title": "Kostum Santa Girl Sakura LE SSERAFIM Picu Perdebatan Hangat di Kalangan Fans",
+      "source": "WowKeren",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SZWNyVHdaR3k1TV83ZzA2NWlkX19wR1c5Sm1SSW96Zm1WeW5vTjhHdm5EZmdzWjFPWHN5REVHQ3FDdGhZcTN2dFlsaHhvOXhQcXBoX0tGY3E0bDdYTEFEeXJR?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-25T13:57:12.340644Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -1258,6 +1488,29 @@
         "Kebebasan Berkumpul / Berserikat"
       ],
       "collectedAt": "2026-12-23T06:07:44.524795Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "284c4828a0a357159c94e57a",
+      "publishedAt": "2026-12-23T02:36:50Z",
+      "title": "PDD di Kampung Sumber Rejo, Abdul Rahman Agus Ajak Masyarakat Aktif Kawal Demokrasi",
+      "source": "Kaltimdaily.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU3FsLWF0eU9KUXU5anhuN1A4b2RyYnlISElhZ0pra0sxZG1hM2Y2dDdpbVoxSnBiR0tzM01PYXhwSEl4elNRMmF4S3pESHNvZkR5eFFnbXQ0YWd3cTUtQ0w4Q2hfWEZWel8zazhZS3VTeVdubzQwSE9NZHRFeGhmX1Y4TzNJU1huQnJGdTg0aEYyeXRVNTNBcDFNNlhma2xXUlZyZURpcFVHcnfSAbMBQVVfeXFMTXhINHloRHFxbGM4eTRtaEtzNW9GNGJ1bC1DOUs5UERfNjg0TlEyZDN2Qmhtc0pvT1R4UDNCYkN6WnExdlFSaVNFOXpVSFVwcVRVX3ZVLWNJUE9OQjczblNXT3d1YTV5X0lpdmpxRjVYSVZWR1lTeDdSQnc4bUFWRjVhd1dPUVNrQTZEZU9fV3VPcmVXdHBBNURZcm80NkVwUlNxaldFeXdFem9DLUJWalotMjA?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-25T13:57:12.340644Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -5150,6 +5403,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-19T12:19:41.753327Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "3bdb791adcaec7621a3b79f3",
+      "publishedAt": "2026-12-16T23:01:44Z",
+      "title": "Kasus Penyadapan Presiden Bikin Geger, PDIP Singgung Penyalahgunaan Kekuasaan",
+      "source": "KoranKota",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMXZjQTBDSF9yVGNXLVRxdnp1UGxLclZlYUpTenlhbTQ4TTFBdnF2bm1fdUxFR20tekRxTUJOWE1fdzhjZTA0WXQxVGtQczRLeUtOQnppak41M0tvRlExQkI4WEZ3RUhTSml4LU9YQmp2S18wR09xWW1lZ0phZXJrTl9leXFrRGZhakRpUkYyVDZjZXl1X216cGd4aGxIME15OFpjZFkwQTBuTzBCd1FwSmRwRnM4YURSc3c?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-25T13:57:12.340644Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
