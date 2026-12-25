@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25T13:57:12.340644Z",
-    "lastRunAt": "2026-12-25T13:57:12.340644Z",
+    "generatedAt": "2026-12-25T22:59:24.618455Z",
+    "lastRunAt": "2026-12-25T22:59:24.618455Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 4310,
-    "totalPublished": 4310,
-    "newArticles": 12,
+    "totalStored": 4314,
+    "totalPublished": 4314,
+    "newArticles": 4,
     "warning": ""
   },
   "clusters": [
@@ -136,6 +136,29 @@
   ],
   "articles": [
     {
+      "id": "186d37708aa713adf6e1a7e5",
+      "publishedAt": "2026-12-25T15:30:23Z",
+      "title": "Seruan Boikot Serial Harry Potter, Popularitas J.K. Rowling Jadi Taruhan",
+      "source": "Radar Banyuwangi",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeXlUZW1zUEdzN2dzUjhMTEtNZ1VzazdoVU8zZ0JZYnY5WTZxUkRNelh5d2tPSW9lcmJJUWVKSWRrUjVkd0dlN0tHTjhNLUpFTC1ISTdKcEE1UzZUdmNLc3Qzb2s5dVV6WWNDOFRCVlU1LVVnOENTYU00eW13OHFBSUkyS01LYXk0cmxwcDBVcmhXUktMb0VoalFJNGViU2k0QmZzRVFMakRKNEZTa09HTUNqTmtfaENOX3RHRzVn0gHDAUFVX3lxTE1iOWEyOXVhQ29xem1uVUFhY21hLU9pcHU3aUJQNWZMWkpoMWVCaEFhY0l0WVFyMDZxY3BWdTNYb3VEekVuZE40ZXl3RmoyZk1MOXVJUHBncTE1OXdidkdDcEZUbGJ6TGVJUlcwcFVvWmpTYU80dF92ZGJTRXZ2U0xtT1BlZy1ReElEVU9Jc2pBQ3pTNnZ0SlhMamFxQ015RnB0MXR4T1A0Uk5LTmtvSmpGZC1peGNyMTVES0N2OVNWVUh0TQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-25T22:59:24.618455Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "5d2abb5a17d8379afc9b6486",
       "publishedAt": "2026-12-25T12:38:09Z",
       "title": "Hoaks Menimbulkan Kerusuhan Papua: Tantangan Hukum Etika AI Atasi Deepfake Halaman 1",
@@ -223,6 +246,52 @@
         "Doxxing & Intimidasi"
       ],
       "collectedAt": "2026-12-25T13:57:12.340644Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "b75f14a9a6672733aebbbb8b",
+      "publishedAt": "2026-12-25T06:29:25Z",
+      "title": "Ketentraman atau Pembungkaman? Menelisik Pembatasan Konten Digital",
+      "source": "depok pos",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYnVNLWZvVUVoT2hXNWxPdXdrR0k0WGFpdWl4YmtaUEFKOGlDclM1QUJsWk5KVDFTR012ZWcwNkhIbTE4SzBhTHFMR1k0dHVrMU16UldLMFE2dk9HSjZXWEJUWkNhOEdLNDhCa0UwckdTMVZaOTZKdlZmWjFPeGo2N2dTekF0d2cxQjBYLS1aVnRhbG5ncWMwVl94R2tHWXAt?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-25T22:59:24.618455Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "39be21182e26d5ddcd68dc8d",
+      "publishedAt": "2026-12-25T06:19:17Z",
+      "title": "Banjir Padang Bukan Sekadar Takdir: Saat Hak atas Lingkungan Diabaikan",
+      "source": "depok pos",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWlhPTXhWLUUxZFVCajBJd1Ffd3VkaWFoUXVLTVpaS2g0VWl1Ukg4OVBIZFI4UU1DUThFdFJqWEtzN09Xc0pSYUhaR2ZPXzBLOVl3anRGVEpfUWVDS21uM3luQ1EydWpYeE5VWVY2N1NjRTZfZXM1Znp0ZEY2T3ltVTMzMjM1RmxjZVVwSWIwdG9xbXpRVmlaY1ZxR3gwdkowSEppcS1B?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-25T22:59:24.618455Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -1120,6 +1189,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-23T13:55:36.625713Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "527673820f20254b4fb56063",
+      "publishedAt": "2026-12-23T10:49:40Z",
+      "title": "Kota Penyangga Ibu Kota, di Tengah Gelombang PHK",
+      "source": "depok pos",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSUFtMmxrRUlPY3NVT25tTzN3cE9QQU93WFozcWhqaHA4OTdmTE1rdzdYcVU4NTR6NUVxcFV4ckZCV2tTY1ZlSDg2M01VZHhDT3EtVUxpdld1Y2NCX3B6S2Y2RU53R2tOZW9MSHZmNThYWkFQbjJmdXRPWEtscmRuRUVhRzJBSkZq?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-25T22:59:24.618455Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
