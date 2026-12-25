@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24T22:59:41.221951Z",
-    "lastRunAt": "2026-12-24T22:59:41.221951Z",
+    "generatedAt": "2026-12-25T06:12:40.043938Z",
+    "lastRunAt": "2026-12-25T06:12:40.043938Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 4291,
-    "totalPublished": 4291,
+    "totalStored": 4298,
+    "totalPublished": 4298,
     "newArticles": 7,
     "warning": ""
   },
@@ -135,6 +135,98 @@
     }
   ],
   "articles": [
+    {
+      "id": "d2a3dbab16d1ce61f16ca3c8",
+      "publishedAt": "2026-12-25T01:54:52Z",
+      "title": "Etika Cancel Culture dan Tabayyun di Kolom Komentar Halaman 1",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd19ONlE4TUIzSkY1MmF2azZ0V3RuYmozbzdVeXN2a0s1QXhqaU1DN0dPNWprLU9SajVaRlFMNktyaFU4WlRSaVlYVjdqTktGMXZ0ZjJzS29LY0xjN1lWNnl6MVA3NWlHRGRmV01QV3BuaUl1bFByVVJSN1ItRklYY3AxRVpqcXVLQ0lsbjA2blFjT3FBZjNvU2EtOWRIaTJSbmtNM3JnYVhCSmhsOGQ1U21kS0FqNms?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-12-25T06:12:40.043938Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "18ccc5235776ab2033154d68",
+      "publishedAt": "2026-12-25T01:53:52Z",
+      "title": "Laporan yang bias tentang Vietnam.",
+      "source": "Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RSE5ib3JzM3ItRmJ0Z2ZuMG9aMk84d0QwMGJwYWlVWjdwSWJQcjNFZDBsMXRNYkxnVS02MTd5RWNzUWV3ZGloeVdOdm40OHJFVGZNNkE3V0h0UmVyR18wdTJxZFNfVEZ1TE5JOA?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-25T06:12:40.043938Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "df594de7f292f1a7399301ea",
+      "publishedAt": "2026-12-25T00:39:12Z",
+      "title": "Pemerintah Punya Strategi Baru Berantas 'Lingkaran Setan' Judi Online, Bukan Hanya Cuma Blokir Situs",
+      "source": "Kaltim Post",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTjRUSkIyUUdBNGRGVzdTQ2R0QVF0MjY3ZlFVUWFUcGY0WUFRNFQzaWg1OEt1TTk5b1B1dmFUVkZuUU5kSTBHUHptSlh2VXBGaEwwS1FhckVXYzAyU0FzZXFxNC1lWVVuV0Y3UHVUVFpHNjJuMUJuTXdZS1B4VGYtREM2OW95Zm9mRmZiWE9INFR4enFMOXpnUjZfcERId1RObVdxNF80VTRkc2hkSGRoMmFINXpQcnFkY1A3am9QenduTDVkejgteVVFT1JsQ0JZdVdScG5BQnRhZF9qM3F0SjlB0gHnAUFVX3lxTE5jaUk1LTg1Ym9kNGRLQU5BU1dTMlR2NEZ6bVdXaDkwVmRwQzJ0ck83UWwxVEJPWDkxaHlGcjhQcGpyUWFfSjZ4aTdzMWpxRUE3U0RxQ1pUX2hUVTdpSTZiWXpSSXdxNFloMjR6andiQm9oRkpwdlRwNG1wcUZYOXNuMjgxWFowSE9UV3JmYTA5OGFLRV9Pem8xUHV3ZFpUUkN4SmhreTJNRDBmRnZLamQ4cTdKWVotOGhBa0F3NWJZbHBnOUZORlBYdTBLcUVVSGwyY3RlREVxTEh0TV9VQm1yZk1FeWxqbw?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-25T06:12:40.043938Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "d6ffe21adf4fa9d41d7b6763",
+      "publishedAt": "2026-12-25T00:10:00Z",
+      "title": "Duo Mini Bag Jadi Andalan Gaya Selebritas Gen Z di Kate Spade Centil Pop",
+      "source": "Medcom.id",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLXktT3VPZy1EU3dFY1p3Q1R4NXZZakdSWjQ2djVhX0pITzdNNDZhbnFNNUVRdzdycVRiYjdtb3p1ZG1DWmYwTEZjb1JGUnV6SWF3NGRPd29LNjdiZzhHVXJYb042QlRleW5MRFpTWERVMDVUS29BWlNFbDY1dENHS2daM2c4bEI5RU1mbm9ncFl1SEc5SVJ3bkFIaU9haDBuMnRLUnBxT3ZQd1JIVC13bE9YbXpYNTRMOW8xTWR3?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-25T06:12:40.043938Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
     {
       "id": "25e61cb297bd80a41c6487b6",
       "publishedAt": "2026-12-24T17:08:00Z",
@@ -338,6 +430,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-24T22:59:41.221951Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "e90d710230cdad5c6445f0ac",
+      "publishedAt": "2026-12-24T09:49:08Z",
+      "title": "Kumpulan Artikel Terbaru andre rosadie",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5JWUNSZGZqaXg1R0RYejRDSnJqVlpDUndfYkZiVW1iY245SnZhWFFBT3lDYjhRUnJvbnR2RE1tVFJhektJMTBHUkQzdnprY0NkRk9NVU1RUQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-25T06:12:40.043938Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -1470,6 +1585,29 @@
       "reviewNote": ""
     },
     {
+      "id": "da1f2feed59414f054f60127",
+      "publishedAt": "2026-12-22T12:25:36Z",
+      "title": "Kolaborasi Kreatif Rinso dan OTHMAN “Go International” ke Tokyo",
+      "source": "MIX Marcomm",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMTFJNnpGdHExbDRkWGt2YnJQTkp1S0ZsbUdLZDN0eS13dU03R0hPZ1RGTm1yYnA3TkNldV9fTVZpQ2lYZDlTM3I5Q3YzWFFXY0ZyNEFTV1lxdzF0Qkp4UTJtNnFYcElRZHVZeldkQ25BSXc1clJFRzNMRmtDdXRTZUdSUVZyZTdVV3ZJU3FPaVdBOEYyemc?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-25T06:12:40.043938Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "7b1370173ef7578e02e8e17d",
       "publishedAt": "2026-12-22T10:04:56Z",
       "title": "Mahasiswa Papua Desak Indonesia Libatkan PBB, Dewan Keamanan dan C-24 Bahas Referendum",
@@ -1769,6 +1907,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-22T14:10:54.225783Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "7c2a2578f79febaf1786da51",
+      "publishedAt": "2026-12-21T22:14:31Z",
+      "title": "Wang Churan dan Cheng Lei Bantah Rumor Pacaran Usai Kedekatan Keduanya Jadi Perbincangan",
+      "source": "Jawa Pos",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMlFjamtUQVcwNFdHS0lWdXJFQWR4aXV4UlpKTmZCUjVaTHFiVkhodUY2dXJDb1ZNbGcybmp4WHB5ZEY3Tkwta0ZfTktMT2x6ZnlzUGNBekNJR2V1N0dMZ2tCdW5iaEdIWXlaOHF1b1JHXzJRQUxwa2h5RW14OVZnRHBLZTFDY2hKWDhuaGxoY01wQW15bzhvUWJrejJDdFpnM0FUQ3VuajQxejZxUURuVFhjdkpQQXdsMFMtc1RhY2tfZHFYaVdBYzNQUFBHZ2tTRW9WdFY5ZTdTakRlWmc?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-12-25T06:12:40.043938Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
