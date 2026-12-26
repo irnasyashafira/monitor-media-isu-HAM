@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-26T13:15:14.854975Z",
-    "lastRunAt": "2026-12-26T13:15:14.854975Z",
+    "generatedAt": "2026-12-26T21:56:14.601565Z",
+    "lastRunAt": "2026-12-26T21:56:14.601565Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 4333,
-    "totalPublished": 4333,
-    "newArticles": 10,
+    "totalStored": 4340,
+    "totalPublished": 4340,
+    "newArticles": 7,
     "warning": ""
   },
   "clusters": [
@@ -135,6 +135,121 @@
     }
   ],
   "articles": [
+    {
+      "id": "3b55337707fbcbff8718ded3",
+      "publishedAt": "2026-12-26T15:08:42Z",
+      "title": "Bandar Judol Makin Sempit! 40 Ribu Rekening Penampung Diblokir",
+      "source": "KUMBANEWS.COM",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSGN2bXl1YkxDeE1GSTgxalZtMWpDbTFqT095MDN4d0w1ZTgyaXNiVlMxTXRIMURQQnVSbGhZUmlsdURadXlNdHRxRDU1bXROOGJkRmFFcmVZTnFiMlMyMTFuTmhrNFM0RTRCR1FfSElvdFpPVUluZVVEU2UwUWF2UU1XWUl1aGYzWG5kSg?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-26T21:56:14.601565Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "729d209809c8158a8670b4a7",
+      "publishedAt": "2026-12-26T13:56:00Z",
+      "title": "Dari Situs ke Rekening Penampung: Strategi Kemkomdigi Persempit Gerak Bandar - PP Tunas | Komdigi Berita",
+      "source": "Head Topics",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSE96R3YtYldQWTlFX1BsUlJTeGMtT0tKM2NDWVZ2d3I0RThxbkttTURRa3hJRWxfcDQwWjh3QTNERUV6N0gyUF8wTmJoUnVEYlRaSFNIdDViTF9NMHRVZk5iSkJobWEtMk1aOG5KdWRDSG1JNVR5d2ZPSTZ1Q2xRSVNhMTkyNTlUT05adjBkSmVvUzBfd2dV?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-26T21:56:14.601565Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "2abb6454e83cfbfbdaa6992e",
+      "publishedAt": "2026-12-26T13:42:50Z",
+      "title": "Strategi Kemkomdigi Persempit Gerak Bandar Judi Online",
+      "source": "Merdeka",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdDVDMnZxWkNUOFA1VmRJc29CWHNZbVhnb2g3d29PY0dsYjZLR0Zrck9uTUlCdlNyTnFUSUV0TlYwMWZiQzdlSjA2OWhQeGRsb3NLZm9haXFUcFpWUEs1WkpZTy15OTZtQ1U0eHpzVlFaZDZxcHAtM0dJVmRNbWg2Q3hxRk1lZ3hmVm9hVHRya2VnbUUyTlF1NG1HMXRGYkJGaTQw?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-26T21:56:14.601565Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "7c82c647c05d91ab5cc81859",
+      "publishedAt": "2026-12-26T13:28:00Z",
+      "title": "Kementerian Komunikasi dan Digital Menggeser Strategi Penindakan Komprehensif Penjaring Judi Online",
+      "source": "Head Topics",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLUZrNF91OFZkYmpUTHd0TjdqQW9ocWhPaUt2TG5tNERxU0sxVjBJellMRjdSY0VpWi1rQ1NlMG5fZ2JxdjVQMVVYMXJ3ZmdkMm92TjVRLXJWNjJrOHkzNDMwdGFuX1RpS0dISkNSbVlXbXZZSkNuUm43OXZWYmczTGFkNk9pX2hZRWVBSFJDWDlxVkRqYm9LTA?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-26T21:56:14.601565Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "94f6b59c1d0c1195dabded0f",
+      "publishedAt": "2026-12-26T13:27:23Z",
+      "title": "Menghidupkan Nilai Pancasila di Tengah Derasnya Arus Media Sosial",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRFB2cUI5TnlGOERyeDZUSzJNdmdSY3I4RjVYcU9WQXZVOTJhZHktamVhek1QN29WdFVTN0dzMmY4M2ZiV0gyZlRka3ZfQ2ZYTEtMV0Y3MTVtWnh6X3Y3bWVYQTJzSktOa185UTRDek1JRUo5YWRKN3pGTEI0OTZvV28wMUhnd21VcFp6MEJJY2ZtdnBSTzFoaUtYdjFwZHhROS1fanhOX2VnNVVhbUZaZTRDQTVpYm5HMGdTUTZQZWVic0dBeC1SWEh3?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-26T21:56:14.601565Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
     {
       "id": "408c4b625bb58545de07d36b",
       "publishedAt": "2026-12-26T13:10:20Z",
@@ -1465,6 +1580,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-23T13:55:36.625713Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "4296819dedbfdd9e8b302c1e",
+      "publishedAt": "2026-12-23T13:00:39Z",
+      "title": "Guru besar UMY ingatkan pemerintah agar tunduk pada hukum dan konstitusi",
+      "source": "Elshinta",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNk9NbEQ5SDlma1RDVjl2WVh6NEdIdVBsYV9SZzFqc3NVaXBXSG5vZlhDcGtZa2Y2SWo2M1BPRGtiWnVDQkJuSzE1UWVGVE9sZnRUYjBYRENYODR5U09zY2lzTlZJdU5WZVlWT3BXWnlKc3ZJVzBMZkMyZGVTNl9PczhzMUNvNkJuTDk2V2pn?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-26T21:56:14.601565Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -87858,6 +87996,29 @@
         "Kebebasan Beragama / Berkeyakinan (KBB)"
       ],
       "collectedAt": "2026-09-27T05:23:32.001327Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "f7d7d51c5b27e54330aca151",
+      "publishedAt": "2026-08-12T07:00:00Z",
+      "title": "Dugaan Penistaan Agama di Festival Musik Ancol, Ini Respons Pramono",
+      "source": "Harianjogja.com",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZFNDVVNnSWxibDFNcDJFRlNJQTFnVFRUX1NTdDlFYkVJUjJBSzVaMll0OC1HZTliVTJiQTBOS29NSk9iUjA2d21KUTVFUkFuNjNUZklXYk1wMVUtTnl1NldjdGg1SmxlTVpVRHd2ZTQzTXRGOWpzZGo3dWIzSHQ3bEpyby1BTFF3MGM1V1N5STJ3U0pyVkFnbmY4TGl1M3kzX3VSbWJlS04?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2026-12-26T21:56:14.601565Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
