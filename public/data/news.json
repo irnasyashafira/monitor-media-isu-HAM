@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-26T06:00:17.963312Z",
-    "lastRunAt": "2026-12-26T06:00:17.963312Z",
+    "generatedAt": "2026-12-26T13:15:14.854975Z",
+    "lastRunAt": "2026-12-26T13:15:14.854975Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 4323,
-    "totalPublished": 4323,
-    "newArticles": 9,
+    "totalStored": 4333,
+    "totalPublished": 4333,
+    "newArticles": 10,
     "warning": ""
   },
   "clusters": [
@@ -136,6 +136,144 @@
   ],
   "articles": [
     {
+      "id": "408c4b625bb58545de07d36b",
+      "publishedAt": "2026-12-26T13:10:20Z",
+      "title": "Menakar Etika Budaya Sound Horeg dalam Bingkai Pancasila",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMUdXWEhTSlRIbkVUT1F3ZGgtM3U0VmFiOTl5d1VlSGtPdVo4YjIwQWVNWllOdlZoeG0zU3lFMTBkb0RXNDIxOXNTWGR3Vmo1cFhlV2FNalNwVGFwQlFqa1BXQmxGSTVVaVdXTUxKMXROdk8wWkhIdEhPTFJObUh0SGdqSFFwZEw0WWtwTXhGc0s5ZXFIdWw1aG9xQ0VTRFAyRkJsc201TkxlZERIVC1nbTZhZXNDeTVpYjd2dFhfSmVoQkd1WWh0cDI4UDc?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-26T13:15:14.854975Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "855598440f687242f549efd6",
+      "publishedAt": "2026-12-26T10:36:30Z",
+      "title": "Jalan Plosorejo Dikejar Tenggat Akhir Tahun dan Disorot Viral, Kades Bungkam dan Inspektorat Belum Buka Hasil",
+      "source": "Suara Bangsa",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQY3JvUHFGcE9FRVNfV2NMand5TlBGSkQyQVFpOE9wYndsdmNCZVlCTHU1TlJoNjZvM0JFYnB1TVVJY0kxbFM4cThfYkJWczFMcDh1ODBDRHlkX0Nrb0lwcjk5bTlMYnpvYThIbV8xX0FiZkFyTXNSMFp5YXJIUHQtb0w1RnN3NkhiVkNQTF9lVnRiZWpXR3Q5RXhqUDcyRGduUGdMNi1yOGhyeG5uSWhuYmtkVEFNYXVMVzJnY2hEN0dzVFpsSjM2YWZYc2UxZUlyQU53azM1SzRVZDRBUWY0N2ZabmFtZw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-26T13:15:14.854975Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "1b740463f1565847e7f8118a",
+      "publishedAt": "2026-12-26T10:11:00Z",
+      "title": "Ketua PWI Tanimbar Tegaskan Tolak Pembungkaman Pers dan Lindungi Wartawan.",
+      "source": "RRI.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRk9lMkthQVVNU3dQWThhNTdTaS1WYzhLal95N2FmUFZHYTlrWVNOX1BpaF9rX2d3bjlveDRmQ0x4RFpjazRqNFZKSGZ0azRDc05Jbnl4aWM0dC1idnA3bkwzdTBSeVlzY1pLZkZWbGVWQXBIbDA0cHpJRS1vOU13UU9XbDZxTi1BN0U2SmhOYlVtbjlMN192V0VGV1RqTXBOUjVzRzZSOG9XdVI5SXpBWDZBSjFnM19kbnc?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-26T13:15:14.854975Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "850d662a40d73852d6ea69c5",
+      "publishedAt": "2026-12-26T08:36:33Z",
+      "title": "Legislator PKS Apresiasi Kerja Polri Sikat Judol: Ancam Masa Depan Rakyat",
+      "source": "detikNews",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOExrRDVQUnZTV2hIOWhqbVc1SFNkQ2QxWkpWbUJ3aW9vZFBLVExFVFNIMFdyMXJESHFrclBRU1ZYQmNESTdRbmowSTNmNWdLMHRlSHFqQUk4X041YlM4VXBJT0Y1RGtvY1pPYWNPSm9pemY0WTlzTXRIcEUzLVcwa0JrdDk5V0N3cENjbVRIb1prdEZUY2pPRG8xTktacWh3aUVyRFF6OVFBTjlKOFBxbmV30gG3AUFVX3lxTE1GTkFFanBTOTJiSmV1dExsNTVqU29LcVJnT1J3UVRvOGw3S1VGSW9MUFJKc284Nm9DaDBETm85Q3k5eTlYWFV3SHdNN1pycTFjbENpS0FRZEdRRktGeU0yUG1DY2FvQkpreTcydTZoUGl5V2lxTTdWellQbmZoOTFLOUVycVI4ckxNdzFDTzRBaVpKTWdvQUJJRU1QY181ZFZvUjRhVjRIaTU3N0tWZ3dkUmtTaU5DUQ?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-26T13:15:14.854975Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "c48fdbfc4528910a36c61ffc",
+      "publishedAt": "2026-12-26T08:06:51Z",
+      "title": "Intimidasi dalam Sorotan: Oknum Babinsa, Aktivis MBG, Wartawan, hingga Agen Kapal Diperiksa",
+      "source": "Inforiau",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM3NUZWtZLWRhMjkyQXpXcm5OdUktTTVlRElRdW40SFUtREVQMHFUMTdRMGRpcWNEa1NNSENqb19QcnpYem9vWWJBSnNSRmpZdmQxS204WXFUanJyMjZhU1J4bDVBSHY4cEhYdFcyVUdXZDc5UjdIWjNTV1JKbS1aRmFiQkVVODZsM2Y1aGFVeWx0OVJpcGFHbnhNMXBBOUVKZlgwMDlQdjZiNng4QndSQm43UGY2eHhW?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-12-26T13:15:14.854975Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "2072c8935f05524ec121fb70",
+      "publishedAt": "2026-12-26T05:18:55Z",
+      "title": "Diduga Seorang Merobek-Robek Foto Presiden Prabowo, AP2BJT Jateng Siap Laporkan ke Polri",
+      "source": "Bedanews",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSW1rWGdoVnVMNlpCM1hTdkZZS0U1MUN6VkhfMG56V3JndlhsTFNzQkpkNGUzbF9nRGNiOWlJMDFLOUtyZDN4YkstT0ZnV1N3c2ZrTXY1ZGctS2pTaE1GYkpWMVR6cEJsV1otbWRxNzJHTHBUbjZIOTJIU3NhbDVqR0JDcGVEeWltQldXSmc1aFNPSHNYSjFaZnZWamF0QUlvN3J0VHc5U3JyT3llUVE?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-26T13:15:14.854975Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "7f6201534f470914ac591ee0",
       "publishedAt": "2026-12-26T05:00:44Z",
       "title": "Pusham UII: Pemerintahan Prabowo Tidak Berkomitmen untuk Menjamin Kebebasan Sipil -",
@@ -154,6 +292,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-26T06:00:17.963312Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "ba178a130294ceb42891c464",
+      "publishedAt": "2026-12-26T04:56:00Z",
+      "title": "KETIKA KRITIK DIANGGAP HOAKS: KOMDIGI DAN BAKOM JANGAN MENGUBAH NEGARA MENJADI RUANG PEMBUNGKAMAN DEMOKRASI",
+      "source": "Indopolitika.com",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMi1tNmhhOEZmTlhxNzVDQm9HSmpiei1QdW1LazJnUERIZzFoTW42NlBuUEV2VmZrVzktX3JvZGRfejVocE1fVi1NeDRIS3JvLVRtb0xYeUZ3ZWI4TXh1eDVVc3NkeFpfcDMxS0RlV3BGUGZFNUJTb19LemljT29ZUDFoNHdLbDliR2Y1WXJYMFV5bFFnNnF0aHZhU1hKVFplNFZzcGppZmd1NzNfYXB4a1k0Q3V3TjcwMXk1ZmZyQUFPeGMxZ1JEM3A1a1U?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-26T13:15:14.854975Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -481,6 +642,29 @@
       "reviewNote": ""
     },
     {
+      "id": "960a18f3e875dbfa7f6522b3",
+      "publishedAt": "2026-12-25T03:19:20Z",
+      "title": "Hadapi Nataru, BBPJN Kaltim Tingkatkan Kemantapan Jalan Sepanjang 5,1 Km",
+      "source": "Kaltimdaily.com",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd2JSeHVYRFBTalhmOUFtbTJuQ1VwT3hteTV1RW9CV3pOQjg5MkJtNjhFZ3JSVTF6YWFJbEUyVWlKUFpJbWstZW9la1pxRkRZZkZqRnNTWnJ4cXpMTnRkb1RhQUlxaFZrbDhjcUszcHVmbFpSMDlqbGthNnV4LUZtUmlIbGw3VGN5dXZnUGNsd0p3U19KM2RrZE9xUdIBowFBVV95cUxPSmE5SFBjX3NDTTc3QnJhSkV2ZU9YeEhwc1N6aXN0RUM5Vlp1WWF1WV8zaUIxZjctUl9KYlktYUpkaFdqSVBnclpVMl92NTRkR29JYXlfU01TZmdYSV9tRmFBTkFKWm96Wk9tWHlmc3R4QXRMc0sxS0pnRnBPeWxmRHlrQmZvUVFBMThsd01lOXdFelNSSnJoelBlRXlQNENnOTIw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-26T13:15:14.854975Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "1b9fc81a545d9c916fdd9550",
       "publishedAt": "2026-12-25T02:20:35Z",
       "title": "Polisi Ungkap 5 Fakta Surat Wasiat Steven Stefanus di Ponsel Sebelum Meninggal di Rumah Enji - Sapos",
@@ -568,6 +752,29 @@
         "Sensor Konten"
       ],
       "collectedAt": "2026-12-25T13:57:12.340644Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "a65f59a0a71165e44b87d321",
+      "publishedAt": "2026-12-25T01:54:52Z",
+      "title": "Etika Cancel Culture dan Tabayyun di Kolom Komentar Halaman all",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekU0NGpUZFpadk44djJFTVRaQm81cnVDX3J5T3JzYTZQSnhwZHpnaWxsNU9OWGM4QlJCaXEwaGVmVjhyZXNWY1lRd1FzcmQxbk5oSHoyYmNhRFV6YTRxaUxfa09ILU9sbzBiWVV2emxab3h2dWZUNEpvUnFoQnZGalBsT2lfaHc2NE5GdGRhSkJpaTJLZWFxNlN5bVp3SEdSYUtrNk5DNmtMUkFxcTVoU2ZTa2M1NU5NOGpuMXZBWVpMNFE?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-12-26T13:15:14.854975Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -1442,6 +1649,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-24T22:59:41.221951Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "eec536d8f707a7724ee71415",
+      "publishedAt": "2026-12-23T09:33:59Z",
+      "title": "Guru Besar UMY Tekankan Pentingnya Reformasi Hukum Berkeadilan",
+      "source": "Gerbang Patriot",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcHhDdFVmU29aQnpoVjBNYU5jYzF3QjlZbnBIOXdaU3RhMmN4MjZlendIbFlZWmd0Y0hZa3VtY28tVXB6X3B2RXUwemV5eWdsNXZlRkRXeFl0TlFqdXlmcUExR0RLR1Z6Yy03c2p1RXlnYTNuODZyY3kzdDM1U3piWHJJbHl1eHRhQUtLRU5jd2RXOWZ3R2FLdXQ3ZldfaVpOSDhn?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-26T13:15:14.854975Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
