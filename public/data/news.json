@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25T22:59:24.618455Z",
-    "lastRunAt": "2026-12-25T22:59:24.618455Z",
+    "generatedAt": "2026-12-26T06:00:17.963312Z",
+    "lastRunAt": "2026-12-26T06:00:17.963312Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 4314,
-    "totalPublished": 4314,
-    "newArticles": 4,
+    "totalStored": 4323,
+    "totalPublished": 4323,
+    "newArticles": 9,
     "warning": ""
   },
   "clusters": [
@@ -136,6 +136,144 @@
   ],
   "articles": [
     {
+      "id": "7f6201534f470914ac591ee0",
+      "publishedAt": "2026-12-26T05:00:44Z",
+      "title": "Pusham UII: Pemerintahan Prabowo Tidak Berkomitmen untuk Menjamin Kebebasan Sipil -",
+      "source": "https://beritabernas.com/",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZGxVVFdjX1dvb0VKRThyVDFNeExXcWJMS1QyM1p4TGRSSzF3Vzk5ajVJTVFYZi00UHpvLUMwUUtjTW52WjFzOWxaaU5idVh5LTA3V19RMXNpRGkxZS1HTGMtTDBfQlVKWnJWRnRGalhkY3JXbWlDeVMxYkM0MlFwMTJFOHhHT1hKR2V0MG5pNFBHZXEweDJ0QkNZMzJxaDZBcGZ6ZzdSa2dkQQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-26T06:00:17.963312Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "186b5e8eb165e58abd91006b",
+      "publishedAt": "2026-12-26T03:00:22Z",
+      "title": "Dari Tubuh yang Menggugat ke Tubuh yang Mengingat",
+      "source": "Kompas.id",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTF8yaWl6STFmcHQyczRNU1E5YjF4N0tiOURXZVZDTEpTR1Bocnp6VFNPMmxtWW5HaXRGN0lETmljZHNvVUxkYnRINGE5SVZEUGlxUXJZYkxXdEhJUnZ6Wi1KOUtuMmZnbFM1SWttY2tROUJTUkE4aWRUVW8yMm14S0QwWEh0Q1FXbVJUS0xxcXpONTZaYU96NzkxSjVxSXdMbm1zMEFMZFNxVXdq?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-26T06:00:17.963312Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "5df1e06f341f12f4f3988301",
+      "publishedAt": "2026-12-26T02:26:00Z",
+      "title": "Menjaga Netralitas atau Kehilangan Kebebasan? Ini Catatan Kritis Zulpikar untuk Penyelenggara Pemilu",
+      "source": "Ketik",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcUgxYWlWSXpKOGlnQVNxNVFVOF8zc3d3WmlfaHZ0azY2RG1BSEZwQVo5YWhSMXFZTS15dks2cTNmUm0zMzFRZ05BYXI2WnVUNVNvYllQengzWmttYUFobDNwYzdmLVdmOXI3MU9hMG1NOVNnYTc0WE92LXdUVlROcnBKSnhoT0dCTXpZTUkycmNsMUdEU0RxX3pfekhxM2hpWVB2SUxEN2s0Tlh6WEVXdUM4U0Vydk9VS19RaXBsSWRJYzlra0oyVHR6Sjl0SlZtSi1LaEpqcEFtZ2ZqcFc0T3Bn0gG-AUFVX3lxTE1XNU9pdUJTTGRfNHNrTHJfUnVzam1hNC1RRW9LSDJKaXh2WWxfWktBOVRZRTV6RUhxR1NpeTE1clUxT0QxU1JOa1luV3d3YlVxU1AySGh5Rmc5TWtNTnRNeUNaZzNJRnJ6V2pkZ0ZSV1hkUklORTFOdmJqQlZyd2tKamM0d0EyUGJqNFJ2ZXJDQjBQWmlQbGp6aFBVNV9fd1ZqcEVrNmR6U1Zqc3FtNHlkbGJJNzZXVmJ5bDFKclE?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-26T06:00:17.963312Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "de522c606bc96f96df535d75",
+      "publishedAt": "2026-12-26T01:21:58Z",
+      "title": "Di Antara Melawan Hoaks dan Membungkam Kritik",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdko5TFVtazVaUVFKRXhkaWE1NW1BOGc4OENRVkFCYlNDSllvZ3Rwd0JJV3V4X0VKdmtqREhXUjZoZHZVQ0lVQzVYNWlzb25xWnB4d3huOURZRWZ2eVZJc0FLaWxaWVJYc3ZiOVpmNlZXMkpHUEtmQWxpMXFZX0JXX0loak0xWTdlNWtpVUYwMlNQUG4zclpHSWIxenNWVUhBdDBFemlGM2NEaHhTMlprTXZCSkM5TGVI?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-26T06:00:17.963312Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "ba42803e83f37faeaf19b513",
+      "publishedAt": "2026-12-26T01:00:17Z",
+      "title": "”Take the Knee” dan Fenomena ”Cancel Culture” di Olahraga",
+      "source": "Kompas.id",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZDZjbUJfOXhZQTZ0SjJvV2ktbmNNRnp4WDVDRTBqR0lrRVhVc2hpV2RDaUNIb0FCcUtlTU1QN0syWGpxRHNkMzViN040b1J5a1Jic1JUN0VmcjBvWW01VlMtZmlXZENwQTB0VWRFcTMzbk1Ua01jUDJMRjBYeDBJdHN2R0NFWkRTaDlB?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-26T06:00:17.963312Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "a2866c7f994ad4d182a44444",
+      "publishedAt": "2026-12-26T01:00:17Z",
+      "title": "“Take the Knee” and the Phenomenon of “Cancel Culture” in Sports",
+      "source": "Kompas.id",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMFB4Y3ZIRGptLVFsTTU2aVhtTklHdjhRTEFqS2M0MERoZGxsa1dZbGszTHZ1M3h4TzNKaEs2alNzYjN6ajhUSHdCZWZETGNDaGdZUHpxVXFERGRGYUg3NjA2ZnQ1b0ttaldteFJiZ0pyRmd6R1dxQzJsTjNUbm5BSUZBa0xJOFNSMnFhRlNNX3Q?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-26T06:00:17.963312Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "186d37708aa713adf6e1a7e5",
       "publishedAt": "2026-12-25T15:30:23Z",
       "title": "Seruan Boikot Serial Harry Potter, Popularitas J.K. Rowling Jadi Taruhan",
@@ -177,6 +315,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-25T13:57:12.340644Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "297b82d4d6412dac0c0756db",
+      "publishedAt": "2026-12-25T12:24:00Z",
+      "title": "Pemahaman Hukum Mendorong Masyarakat Membangun Kesadaran Hukum dan Budaya Hukum",
+      "source": "RRI.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ3pZcm9iV0xDMWFHSENaVGZxaG1jY0tlT1Riam15N1N3QW1palJvVEI5aUk0Z3VYb0RfUVNvX0tvemNpWFFBYkJCemJlTTFRTTJlQnE3YUtjMWFCM2VsVFVDLU1PTXFfb2VscnhfYnhnZGItejNsMnlqb24za1JZWERYNUltNWNWdXA5VUJZeFVNcnIwVWV2bjJINHNOT1NXTHhpVkpEY3hBaTZLUE1xc0xqQzNPWkRNNmhvZmxYRDJmbWM?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-26T06:00:17.963312Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -269,6 +430,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-25T22:59:24.618455Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "0f1b6dba52a3c1d21c806c85",
+      "publishedAt": "2026-12-25T06:25:00Z",
+      "title": "2,6 Juta Warga Jawa Barat Terdampak Judol, Kabupaten Bogor Tertinggi",
+      "source": "Media Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSE1RMEdZN3pIR0QwM1prbG1DdTlwbXllR1hoOTNkdW5BRkxEVGZXZkdvNFlHdXlvM3FDRlV4N1E5Q1lzTDdKNS11Y1FRSzVzV2MzR2wxUm9WVG5ET2dUa21JdENwdnpRUk5GSzdoMmNvYUZYU3dvSXZneEtfaG1DLWxvb1VwRTZPSUNZU0tjS0hwSW82RmFaQmNqZjE5ay1OX1Y2TEc0TVJtUFN3ZDZ5VWdKbw?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-26T06:00:17.963312Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -1396,6 +1580,29 @@
         "Sensor Konten"
       ],
       "collectedAt": "2026-12-23T13:55:36.625713Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "ed14a6b465d3c844e673bebb",
+      "publishedAt": "2026-12-23T07:02:10Z",
+      "title": "2,6 Juta Warga Jabar Terjerat Judol, KDM Desak Pemblokiran Situs",
+      "source": "IDN Times Jabar",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQXzNXODhsWkxxc3ZrTkR1cmVfVkhFb04zcDNEeGJLeEV5V054Z1BmRW5jMHBDbzJub0lSMzBNSXlhcUs5UHVuRmE2cFpxY2RxRU5QWHhnQVh1SDROYzJrTzk2cW5YMmszNWxvTGI0Qk9aaVNmSl92ZjR0V0xqNnFJVVk1c0YyV2sxcS16R0h4LThfZndYUHVQMnhDWmR0dVEzVldwTzdzcFhRMFRRUGpteFVfby1fdlJkVVN3R0I5WdIBxAFBVV95cUxNM0RHeV9jU1ZZNlRfQkg2RjJ5SVc1SUR0TmxITXNQVDYwbl9sVmw5RDJxdjBnWndVVmpSVlRzRlFGNHBTdndGeFo1Q0xSSnZsV2IzM3dUNmhCMUxTdHlRM09SUkxOTTBJYjc4VUlBR0J1aVJ2SU03eWFQd0xIVEp3UU9hRDlnVXdmNFUxcDVQLTBnd3VmUm9KVllJQWgxeTBZbkRWNWc4dlNMV200bENzNFZfN2I2UmlSLTNwMDljanp5VWt5?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-26T06:00:17.963312Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
