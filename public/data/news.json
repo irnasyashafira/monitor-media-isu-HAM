@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-26T21:56:14.601565Z",
-    "lastRunAt": "2026-12-26T21:56:14.601565Z",
+    "generatedAt": "2026-12-27T05:52:29.691560Z",
+    "lastRunAt": "2026-12-27T05:52:29.691560Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 4340,
-    "totalPublished": 4340,
-    "newArticles": 7,
+    "totalStored": 4345,
+    "totalPublished": 4345,
+    "newArticles": 5,
     "warning": ""
   },
   "clusters": [
@@ -135,6 +135,98 @@
     }
   ],
   "articles": [
+    {
+      "id": "40b0b20e104a4a7a566646f6",
+      "publishedAt": "2026-12-27T05:32:00Z",
+      "title": "Pembentukan Satgas Tim Penatar Pemerintah Dinilai Akademisi dan Masyarakat Sipil, 'Seperti Humas yang Rawan Bungkam Suara Kritis'",
+      "source": "RiauPagi.com",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPT29SbWV4djk5NEtaOGtGWnhkNWI5Z19PQ2V0TVJ2eGduSXh0UTBRdTBXVWlDd3cxZU9wQnE4UGhxeFN1TGVLSlZ0eFpibTFjdVNINldKYURaYW5MekVoNVdxMGkzUDlZQWJ6WlhHekJJTHBQdi1OSmJPa2xwd21aaVkwYThSTFQwdXVUQm9iTHdUbjIxVktPTEpWdHhGX1p5Z2JhSExhX1JiSG5BREVhR01lZ1ZxdUtXNUZpeldFODVpSF9YMExPc0N5eGtrS3R6Q2o0MWx6cDBDN214RXd3dXQtNExBVjZrWkJEU3V5TGlrNFZlSFkyUg?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-27T05:52:29.691560Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "c4856abb2c30554b86e271b9",
+      "publishedAt": "2026-12-27T04:40:25Z",
+      "title": "Besi Terlindas Molen Jadi Sorotan Warganet, Camat Dander Bojonegoro Bantah Kecolongan Proyek Jalan Sumberagung",
+      "source": "Suara Bangsa",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZlJMc2h4V21zMkZqbThhRk94Q1VPMHpIajdwY1U5ajVxVWNZTEtxSVA2cnB2dWxjZ0lBT3NBYktkLTRiam90UTlyMEVHWWtBQXFHUDdkdmpOSEtaMWUyU1hLUk9OdjhiMDlJNFJsT25ndE93ZWJhZ1hUOE8xZko0djcwbENRVVY1SEFCQm1zdVNDX1VMYUNLWnppTUtMWDZfa25OVVkzaC1YcUJWaW82eFgteFBSRGUtN0NUMmUwSTRXWTRIWndWdWVUN2cyTlRiMDVBcVExangwcUZfMTdRcU1YbVhXaFU?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-27T05:52:29.691560Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "f6fc6407c93806408765ed25",
+      "publishedAt": "2026-12-26T23:48:16Z",
+      "title": "Kemkomdigi Perluas Pemberantasan Judi Online hingga Penelusuran Aliran Dana",
+      "source": "MOST 1058",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVDJ2ZlhBQ052TG9seGYyWEtYYU1Lbjl6a21TanVfSUtmV2k1RjNkNWlCdGMyUHkyOUd0V0VJTDJzRXUtVG82NDRmUzBqSVVCclV2QnR3dVctUDZnNHVQeUNiZGhOcUlHcTBOM1dFLWVGalpFLVROWF9wX2JSM1lUdmpvdE1IYTFJcGtfZExVY2FiQmNVVE1mS2JwZWhVV3V4SzdwdWtHY2NMb2c?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-27T05:52:29.691560Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "b63b9c4fdec6ce21c735d82d",
+      "publishedAt": "2026-12-26T23:11:02Z",
+      "title": "Kaprodi Magister Kajian Ilmu Kepolisian Unair: Kebebasan Berpendapat Harus Dilakukan Secara Santun dan Bertanggung Jawab",
+      "source": "Tribratanews",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQTdZNlRjOWFQbnRaSjBZai0tQTBaaWRXaW5ZYzNnUnBzbUN1Ujg3aHQ4SHNlRkExcG0xZ3NWYVM3ZEM4WHdYcTVQeWtobVYxakc4aHowdmhkenNaRGJnX0pLZkRzTkFXOXNQM3piSXdzUjJjeW1zTDMyUDNhbnpnTkZWNElFZWgzLTVwenpmQlVwek9IaDVIOEJPNGVEVlZDUHFNcXdCWXdsd1hDY3VmbGg3OFRGdENIWnpGLUwweHk4NW4tZkg2NXFvdmYtbDVQSUtOdS05N1Zyc3ZBX0ZBZlF1UFpsaWpwTUwzVGU5SU1qUQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-27T05:52:29.691560Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
     {
       "id": "3b55337707fbcbff8718ded3",
       "publishedAt": "2026-12-26T15:08:42Z",
@@ -269,6 +361,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-26T13:15:14.854975Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "01d1cf48b96c575c000f4d37",
+      "publishedAt": "2026-12-26T12:36:54Z",
+      "title": "FOSHANTRI sebagai Ruang Ekspresi dan Identitas dalam Musik Stand Here Alone Halaman all",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQmN6VjdMV195WmNlLVRtRWV0ZktuejJxYTRPRUVlQ0FSQXZCS3ZUU1FzcUozS3JKRUkzX1k2LXdzWlQzUW1Sa3U4eVJUSGVTTHFaaFd5WmUwME1abWtnN2drcHFxQWlNaTNwMk8zWUV1LWNFWE1FOUMyQUxqSlh3WEk5M2pmVEZfeHl5N1ZDV2p6YTkzbHRMSzZNeXQtclAyTXNNY0Z4Z09paENXWWFwYmFtR1dNcVZxdXlaWTY2bC1iZi00MG9hNGlJNHU1Y2RucEx5SGw2ZGZpMC1lMjE4?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-27T05:52:29.691560Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
