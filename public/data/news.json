@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T13:27:26.553260Z",
-    "lastRunAt": "2026-12-27T13:27:26.553260Z",
+    "generatedAt": "2026-12-27T22:21:51.020699Z",
+    "lastRunAt": "2026-12-27T22:21:51.020699Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 4349,
-    "totalPublished": 4349,
-    "newArticles": 4,
+    "totalStored": 4356,
+    "totalPublished": 4356,
+    "newArticles": 7,
     "warning": ""
   },
   "clusters": [
@@ -135,6 +135,167 @@
     }
   ],
   "articles": [
+    {
+      "id": "07485e550ccb8f6b85a198bf",
+      "publishedAt": "2026-12-27T18:02:04Z",
+      "title": "Fitur Pesan Langsung YouTube Bisa Bongkar Identitas Pengirim",
+      "source": "Telset.id",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLTJFWDZLOVlWckxvcmRxOVpQYW5kdEFFSGNDQXJsZHRodjV1V3NsYkM0ajJEbGhnTXZvTElxaE9tcGRubGE4aC1pM2N6SGxBRGNkQnFOMGhZamlKcEx5V2ZyeDM3N3FsOVo2QThkOEgxMmh6Z05ZUEdqQzg3d1hLRU9MUFoxTllKYmlNUg?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "doxxing_intimidasi",
+      "subclusterIds": [
+        "doxxing_intimidasi"
+      ],
+      "matchedQueries": [
+        "Doxxing & Intimidasi"
+      ],
+      "collectedAt": "2026-12-27T22:21:51.020699Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "982af4bf01f7f77aa86da963",
+      "publishedAt": "2026-12-27T16:11:34Z",
+      "title": "Polisi sita 45 sepeda motor terlibat balapan liar di Makassar",
+      "source": "ANTARA News Makassar",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFNnRllKVXl4NXE3elczbC1qaE4yMlFtYjdPeldOaVFIMV8xWlJGdmRrXzFUZkVQcUtWd2ZTaGVrTWpOOUdWUG8tLU8teUo1ZlEtemNWaVpmazNiQ1hwdXpRWXlUV3g2bXR5MGYwbnNtQmI1MEJjTmJBbVRFdjJaSGpmOUtib2hnRzRBa1lSSDE4UnhBQTNUcEpmd2lFMC03azVMLU0tSG8wYmc?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_berkumpul",
+      "subclusterIds": [
+        "kebebasan_berkumpul"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berkumpul / Berserikat"
+      ],
+      "collectedAt": "2026-12-27T22:21:51.020699Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "ef4d28c8476553ad0a6d0acb",
+      "publishedAt": "2026-12-27T15:45:53Z",
+      "title": "Dongker Terbelit Isu Pembungkaman di Negeri Sendiri, tetapi Digandrungi di Negeri Tetangga",
+      "source": "Good News From Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWEkzZHI5LUdXZ2pKZ3d2N0cxY01ueFNWdVlWaTNROW5PdVlEaDg5ODNqa0xEY2hISUV1VWI2dWFQdnZneWszc0hJRXg5M2F6cGNiT3R1M2Y3N1BVQU9aTEIzX28xcVZqNElHU09tRHpJM01faXFvNEs3RE1talNpRTNGMF85blM4MWRod2FnOENTM25VSHdTRS1WYXhENzZyVnBjVHRDN1NpaU1JckltYmJuLTg3UWQ2SUJOcXBFWVU3Zk54cFA3ZVRqTU54alRiczhXWEMzZEdpRmpHbGdxYkRJYURjZmlTU2tSZjFn?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-27T22:21:51.020699Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "965fd2583af58197c0af3175",
+      "publishedAt": "2026-12-27T15:10:18Z",
+      "title": "Hak Warga Negara Berdasarkan Undang-Undang: Bebas Berpendapat Kok Ditangkap",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb3BMNThJaXBYZ3JCQ3BFTjJ3T0dKQkFxd1YwdktCeVVWeDBGT1lpZzljcnl5RkkxSzNQQ1hwM2NLM2VISlNEbG5TSkc0UHJRWGFBbkpiWXdnYmNPR21hdDdyMHRTYlJoVnh1dUdvTnVyLWxQRzVBLTVmTmRrX3Y3bEVsVlhFOUJqckI1TmJGdTVsM19HUTdWLVhrQWRaaVNLYlNFamhWb29rR3VobzR6TEo3RGVhX2R3Z1d0dXhHNlpwaEhxMEJqUUZOb2JKVFFuYmgyQ1hqb3E?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-27T22:21:51.020699Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "800c6bd9441a64a793eaa851",
+      "publishedAt": "2026-12-27T14:40:33Z",
+      "title": "Kritik, Kebebasan Berekspresi, dan Perlindungan Reputasi di Ruang Digital Halaman 1",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRFRIQ3QtcVFUb3Y4c3dfbXY0X1ZELVBZLXhPZ0ZTa05HdFZ5alg4S3JwQ2xVSG5HZHZONk83TDU5czdVZGFqRmZXX1dYWUtyTm1VeVZhaW5hcVROOGFwdEs4NlZsOFRDamwybnNnQ2hHYWcyUmtGbzZwTGZ4WDZBUXhSa1BGUDFFSTRhbXRONDBBbUJPS2R4aTBoU29TMGFxZEJfSXZxWmNFUWdEbkp5dHNvRDZVLUVScU9sN3FTZk1EMHRYRmF6bmxDUm5rbERmR3lKMzRR?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-27T22:21:51.020699Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "9c99852f0cb07358307b1526",
+      "publishedAt": "2026-12-27T13:48:00Z",
+      "title": "Pejabat Salah Bicara Cukup Minta Maaf, Rakyat Salah Bicara Bisa Dipidana?",
+      "source": "Head Topics",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc1ZudjNjZ2t6WHZZN2RtdnpPVmNmT3V0NnJ2UVZNb285aTBnV0xoMTdfdTBtTkI0MEg3UFhWSGZLaVRjcUZaQktqTjc2Z2daTzdma25qZEZ4Qm5JZ0hMbmFYQWpYeTFIQ1dXQUFocEEzSlVUM0RkU09td2pKeTVUaFdOWE52M25vQnlJcFJDb1A0UDZmNE5nTWxpY1BoUQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-27T22:21:51.020699Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "db27ee647a7a9d9f31357503",
+      "publishedAt": "2026-12-27T13:40:00Z",
+      "title": "Pejabat Salah Bicara Cukup Minta Maaf, Rakyat Salah Bicara Bisa Dipidana?",
+      "source": "Yoursay.id",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb3YzU25YNlZEYjRIWFBkTmdRMnhpamJxQXJQOGVocUVvQjEzbnUza08wX2R2M3d0YkJkUkJXdm1KMURWNGFkODQ3WkNVQjBNTWhXTjBnb3JqWTFIUTQyaUlraWxJaFV3RGt2djJMYllmc2hPT1NQRmlsVEFPRC1rOGZNTHpMQmJTNnFQZ3NUaHhXN1psM0tUX3c5cWFVMlVDOXluN0pQdERNdDNxSVhVWW1aeDc2bjhvVFJZVjlB0gHDAUFVX3lxTFBwRkRaSHVCNEcxRHIyM0RRWHJNYWdSc1RuNmNQbk04b3ZtQnNBeDVrY2s1bGlYeUVhTnAwMElPenBaUFdUUzYtNXF5SV96d1hQRnZtS2V3TUl0NWRKd0RyWE9HcXRmMTQ5bndkVEZoaHpLN09BY0YxTThESWlpOTQzMDM1Z0w2Yi1lek5PcXdYc2RQV09vYkJpQmdKLXFhVkQ2RGdCTFhDRjRWcHNyclBESzRQUVZyejh2ZzdnUDJtYmNtdw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-27T22:21:51.020699Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
     {
       "id": "097663fd413f97b6e1a1e7d5",
       "publishedAt": "2026-12-27T12:47:00Z",
