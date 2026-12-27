@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T05:52:29.691560Z",
-    "lastRunAt": "2026-12-27T05:52:29.691560Z",
+    "generatedAt": "2026-12-27T13:27:26.553260Z",
+    "lastRunAt": "2026-12-27T13:27:26.553260Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 4345,
-    "totalPublished": 4345,
-    "newArticles": 5,
+    "totalStored": 4349,
+    "totalPublished": 4349,
+    "newArticles": 4,
     "warning": ""
   },
   "clusters": [
@@ -136,6 +136,75 @@
   ],
   "articles": [
     {
+      "id": "097663fd413f97b6e1a1e7d5",
+      "publishedAt": "2026-12-27T12:47:00Z",
+      "title": "Etika Pengguna Menentukan Ruang Digital Aman, Sehat, Bermartabat",
+      "source": "RRI.co.id",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZkxmREJEbEtHUGRVZkhwd2l2Q1psb2wwRUFPaC1ROEFuNHl0bEMzWmV2RExOTkl3bWpXbE5PcFVMS1VqSWVTV0lsY0JFc3lKMWlJTGd1Y0dtV2h4bDY0S3RyY3FFRWRFYlF3UXJTR2R1TU1mbWF1ODlva3JRVVpBS2QtZVV3aldRcGJ4X25EbmdQZkEtem90LXAzYV9zT1lxV3lQN0xnb2x5VjFC?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-27T13:27:26.553260Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "e430ce0c453edda2e4bbd50d",
+      "publishedAt": "2026-12-27T12:40:39Z",
+      "title": "Menteri Israel Tuduh Netanyahu Frustrasi dan Ingin Picu Kerusuhan di Tel Aviv",
+      "source": "MetroTVNews.com",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdVVLOTFkbmE4c3M3VVZnSmV0NHJTY1VnaWx3M0p5blZLYzA0bVpHOXl3SWxaOHgtall0cHhZMFNRU09xTVltV0VyMFhfb29fTDB2OGRTeGU1S3d0VnRwTDJXbVh2RHNZTDJ3V3E4b2hISzA4Um1ZdUstRzFacFN4QjUzTGJkQ1JWVE5ER280Ny1EVTZYcmpWcHV4TmVOQkhkSWJnX0ZKTm9XUm9zVEFDSmdzSVM0bVRhd0Fj?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-27T13:27:26.553260Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "e7019f8fb712734fa1dec25c",
+      "publishedAt": "2026-12-27T05:57:26Z",
+      "title": "Viral Atas Dugaan Penistaan Agama, Jozeph Paul Zhang Jadi Buruan Bareskrim Polri dan Interpol",
+      "source": "Tribratanews",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYnRkUjVsQTBpQlhVRUVsQ1kzM3RFUFFVQk1tVHhOQl96LWFoQ2FjMjV1aWlqcnB3UTNXeWk4X0RmY1VMQzIwLUREUnNlRmNyRHl2VTJDdGl1YTBzSlVwMktZbFNjc2FvUndhSjI0Z1pDODRpeVJYbFN4ODR2am1EQ0lRSE8wQXEwYXRhZEJTd2ZYNmtJd1c5RXlKQ3pWTUJEQU8yMkh3V0Z0V3hFalVhNGFyWjdyQUVCTE9WMjBJVUZreU5fNW5meG9wXzdSQQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2026-12-27T13:27:26.553260Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "40b0b20e104a4a7a566646f6",
       "publishedAt": "2026-12-27T05:32:00Z",
       "title": "Pembentukan Satgas Tim Penatar Pemerintah Dinilai Akademisi dan Masyarakat Sipil, 'Seperti Humas yang Rawan Bungkam Suara Kritis'",
@@ -177,6 +246,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-27T05:52:29.691560Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "45fd71a55cf38b8e1586744e",
+      "publishedAt": "2026-12-27T04:20:23Z",
+      "title": "Kapolda Sumut Komitmen Berikan Perlindungan kepada Jurnalis Medan",
+      "source": "Tribratanews",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTXlsRFhBeTFwU2RiNmg5TE1lSWFQZ0xCMWdiUTBlWHItbnVpc3RnNFdVTW9ubk1zZTR4MlpWMHlRNXFiZnBoc0o5am1fUk9CbUdiaHpKTGxNamxmVy12VEFZMXM1U3ZLdlB5SVNRRVh2YzhmTUV0V2ZzaU9wV1FxUllvZmhnY09pbVJyRWJWVXlvdWlNcWZqclo1NGF2S0djWWJlVUExbk5Odw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-27T13:27:26.553260Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
