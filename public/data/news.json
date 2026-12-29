@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-28T22:33:37.929222Z",
-    "lastRunAt": "2026-12-28T22:33:37.929222Z",
+    "generatedAt": "2026-12-29T07:15:32.758783Z",
+    "lastRunAt": "2026-12-29T07:15:32.758783Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 4383,
-    "totalPublished": 4383,
-    "newArticles": 15,
+    "totalStored": 4391,
+    "totalPublished": 4391,
+    "newArticles": 8,
     "warning": ""
   },
   "clusters": [
@@ -136,6 +136,98 @@
   ],
   "articles": [
     {
+      "id": "cf790dff86dab66ab7e054cb",
+      "publishedAt": "2026-12-29T05:16:16Z",
+      "title": "Gus Dur, MUI, dan LDII: Siapa Berwenang Menentukan Sesat dan Benar? Halaman 1",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZ05Bb0IwclVBdWkxeXQ4VnI0U2t1SVVvVmxFN3RfTVpYXzF3V1lDTDd6ZzBkOG8wMEhWUGJ3SHM0OWNrSHBiMk94UEZCY0dWaGFfUU5WUmQxNWhHV3ZwZFdYLVI0UjFzNGhzbF81dDNXS20tNlYwYktETmRiQ1RPWmsyTnRpMmp5c0hSS3BOZ2pLMEIzVmZFTFg0MXhESno5bk9TZG9wbl8xSVkwenRxSGk3dmtPNV80MXc2X2h1SWQ4ZzhDdHVoaGZIN1lhbGM?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-29T07:15:32.758783Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "8baec997d9205f670480e8d5",
+      "publishedAt": "2026-12-29T02:29:23Z",
+      "title": "Di Negeri Sendiri Terbelit Isu Pembungkaman, Dongker Digandrungi di Negeri Tetangga",
+      "source": "Good News From Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOTJpZFNtalQ5MjFKUkR1MnNxd0ZaSWQzTUJyS21HSG1ydzdPaG1adUJ2Sm9UZFZTVGFUMjRDQV9xbjBOTmtUcUFFY3dIdGZuelFFN3JZYkdjbHJfT3JUMnBmbVZ3RUhQU0V3Z3R6LWVDV2RxRmZHa2RneHNobVRDUmlFLXYyQTFtQWlGNjJMWWpwbjd2aXhSVGVnNUctVTBsMnVNdXYwQ0R0bHhFaTJVb281U1JPTDlsQ0g1aFhPMXJNeXljLTRySkVmbw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-29T07:15:32.758783Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "b71b5522c2b1d7bd61a2c03b",
+      "publishedAt": "2026-12-28T23:54:00Z",
+      "title": "OJK Catat 184 Usaha Gadai Belum Kantongi Izin",
+      "source": "Infobanknews",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WY0RDR2trUXM3aWx1TGdCYkx3S3REMzZsYlhuUkJkVFBmeHZGdWFHa2dSaGNKY005QlhZQlZNYXZYQ25QeV9uYjRCTEtOYkJiUEtaeDU1ZzZWY2ZSc241NGVGU21nT1VkQW5XUERlbUptNmNrNnJTTDJn?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-29T07:15:32.758783Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "8cace75c582d59d9b3b88061",
+      "publishedAt": "2026-12-28T17:01:20Z",
+      "title": "Unit Punk Asal Jakarta, Joy Monkey Rilis EP Permulaan",
+      "source": "Opsi.id",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKRDdPRlEtZDBESVJMeG1kR252Qm54MkVVbWdEMWdRX3dON1hTUm9helZoNmp0UzhQNkdOcXBGNnRfT2xMZ3g1N1RveWVTUVFLS2NSRjhfZzVXVllfdC1hTlJfUTljUTh4S3d0MVdQZnZYUlhNNEg0Yg?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-29T07:15:32.758783Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "8d9f5001beb644478e052347",
       "publishedAt": "2026-12-28T13:08:00Z",
       "title": "Kadis Kominfotik Gorontalo Dukung Revisi Undang-Undang Penyiaran",
@@ -154,6 +246,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-28T22:33:37.929222Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "296088c856cd184bc380cc1d",
+      "publishedAt": "2026-12-28T11:30:47Z",
+      "title": "Media Sosial di Tangan Mahasiswa: Bebas Berpendapat, Tetap Harus Beretika Halaman all",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbjYxZFMtSFR1dkNrcjNUbE1HU0ZMN0dRaFJIZmdsTEphRVVraUxWNmdHTjNveE1OeDVIcWs0TnVWdjBkYmVoeDl3eFBaQ09ueEFKX3Vhc2ctb0I2RHJZbzdtZEJ5LTJqcXUxTTJnbXZlLWc1NGhpZWtXUXRJN0UzU1c1blRJV0ttNEkyQjF1RWFzdjZnYWZYZ3JoWk1sSndoY2swSjhkZXA4QlNoVUs5SmthdnpGX0ttVHVFVldoVFd4SzlEVzV0Vkkwb3pZdDdoN29zcktiWUxObUJXc09FdEltUQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-29T07:15:32.758783Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -384,6 +499,29 @@
         "Sensor Konten"
       ],
       "collectedAt": "2026-12-28T06:46:48.440213Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "07a17991ea08f711794681c4",
+      "publishedAt": "2026-12-28T01:15:56Z",
+      "title": "Tak Cukup Deklarasi, Generasi Butuh Pendidikan Islam",
+      "source": "depok pos",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWEZIMEZ4d3hvZjN3eHNkSndMSGJVTF9iUXJsYk1YUW93cVNOLVZONjdyb2UzMExIeFFEb05jdDBqc2RMd0VTZzVGUFJjVHp1cWNscGRwRjg0cTR2WG9oTzVIRUhrVnQtZThPNHNDRzJoODN3SWZKN1lrd1d0ZG4wcWZELWdsaXJ2M3BiOG5R?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-29T07:15:32.758783Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -1562,6 +1700,29 @@
       "reviewNote": ""
     },
     {
+      "id": "d632cd488ec9231bd8673dad",
+      "publishedAt": "2026-12-25T08:00:00Z",
+      "title": "Klarifikasi Ed Sheeran Terkait Pencoretan Macklemore dari Konser Tur - kumparan.com",
+      "source": "Kumparan.com",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdENQZTMyc293dEc5bER6dklHZlBoVUFxbk1Cb05jc0FUdzBNWEtxUDh4ZmpiOFpQbTVrcWRlWTFHc2VqY1E0SXdEV0lXTmM0ZVZ2dE4zRzNkTE04M1RlYzNTb25jV0hIVm5qaWRvRFF0NjF2WVNkTmw4NElzZHoxOWpXNWl2eUhpMzBJbWhpUFB0cXk4VS1IU1pQNFlaZDlDazVOdllteFc0N2ExTmlBNDVPX0ktek1MNHfSAcIBQVVfeXFMTWowNDJvVUc4Y2pHZHlJaUZ5OWF2UVh4YnFTdXBLNEhjUjhBWEh3UG03TUdGTUd3dmZfaHhNNGZIR1lsOVNtdVlLTVBRajB4ZWlhalM4SjRpaXZRLUo5NDU0bk9rNzdtTnNDcDlvckZpN2lEQURaQ3EyM0M0MDVFcWh3WXV4VnBGZGQtdkI2MktYX1RneHBsQ2dPam5vcTMxcjRBWnM5cmwzazN4N3dhc3NOejZGamRhWnpBVERTRUhkX0E?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-29T07:15:32.758783Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "d3ef5a00008ceeee055c3880",
       "publishedAt": "2026-12-25T08:00:00Z",
       "title": "Hanya Presiden yang Boleh Mengadu: yang Belum Selesai dari Putusan MK soal Pasal Penghinaan presiden - kumparan.com",
@@ -1580,6 +1741,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-28T22:33:37.929222Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "dedffdfca136760eb42956a4",
+      "publishedAt": "2026-12-25T08:00:00Z",
+      "title": "Fenomena \"Second Account\" dan Kelelahan Menjadi Sempurna di Ruang Digital - kumparan.com",
+      "source": "Kumparan.com",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUQtMFZFeXRMU3dGYUtKQ2h1Sk5MakswQnVEQVhvcTVsMWVlR2RjdktXOE5Ma3BMaUd6ZVpMeUtVOXBDSVYzZ3ZrUUpQQ1JfZkp5WEkzenhXMktnMWVONjZlYjVvekxYb0wwdE16WnlpOExHY0VwMENfWW96eFJYcEMtSzNnRkh3bWtHdkZxSkRSU2NhNDlwamJDeTlmRkxDUjhyRjFZa25TdF8tQ2pnSjJFSWdnMzhzRFBGemRQdkpUZ9IBygFBVV95cUxOZVpQbkdzaWtUMGpybE85Z2lDcVZXbmJHc3IwRmhieDRWQ3YyZ2RYQklwTHk4eloxNk91d0I4Q1NkbXVrbk5adGgtTDJaWW03UUl3UXBWQk9YNjROUEEwbXY5MUI1UGVVUGNGcnpOUWpFazhEY1VZSDcwS1N2d2p4NDhKSjJreGVjZVNwN1FSR0hwV0JTLVU1ZENUVV9ocmpma0dEVlpCV1A3bWZpbDl5bjlDTmdvRkFWZldQcDZJNk5iTHhPVUdhZGNn?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-29T07:15:32.758783Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
