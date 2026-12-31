@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T23:56:39.322591Z",
-    "lastRunAt": "2026-12-30T23:56:39.322591Z",
+    "generatedAt": "2026-12-31T06:33:40.043450Z",
+    "lastRunAt": "2026-12-31T06:33:40.043450Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 4449,
-    "totalPublished": 4449,
-    "newArticles": 22,
+    "totalStored": 4457,
+    "totalPublished": 4457,
+    "newArticles": 8,
     "warning": ""
   },
   "clusters": [
@@ -136,6 +136,144 @@
   ],
   "articles": [
     {
+      "id": "51d08ca6296acfd8760ee615",
+      "publishedAt": "2026-12-31T04:29:00Z",
+      "title": "Pers : Keterbukaan atau kebablasaan Halaman 1",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdWxnU3BySXotTS1fd0l1X1U3Z3pzN0FaM1hqbkljdFd6UTZqdmg3RXFkZkhQOW1hdFlyNEJrcHRBelFYWVlRQk5JMVBVM1NQZ0ZfV1pyVHhxYS1vZnU2MDE5cWdDWkR6NVNMNDRxYmtLTnVTdExrNGdEM0tfeS1wTHVMbEs3LTNOUFhzSndQcnM5SEpzTmNr?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-31T06:33:40.043450Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "0a24cfb6f2e43a2e3a3f9ba1",
+      "publishedAt": "2026-12-31T04:06:00Z",
+      "title": "Komisi I DPR Desak AS-Kuba Hentikan Eskalasi Militer!",
+      "source": "Rmol.id",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMU9ZZ3dHWnBFTE1zQ0xRM3hhdVp4cG5rQ1U2dkExNllvWTJ3VDY5SjJDd2NQZm9URzZVd1JRQWMyZzc3NWR4SnJWMEtXNlI1NVk3aWI5M2xJRWZId0FNMUEza2lyYUtEcElDQ2dLOUlpWjVoX3Y3MFhHNHdqZlRRQTJFbFY4aEl3aGwyOFh2SVhaX2JCNWc?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-31T06:33:40.043450Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "f4c2d445bf56d711f4dcfb4d",
+      "publishedAt": "2026-12-31T03:57:00Z",
+      "title": "Jempol Boleh Aktif, Etika Jangan Pasif",
+      "source": "RRI.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU0Voc20zcHZ2amIxZWZvUXJ1UHZkd0xlemgxQWdkTTZURzYzRmRxM0V2QnNaaG5Yb0I0M2tXTjMyVF9RX01xcDNETkkzU09HeFdvS1RnM2lKZVpOcEE3RHdBOHhuNDByU2I3SU5OWm5hV3c4THE3QjdidGR1ZXl6bEFPWEV1VUhwNFRn?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-31T06:33:40.043450Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "8ed11cbe0551bdd6c561022d",
+      "publishedAt": "2026-12-31T03:51:38Z",
+      "title": "Pembungkaman dan Kecemasan Pemerintah",
+      "source": "Omong-Omong Media",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnNGFRaVdOMFR1OVl6TXdySjNkbHZUZGNMeFl2T0lLUURIOG5GeHZXVzlNZEFIQzM0TGQ0Qnk5aXhkU3J6RC1Ib2d4SGJmRzdCMFozbzV6eW5MdmJLUDdqY2NXQmNhZ0NLdml2MkJDVQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-31T06:33:40.043450Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "6a5be2d72b750d2b41b992c6",
+      "publishedAt": "2026-12-31T02:54:36Z",
+      "title": "Hak Rakyat Mengawasi Kekuasaan: Mengapa Kritik Kinerja Pemerintah Dilindungi oleh Konstitusi? - kumparan.com",
+      "source": "Kumparan.com",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNejNIb05QYVU5ZGg1LVhGVjBXWUc4TFRMZXhrU3cyZ0pWQ2M5bnJMdVlpRHoxMkRodXpxVjhJazBaU0E0QzM1cHZFV3BOMHA4enc1Q1p5LTFta2ZiOGtVVklUYmQ5RklSM29wR25zVzFOb0tLOUQ5bEFrT3dXVmQ1SXRMLUEtcmlVRU52SUJBYklwNUNzdFpNbkhXcF9xU0d1bW9vZE1BMUNobmFwNWZpRVlIN0sxTWR1dUdtd0cwdUE2d3Izck42d19jcUNqYlFk0gHYAUFVX3lxTE1LLVdwOXVMRm9wVE5RbnRVLVgwSEgyUGlvQVVsSmFXekdpcmt4N1hhUzZYcmt5UUNmenJocXFEcGFaSjE4R283Mldjam9BTGpQSDRkSEdhckxJQVRfaUlVVXlyTnE0WWtoc2Y3QlB5WGZtRVZuRF8xMnpkOTZoWWpGZE1zaWdaNHFkMmw0OWE4NHh5MVBzeEc5QlZCUFlubzFZV2Y2UnlybHF1SGpyZ1otT1J1Yl9IclBiRHdGMUNnaGpLR3plRzB6Rkt4aHZ3RDFELWZDa2tfTg?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-31T06:33:40.043450Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "bb5d584238296f9da31de3ec",
+      "publishedAt": "2026-12-30T21:26:42Z",
+      "title": "Ketika Pilar-Pilar Demokrasi Terkikis: Relevansi Demokrasi Kita Mohammad. Halaman all",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRkk1RnBhVDJRUHdrMUFlVTRTZVZmZENuNEszVnlJMTJkUDFqZ2NNXzNxNUo1TW04bGF0RUdFNTliZy1VMFRwalhZU2tmUXZzbzdxMHVzVkRIakFHQm9ZU3Bxek51OXpXLTBJSG9FTkNNZkNDSzFacEdxWEphakdMVVJuR0U4c0NyQ0V1emJWemVCWVVFQ1JiZ0lfVEtnY0VlUEZjY2dybEZpdEkybVp6RmhiTTVGdzRPTmwzU3FVZ2Q2cGVEaUxRclk2MXQwSzZVUGlhT3d5SzVaZXE1LVRqWUFGMmQydk0?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-31T06:33:40.043450Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "337b0a37b86ee24fb75376e1",
       "publishedAt": "2026-12-30T21:26:42Z",
       "title": "Ketika Pilar-Pilar Demokrasi Terkikis: Relevansi Demokrasi Kita Mohammad. Halaman 1",
@@ -251,6 +389,29 @@
       "reviewNote": ""
     },
     {
+      "id": "68fe76eafc8f23364343d1c9",
+      "publishedAt": "2026-12-30T13:15:04Z",
+      "title": "Moderasi Konten dan Tanggung Jawab Platform Digital: Menjaga Kebebasan Bere Halaman 5",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPU2gzMm0wbktHZnJRNjhhVWs3NUNHS1FDWWZtTDBFMHdQYUVYRnRleTNUUFJtTnBudkhQTExRVFFyd3l1VDFDRWZhYTEzbW84eGpiMkp6a2hyYl9aS1BncHdISWZvbDZmVERHa2dPa0YtUlpUVi1zbHdUblVweW4xb3dmY1E0NVAyY0VIN0xJVWt4bnZ5ekpZYzFJdGsxVUVJSWZ5cjNPaGVldTFjaWJ4dXdfUWYySjFLSTZiRFVOZVZwX25fR1ZwSVZUNWxHT1JtRVNuWFdIeG1VYVcyb0k0ajNkUzJjUQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-31T06:33:40.043450Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "d3b1df6f626589deeb623989",
       "publishedAt": "2026-12-30T11:28:00Z",
       "title": "Aliansi Emak-emak Bergerak Akan Audiensi ke MPR 11 Januari, Tolak Fasilitas Negara untuk Gibran",
@@ -292,6 +453,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-30T23:56:39.322591Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "8fefc03eae21d209cd6c6008",
+      "publishedAt": "2026-12-30T10:42:00Z",
+      "title": "Pestapora 2025: Musik sebagai Ruang Perlawanan dan Kebebasan Berekspresi dalam Demokrasi Indonesia - kumparan.com",
+      "source": "Kumparan.com",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNbFFQVFlQRGxPakluNEt3d0ltMExsT2hDYzczSXJaN1lFcmtzckk1ZzdLRUdEV014TV9RdUxuUExnV0NMZnp1Y1FyZ0txUl9ybERSeDhCZXZuNVlpVmxXZE1RWE1hZWlfYWd2NW85Z3FIZ250RmZEQWN4WWJYaFRJdTJFR3U1N3dzcXlqU0xuUGhMNEVjVWIzRmVUY093Z3JiYlcwR2Z4dC1ZYXRoakZHbEEtN3lleGVQS05LMVB1MmVEc3hUTWtMNG40TUhaOVpmX0s5dEMwQUlqY3ZQclE5MFFtRHhGeWJFZ3p5V3VjdEhaQWNsd1VyM0MxYXZoQUpvazlUd2RKTdIBhwJBVV95cUxNbFFQVFlQRGxPakluNEt3d0ltMExsT2hDYzczSXJaN1lFcmtzckk1ZzdLRUdEV014TV9RdUxuUExnV0NMZnp1Y1FyZ0txUl9ybERSeDhCZXZuNVlpVmxXZE1RWE1hZWlfYWd2NW85Z3FIZ250RmZEQWN4WWJYaFRJdTJFR3U1N3dzcXlqU0xuUGhMNEVjVWIzRmVUY093Z3JiYlcwR2Z4dC1ZYXRoakZHbEEtN3lleGVQS05LMVB1MmVEc3hUTWtMNG40TUhaOVpmX0s5dEMwQUlqY3ZQclE5MFFtRHhGeWJFZ3p5V3VjdEhaQWNsd1VyM0MxYXZoQUpvazlUd2RKTQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-31T06:33:40.043450Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
