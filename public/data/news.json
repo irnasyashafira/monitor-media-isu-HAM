@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31T06:33:40.043450Z",
-    "lastRunAt": "2026-12-31T06:33:40.043450Z",
+    "generatedAt": "2026-12-31T19:55:11.570525Z",
+    "lastRunAt": "2026-12-31T19:55:11.570525Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 16,
     "feedsFailed": 0,
-    "totalStored": 4457,
-    "totalPublished": 4457,
-    "newArticles": 8,
+    "totalStored": 4467,
+    "totalPublished": 4467,
+    "newArticles": 10,
     "warning": ""
   },
   "clusters": [
@@ -135,6 +135,98 @@
     }
   ],
   "articles": [
+    {
+      "id": "0e3d368aa0f9632017d0ce42",
+      "publishedAt": "2026-12-31T17:09:42Z",
+      "title": "Demokrasi dan Tanggung Jawab di Ruang Digital",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTDV0WEdjUU1JcHRYVk9BaEhCWEs1aG03aFZnbnZLOUZ3MEx2REhLalRPaGpiMkFVWThYVkRfVUxCTDROY21OcHNERnRPTExGUEdtNlRzeHFmc1pGX3F6Y1BNV3RjNEZyRTg0Z2RNTzBBNWFnRmxXWEtjUFV1QVdnYlJiOGJfRVRDREJOZndycTZsT2I0UWZadFRpT00yc0FwcnRtbjlNNWtZZlZxTmJHSl9aRDBGRjQ3OWVodlEwQ3dZanBr?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-31T19:55:11.570525Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "6673a6d7c1ad28ea339de97b",
+      "publishedAt": "2026-12-31T10:11:56Z",
+      "title": "Ketum LOGIS 08: Prediksi Prabowo Tak Sampai Akhir Periode Hanya Cocoklogi Pengamat",
+      "source": "JPNN.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUEtFOVhtSHM2eXZhMkY0SlZITmVxRlh0QTVWV3pENVpDODk0R3JoUGNhZm40UFc2RGtQdFZoOEpkWG5sdzZhTjB1cG9ZRzlVWTRjN2hXbWk5MmJDd2xnd09rOG5ncy1YeVl2MGNsTVNRUkJQYkJ0M0NlWHcycENaQjYxajJfS1hLU3RncEtoRmhLczFzRlJNdjBoSnhJWWFiMFRGZk9vUWJtWnpWeExZeHlR0gGuAUFVX3lxTE55c1BqYmw4VWNQaDJYR2xvd2oyMzd5cXJpNXFZSmhmU3hQWV9LZTdpVGx3Q1BBNXk1LVFsb3gwbDNLdXBSY2xjUjdrMHF4clBVb0RZbHY5WWJVZE1QU2ItdzkyanB1dTZHeUwtUFFZemRNZUt2bW1ZSFJhUlZTU1k3cjJTQUwtLWVsb3RpbzFialNNTGxDX19LTktzTXF0eTlDR3kxZ1h0WDJpTk50dw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-31T19:55:11.570525Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "e8b778bc454750e52b6148cc",
+      "publishedAt": "2026-12-31T09:53:17Z",
+      "title": "Belajar pada Said, Belajar Mendengarkan",
+      "source": "Radar Madura",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTDJjVHhJUUQxX1hOWF9VN2pROTUxbENTbVplZXVlTFVsbFo4dTFXYmlkSGotR3dUS3hRaUVLa3NtcWE3eFRiekpYcTBLeHVjQzhqNlBtQXJFTlVpendSRDljVVFDUUY4LTIwbnE4RTl6ck82VDNCcThlUTFISE1DZnBmTDBGWW81bUs2RklpUGdRbDTSAZgBQVVfeXFMT2hsXy1oTlE3aFA5T3MxOFJuQkZmSHhnUUZvc21JV09wYVhfLUk3dFFCWXhmM2JHS29hd25KNmZCTWpUZ3RsaVB3RTRZQW55MjlMTUF5d2NITDFvSmo1enFYamdPRThjcy1RbUhxLWphUU5udGdZLVVGQ2d1TkR2RGNKN1ROWnNwdldtZFQxeUkwVDhUQmIyODA?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-31T19:55:11.570525Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "93ddc0b09a086d81ffe5eab2",
+      "publishedAt": "2026-12-31T07:14:24Z",
+      "title": "Musda KNPI Kabupaten Bogor Memanas: Rekomendasi Diduga Dicatut, Hak Peserta OKP Raib",
+      "source": "Bogor Online",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNblZiS29LWEZXUUdDOEcyOC0wd0gxMXAzdjFIbVI1LXRXLW9jMkp0QW1EUVJaci1mVGgzbk1QcGxOanR2b2FOUHRpMXdNT25WN1FCSFpmczZIY2NTZmVfVUxWYnp3eTlRb2VGQ0t4MC1uZUEzb1duV1BBVDJZdk1DdF9vel9mdl85UFJFd055OF9iTFh6YThBNmQ5X2d1ZnZxSk03ZjB2S0dtLXFJd0pRdVZXUG5Kdw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-31T19:55:11.570525Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
     {
       "id": "51d08ca6296acfd8760ee615",
       "publishedAt": "2026-12-31T04:29:00Z",
@@ -412,6 +504,29 @@
       "reviewNote": ""
     },
     {
+      "id": "18452190466e10f1a0170ca2",
+      "publishedAt": "2026-12-30T13:15:04Z",
+      "title": "Moderasi Konten dan Tanggung Jawab Platform Digital: Menjaga Kebebasan Bere Halaman 3",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSEdUWFlqTGdnMjk2anIyMUdBYXJoaDJBT2h0ZGx0czBfTkxIWjhRa2p4cUc0YlExYy0takNIVmZDNUpMLWxsc0Q3ZHBNMVdNX2RWYWFNTUFsWkJpRnlzam9lLWlIYjBiY3lEQkJGc19QWVlpRGxKZHdpS1NId2hjR3F5U1N2Q2ZkMzlVX01EMzc4eXVGcnZoOUd5SGJzQ0w1Y2Y1U1hidTRQUEVpZlY2VjJtOVY2YUlvSlhyZUd1bXF0eGJNTWltZnUwR0NSTTJQY1dLbEpFNUIwQzE4OTNObEFBV1JsUQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-31T19:55:11.570525Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "d3b1df6f626589deeb623989",
       "publishedAt": "2026-12-30T11:28:00Z",
       "title": "Aliansi Emak-emak Bergerak Akan Audiensi ke MPR 11 Januari, Tolak Fasilitas Negara untuk Gibran",
@@ -481,6 +596,29 @@
       "reviewNote": ""
     },
     {
+      "id": "108bd6e0cf3027693d3a6f5c",
+      "publishedAt": "2026-12-30T10:29:21Z",
+      "title": "Kerusuhan Kendari dan Papua Jadi Catatan Kelam HAM 2026",
+      "source": "Mediasultra.com",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQzdJS29CNEV2aEtHX2JTVzM3eGVJcGNXRG5iWGNnaWd4SUREd0tBWE9UNnBBUG5Rak5MeklEbVpXa2xFeW92ZEFuQy16VmxzcVVORF9sMVZ5dW5tdjhsSl9Sel8zTzB1aG5tbkxKdTNuRlgwOTRzSm95dzFwR3JrcG9iOFZJUQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-31T19:55:11.570525Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "0f951a7a3048169c4381684a",
       "publishedAt": "2026-12-30T09:45:00Z",
       "title": "Pemerintah Bentuk Satgas Penatar: Edukasi Publik atau Pembungkaman Kritik?",
@@ -499,6 +637,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-30T23:56:39.322591Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "8ec5bbcc2c963f6ea2eac4a7",
+      "publishedAt": "2026-12-30T09:21:15Z",
+      "title": "Sulit Blokir Situs Streaming Ilegal LK21 Cs jika Komdigi dan ISP Tidak Kompak",
+      "source": "Bisnis.com",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPejVlT0VjTmV0VS1oQlhKZmExRTNOdktyZGRiTFE4Y2g1d1phU2FWR1F4NXRla1FuZzZ3MzZVSHRpR2V5dHlMc0FtUm5xTGhCRGFqcFpZREUyOFd0U1FpT2pEVTJfUHlCcEZBd19DTVplX3VRWWZkWXAzczNrMjdPYmxsNUpPb2pJdGlycDBIbEZtdDdfNU5yMUFKa0hmaGlRTWNqbjJVbjNaUmtCTGxOdy05N3NzZ1JjSkhLY3dLeWlTRjZTZFludGo1OEM?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-31T19:55:11.570525Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -1125,6 +1286,29 @@
       "reviewNote": ""
     },
     {
+      "id": "a78d44b17a551adedf4352a6",
+      "publishedAt": "2026-12-29T12:25:22Z",
+      "title": "Suara Perempuan: Antara Kebebasan Berpendapat dan Tekanan Sosial - kumparan.com",
+      "source": "Kumparan.com",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcnJJdlZsLVNaVTlINU9JZzdkV1FKUUNBNHRiSGYyanAxRDBEdE9HX1ZxTWFVZkltSzZpaUZuNEU2ZUZfRl9yYmlqWC1UZFh5RkFvNTUtZG1RSVNCc0hIbmdYdVpDekxCMXl0MlhXUnZJMjJyc3hOb05SU1JGU01obDNZRUpUQU9BVngxRFdEX0I2QU9iUXZvZGY5bzFndXpWRThXaldXWTcyeDVScnV5LWVFMkxHVlU5ajY1c1lMME85MzF3cm5VME43QjlhTEpDdGptSDRTVGRCZ9IBvwFBVV95cUxOM3BqbVBWZ0RCdXFOZnY3MVhZOW9TMElvMXEyelplSmZwZVJkLWRqalluVnRqRjNZclhaVkRGM1g5UlljY0dDX1N4c1p3Y2RwczNNMW1HUTBtNWUzZ3AzREdtMWtNLVRvaFY4aDl2NHFZNjk4bkphQ0dqQ2RGUlpTMEJoYVVmRkVxTGJ0N2hNYWhqMnRLN1k1UWs2STNKdDVrQXNNc2xmalZmRGpxdlowZ2ZjM29pRHFXLWY2d3VkTQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2026-12-31T19:55:11.570525Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "5d37ef4b88fc0bb449032fad",
       "publishedAt": "2026-12-29T11:42:17Z",
       "title": "Menjaga Kebangsaan di Ruang Digital: Literasi Hukum dan Etika Publik",
@@ -1263,6 +1447,29 @@
       "reviewNote": ""
     },
     {
+      "id": "5d6d9ed167f7ff6931025b79",
+      "publishedAt": "2026-12-29T08:00:00Z",
+      "title": "Bareskrim Terbitkan SPDP Kasus Dugaan Penistaan Agama Pimpinan Ponpes Al-Zaytun",
+      "source": "Tribratanews",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWVFrbnlodWpESW1wOEVUN1dpUkRKM2RsVlg5WVRQVFlDTU9VU05QZnFxajI4UzhteUpfZkZrUThQX2lpYV9JZ3JFLW1jYVRCb24wM2w5cldyYTBvbWxJdEhhMzY5Y19mS3R3d0ZRaEVFYXp1TmtEb0llV3dFV0g1V0lEOFBGNzZBZ1ZJWW85dzNUYU1VY19ULWw3cmNzQ0pySWl2TlFWazBsOHl5S0prSnhkb0JHRUIyVkZ0NQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2026-12-31T19:55:11.570525Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "dc0c80da29d33712b1694daa",
       "publishedAt": "2026-12-29T05:46:58Z",
       "title": "Pesan Gus Dur: Jangan Biarkan Perbedaan Memecah Umat Islam Halaman 1",
@@ -1396,6 +1603,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-29T07:15:32.758783Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "5f634e08e1f7e364975a0e3e",
+      "publishedAt": "2026-12-28T14:08:55Z",
+      "title": "Dari Asempapak, Membentengi Keluarga dari Judi Online",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOV9Qbkx3MVJVU2dMQ3VRd0lPdjJvamR2YXBFOHZzLUVKS2hMVTZQVS1FMW8wS21iNDRyZWhTY01vLWZ6d29DUHRxT0djcmtyNkdOeDUzbGtkZ09XcnhjMUx5RUJlZ2d6dlJNV1ZxWGRac3NjVXE1WS12VTJicmNoQzJhNnhkVG5STk9LR3I0d1d5R0lxWDFFQnlTOXFOaFRVR2hhdkVTVVF6eEJtak9HaFQzOF9LX1U?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2026-12-31T19:55:11.570525Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
