@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31T19:55:11.570525Z",
-    "lastRunAt": "2026-12-31T19:55:11.570525Z",
+    "generatedAt": "2027-01-01T07:02:37.137641Z",
+    "lastRunAt": "2027-01-01T07:02:37.137641Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
-    "feedsOk": 16,
+    "feedsOk": 32,
     "feedsFailed": 0,
-    "totalStored": 4467,
-    "totalPublished": 4467,
-    "newArticles": 10,
+    "totalStored": 4479,
+    "totalPublished": 4479,
+    "newArticles": 12,
     "warning": ""
   },
   "clusters": [
@@ -136,6 +136,121 @@
   ],
   "articles": [
     {
+      "id": "141ef92bf5dfdad886d55de1",
+      "publishedAt": "2027-01-01T06:28:09Z",
+      "title": "Menjaga Ruang Digital: Tantangan Pengawasan Konten dan Akuntabilitas Media Halaman 1",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbDNaNlBFV2xhRkRsOEZBNm9IZWwxQUZySWZGSGtMMVlwMTlKejNHcHlHNnNNZ09pQVJaNkV6R0NrNEpFLXpBc011aDRJNVZ6XzJNU29JWFBUWmEtN3ZMNkpfcGpWa190eGM3Y2IwUW5YRXZ5YkhNTV9MZGhWWVNFa2hwNXNDV2NnLXBqR0Z5TDRiTDlyOFBUVXBxdDJHOHB6RkQxN212cVI4ZGVYYTZNMG9QVlFydGNnWkdEcHFwWlRvWmlERm95UERqV1ZqQnR1OWgwTUh6d0x2SlpScHFuNW8zVQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2027-01-01T07:02:37.137641Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "f47d58ebf2c321958ec617d5",
+      "publishedAt": "2027-01-01T06:01:00Z",
+      "title": "Analogi Gestapo Era Hitler dan Demokrasi, Amien Rais: GEGER! Persoalan Harus Dibongkar",
+      "source": "Mantra Sukabumi",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSWloaU8zR3VuVXpsdTllNWxOWk5KRW9lbE1OU1RYd3NhZDZKNEo2NEROR1hfdl9FcHB0Z3IzQ08tNDItYUhwODd2WVBEZHFBMkpQc0RfTUFMUW9jMnoxOFFwVDlkcFJ1TmV0OWJ0cWNNNmJaeFZNbWdKem9JUF9LakdtRnBRM0RrVU1HQVp2SV9LZ3hkTkt2R3dnVUVoUFhvODViaG81SVExeXd3dUJqYXd0STNxVWx1dGpIcWJkZjhGWFIzUHkxWFJTREowTzFaT1BmUXFBMzFzenlCd2ZYend3?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2027-01-01T07:02:37.137641Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "d39b1482f256e2ec3a4a0a0e",
+      "publishedAt": "2027-01-01T05:27:31Z",
+      "title": "Komentar Menohok Mahfud MD soal Satgas TPP Mulai 2027, Jangan Sampai Jadi Alat Intimidasi dan Pembungkaman",
+      "source": "VIVA.co.id",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUmVhTGRZWmoxMXJZVUZlSEZ0bS1fZEd2QmVXaVczUWR5T0ZjcFlWRWlna0pVZlU0RDYtV1AxU1BVaGJPSFJTZ0FqdFFyOWZFbzhmVTVhVV9OMHRmaFBaMUF0RTVISllsakYtd000VXZoSG52VVpKVDdMMm9KN0hwUmdmNFpHOVVJajZPZXBkM1pEb0ZDT2JmRzFYTTdyNXZJMGtkd0hiSk5fNXpwRVZWaUVKUWd6Ulk4TmdhU1JLQ0Jfdk5Jb0JXbGdmQjg2RXV2bnd1Z2xndy1icTh6T0tyaVYzZ1hwUEnSAewBQVVfeXFMTjJIS2hmR2trOXFvWnUwUWlHdU1wWUl5M3VYR0ZtcHdaNnR4TnFDcmFQcjVoOXpGVE1JNDlXSTBVaHJ0OFV1WXVsWG5PV1FTV1ZheVFBMFBjem05eU1mam9JUkxHUEpQVHdfREZDUlRYUktQemZHYlduRE93LWwtaE1qemVsT1hZWUg4SkRNSVNfbVVXTkpkeUNtUldlUExYVEJSSlVyM2hRMWNCekV1MlBiNHJ3dW1NS0Z4Tjhwb0xGRjRaX2hpN001MlFEMkR6bXJIR2tKWkxPRFhTSEhmYWFYZ2RYRnRMVUZMbFI?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2027-01-01T07:02:37.137641Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "9d1c882cf6f69fd0ab16f581",
+      "publishedAt": "2027-01-01T04:26:30Z",
+      "title": "Sambut Tahun 2027, Ketum FORSIMEMA Serukan Insan Pers Terus Berkarya, Taati UU Pers, dan Jadikan Perbedaan sebagai Sinergi",
+      "source": "Rakyat Merdeka News",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOVo3M3JpWTZTZUZSZmtVbGZha3pPUVdCTEEwZHVkNXlBV2h0ZlNucWhsZlZrb2kzd09SSjA2WWVkdVByY1RTQVpkWnpCU0NkRVFiMVp4S0daTkQxY0dBMUwwZGM1VjBsa2h4VW54Skp1Z1BhNWlSWjRYeHZYUHkxdHZ3ejRkNXV6ODhwSDk3Z3A3MzJwdk1mYl8tY1FsdW9RX3JxTGJwS2RvWDROUkFYZ0NzOUdvNWNIU1BVYVNRMFNsd1BiTXYxYjR6UFdsbWhOZUUyNFBLU1BueGVWZmFpdHE3VUl3U0E?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2027-01-01T07:02:37.137641Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "0495d4ac41bab876a165030e",
+      "publishedAt": "2027-01-01T01:00:33Z",
+      "title": "Refleksi Kebijakan Pemerintah dan Analisis Politik Hukum Tahun 2026",
+      "source": "Sabdanews",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObUg2VjdIUkg1RkkwdGN3QlBIdVdmdHBUQkpacGkxLWJWVVlMcVRFUUU1NkhTaEIwaEh1dDRNTURPNk9DQzBWdjUtRURWR0dNd3IwOElNQVJXV3dSMU1wN1JWQlc2ZUE5aUJ3Z3VXMl9NNVNqTzlLdjNHRTlQdndHbjdRMlhjempuZDFLMFNOYWpMVHpT?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2027-01-01T07:02:37.137641Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "0e3d368aa0f9632017d0ce42",
       "publishedAt": "2026-12-31T17:09:42Z",
       "title": "Demokrasi dan Tanggung Jawab di Ruang Digital",
@@ -154,6 +269,52 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-31T19:55:11.570525Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "98b8c50c020060e7cde3fc92",
+      "publishedAt": "2026-12-31T15:52:26Z",
+      "title": "Catatan Buram Fisipol UGM Soal Padamnya Kritik di Ruang Publik",
+      "source": "IDN Times Jogja",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdDZMZ0M0R1M5Umk4MlUxN2Z5dFFKYkZzdFBrR0xxVl9VMnVueklJRnhYN0ZlLUVzM3kwbkhzZTFXVURBLWN3OEdsZmhaQlJNNzdxM3ROMk8yZjNhYkdwMmZUX3d4SkZQOF9pd3ROck4xTmo5N2g4dHduZXhmaUNBNDhDM1NMTzlHbllULTdJd0w1MjhrY0diRnVJSUplSElOSlFFeVlxei1oUm9Bc0JaSnlLX3dCRGfSAbwBQVVfeXFMT2pSQkFHT0FNb1pQQmxUOHd2UzloeWNlSHJsSE83MWNoX1dJM056dVo2SGswRXE1MGtkdVVrRDgyLXo4NG1UYTlUakQ4aEJJS0RuSndoX0RvNWRpb1Z4ZjA3NmdJb3dVRkU0NktLWExSZkJub1hITUtKQXNqSko4TFRvZWtIUGY1MDVGUnpJNWIzWW90VGNwaVhWZ1JTSUJFXzVrdGJBdHh0ZEJlLXBtcVBqd09Ta1IwbW9Eb2w?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2027-01-01T07:02:37.137641Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "7cb36ac95dee8cb0d3b0a5c8",
+      "publishedAt": "2026-12-31T10:57:21Z",
+      "title": "Dokter Tifa: Kami Jadi Tersangka Bukan Gara-gara Ijazah Jokowi, tapi Karena Ngulik Pendidikan Gibran",
+      "source": "FAJAR",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTJOeGRJa2dQRVhWRUxxWEdTSWRBREZMeWNnTmM5cU5La0dyMzhUNUVBLXlYUjdEdFd0cjdISThMNXZ3djBxbmlCd3ZYTjdfZGtsR3dYdkVrV2VkRmlxZDNUa0Y1YXlCMmFkbzJXZHhNcmdlLWNZT0JOTjFRTnFSTnhueU5vWkFjSUh5a25yWW5FQXBTbTdOdWE5UFFYY3pnMkNHT0wxRDhyOHM5aEtIMnlCbF9sNkFkTTQxejdkUDZLWDZxZXNhTDlB?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2027-01-01T07:02:37.137641Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -223,6 +384,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-31T19:55:11.570525Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "bf53801df0acdd5a23c378e3",
+      "publishedAt": "2026-12-31T04:29:00Z",
+      "title": "Pers : Keterbukaan atau kebablasaan Halaman all",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSWgxNG10ZlA1VXVhWTE5NFppeFQ4TC1wVGREbmZmTzczbmNzMm9rQkVzaXBLWFk1T09lRXFjR1ZMTjJHbVBRMmhVTFd5VkJERVo2Tk9kSUxoMnJ0N0dCeEt0blljS3dkWENuU1FvNjJJX09NZ3pmaUZrSEJYT3ZOWTJlYWhXRnJONzFWU3RtazZ6YW9IUlRNSkstOXhPaTlVaVJr?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2027-01-01T07:02:37.137641Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -338,6 +522,52 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-31T06:33:40.043450Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "12e4995d8e0e56e6c5dc0baf",
+      "publishedAt": "2026-12-31T02:11:16Z",
+      "title": "Literasi Keuangan Keluarga Jadi Kunci Cegah Jeratan Judi Online",
+      "source": "Merdeka",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRVpJS294QkdZYVBNZjFoYXAtc3Z2eG96bHA2U08wRXB4NUR2V2dWRzhxbmpDRjFObFhEODVud1l1dFctYnRGQ3NUTEx0dXQ5cm9xcE4yY0xxZ1kzSTlLem9kM1IxSC1lanl2UHRLRHdNUHVGV0YzU1F5eGwtcm1GQldLU3dHRUdyc2VnMGZyQ0NtX1d4Z0J4VnRIUTFuZnZ0N0dUYUU1ZEo?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2027-01-01T07:02:37.137641Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "a86d64a1c713a5ebf39b19e8",
+      "publishedAt": "2026-12-31T01:23:35Z",
+      "title": "Aturan Baru Ancam Ruang Ibadah 40 Muslim di Velten Mulai 2027 - Indonesians.id",
+      "source": "Indonesians.id",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPemZqRmRJdUNZTF85ODVueGZrM2o2ZlgwLWRCcndYanBicnBZcHgxSndkQnBma25pQlhBelVRRENpVXMzUmVnbmRsUFctTFdpMlNXTmszQUFiU29lZzA3V1RhMlZaY0hjVDRQaVFmdkxNeVozaHJ4OURzS2NvNldRdDZWWnluazhieF93RUkxRUlDNmxSQnZNdUVfVDdsM2NTQjB1d1k0ZVZjZF9rWm9zNG5GTHhjUG1CZHoyatIBwgFBVV95cUxObDFVRnpKODZkOHZ3VmN0dk5FNnp0bWdUZWlhSDU4RW9ld05UNlhab2Q0WEFSSUlDYm0ySThkX2JtNEFBRUpBMVRRQXNRd01ZbTJiTFdmQXRyMHM1anVqTjdMX2o3MXI2V0hEUDBHZTNqQUNfb0VJU1JPM1FmZXA2QXkxLWEtLTZqYzBnRlJ0OXpucEtIR0I4TEZtNE9VV0xvYkIydDFwRXBWN24wUkZsMWlhUF9pNWNBTGxHX2dYYUJWUQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2027-01-01T07:02:37.137641Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -6469,6 +6699,29 @@
       "reviewNote": ""
     },
     {
+      "id": "e5cfa563169a9974f568766a",
+      "publishedAt": "2026-12-20T08:12:48Z",
+      "title": "Dugaan Penistaan Agama, Bareskrim Tangkap Youtuber di Bali",
+      "source": "Tribratanews",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS05MOVlpdmo1TGludTNpdWFHMmx5Wm8wTl9YYngtcWhCRTRCWXRybjVfR2g5eHQtcUhUbUJON09Xb0gyaUJydXctS1pEUHRON21vWFY3OUU0RURIVTY4QnlaQWRxdjk1QkJTZmVLeThmLUNPWlAzZ2xtdXM1M3VsM0gzd205NnBGMEpYYkhKYUNLbV94azM1TmxROUV2eTg?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2027-01-01T07:02:37.137641Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "501cf514fae43da25a004e97",
       "publishedAt": "2026-12-20T08:00:00Z",
       "title": "Indeks HAM Indonesia 2026: Pembangunan Tidak Berarti Jika Kebebasan Warga Terus Menyempit - kumparan.com",
@@ -6510,6 +6763,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-21T15:34:21.126330Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "3cf5dc88ffab3935c7c7d1a1",
+      "publishedAt": "2026-12-20T07:29:01Z",
+      "title": "Polri Pelajari Laporan terkait Dugaan Penistaan Agama Pimpinan Ponpes Al Zaytun",
+      "source": "Tribratanews",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWi1IdWlqM0xPb1F5dWZoN0lwUlBGd0p6NVRIbERqUnh0Qm5tR3JnV1hRcHNrclFDUURkdkQ0NGpLSTN4MUhlX294MTdCSmJldk84dGFKa25UaWlsZUc5ZWRPQVJhU2VlVDVOZnViVk1oZWRKelRyM1htQVVycmpySVY0MDZabEtYbWVMck8wd0JFamJXdUlfYWdndUtWUTU0S1dSV1RsUmpFdHFySVYzdFlIYmF1NGE1dWMwNg?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2027-01-01T07:02:37.137641Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
