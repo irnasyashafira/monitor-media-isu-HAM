@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generatedAt": "2027-01-01T07:02:37.137641Z",
-    "lastRunAt": "2027-01-01T07:02:37.137641Z",
+    "generatedAt": "2027-01-01T19:56:07.422050Z",
+    "lastRunAt": "2027-01-01T19:56:07.422050Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 32,
     "feedsFailed": 0,
-    "totalStored": 4479,
-    "totalPublished": 4479,
+    "totalStored": 4491,
+    "totalPublished": 4491,
     "newArticles": 12,
     "warning": ""
   },
@@ -136,6 +136,98 @@
   ],
   "articles": [
     {
+      "id": "8c36c59316afc2d813fcef14",
+      "publishedAt": "2027-01-01T18:12:42Z",
+      "title": "SATGAS TIM PENATAR PEMERINTAH (TPP): Antara Mencerdaskan Bangsa Atau? Halaman 1",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNenduWGh6WnNsZW1BcU96UjlfWWduc3paeUJucE1ROTVlRmZBS00yQTZXYzRnbjhXS2doeGs0NG9GZjZ0Y0UxVFlGanF5dGZ1cWpnUENUUFppRHE3SHUxdFY3UlM3Nmd4QUJuZThrTDhtRlVDSi0zanlYVVdiVEh0VXVWaDJicDZCVUQwbXFqajNNLVNTN3dNVXd6ZjQyaDJyMk9vamFLMkhtbFNhYVlETEdQZEhGYXcyaUdnTzdsSTV5emx5YVow?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2027-01-01T19:56:07.422050Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "8e10912188c2b9ccfa8ce78d",
+      "publishedAt": "2027-01-01T14:06:12Z",
+      "title": "Rihanna Tampilkan Pesona Lady Dior dalam Kampanye 2027",
+      "source": "MediaKompeten",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uRXBpMGstYjJuZ0dzMUVUaDhyWmd4cWlKT3lJRm9UMkt1WFpVSzBNOUZfdTVKY3NJQ0Rua3ZVUmVaMW9FcUdCSzd5bEFLWU1RUmFtdFlVcWdMc1lZd2V5Qno0eVVqV3ZET0JYY3FOWk4?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2027-01-01T19:56:07.422050Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "541ffdc00a4b085648fa2325",
+      "publishedAt": "2027-01-01T09:49:19Z",
+      "title": "Google, Meta, dan TikTok gagal hentikan aturan media sosial California",
+      "source": "ANTARA News",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZUhLdVY2WXIteFMtZFctbHJWcVpjUDctalowZ3hKVE9kdWRLdjFzN05neDc3eXQzU0doM1VXVjJjcXZ3M2R1MkJSSWZyUGxVb0V4RVdHenpieXdiSTMzdkU1TFB4V1AtVHp5NnVZOGlvTl9INUdrVmtQTnRZUklrN295QkNXQllOZmpCU293b3RlQzZCd1Vadi0tcTBMVlRvWHpqMXdkVVpLVkJ5cTZTeUNB0gGyAUFVX3lxTE9lSEt1VjZZci14Uy1kVy1sclZxWmNQNy1qWjBneEpUT2R1ZEt2MXM3Tmd4Nzd5dDNTR2gzVVdWMmNxdnczZHUyQlJJZnJQbFVvRXhFV0d6emJ5d2JJMzN2RTVMUHhXUC1Uenk2dVk4aW9OX0g1R2tWa1BOdFlSSWs3b3lCQ1dCWU5makJTb3dvdGVDNkJ3VVp2LS1xMExWVG9Yemoxd2RVWktWQnlxNlN5Q0E?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2027-01-01T19:56:07.422050Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "1639242a4f9c9f630f497417",
+      "publishedAt": "2027-01-01T08:11:00Z",
+      "title": "Negara Bisa Hancur! Hoaks Jadi Ancaman, Siapa Dalang Di balik Perpecahan?",
+      "source": "Tribun Channel",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSXBZdGNhX0hFbnVqcmhZYjVhUGhvYkpqRHJEa3NzczJSZW1iSFBMOV9PN1pWTnhlWXVNMHpaYTd3VWVMTnh2a3kxbTRDUFV3YWRvN09tQy10VXNYMHpGSkxVbV9XSU5QaXc3cUtCWWVOTW5sMmpUVGpvNXFBRHNaaGhKbEVhSDZkYm05VHBuc3p6Tng4bFpRZlRTOFBzTE0?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2027-01-01T19:56:07.422050Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "141ef92bf5dfdad886d55de1",
       "publishedAt": "2027-01-01T06:28:09Z",
       "title": "Menjaga Ruang Digital: Tantangan Pengawasan Konten dan Akuntabilitas Media Halaman 1",
@@ -205,6 +297,29 @@
       "reviewNote": ""
     },
     {
+      "id": "b8f362ec2195ca5e30969fd7",
+      "publishedAt": "2027-01-01T04:28:50Z",
+      "title": "Menuju 2027, Jadikan Media Sosial Ladang Dakwah dan Amal Saleh - Laman 4 dari 4",
+      "source": "PWMU.CO",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYUJiWDFuek9CWS0yeHJwWmw2M0dUWkJNcFgwREJHZEJ5WFNkUWxTMVlPRU5CRWx4OU83dlY2MTJZUnRfWTBhSTdnUHByN0prTHYyV052SEhIMU5xem9vWlQ2S1JIcEZBRWlyUDdNQXRUeHZCSVYxbzkweVpkNUxTZzlEdEVLQkk?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2027-01-01T19:56:07.422050Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "9d1c882cf6f69fd0ab16f581",
       "publishedAt": "2027-01-01T04:26:30Z",
       "title": "Sambut Tahun 2027, Ketum FORSIMEMA Serukan Insan Pers Terus Berkarya, Taati UU Pers, dan Jadikan Perbedaan sebagai Sinergi",
@@ -223,6 +338,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2027-01-01T07:02:37.137641Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "17a2a3e983bf0e1cf3223bd9",
+      "publishedAt": "2027-01-01T04:23:49Z",
+      "title": "Bukan Cuma Horor, 7 Film Indonesia Ini Tembus Sejuta Penonton pada 2026",
+      "source": "Jawa Pos",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWTdKeUlrWmJGY2RxYnF0UTVEdWdGS1NFT3oyM0hJWGZQT2dmMWRvUEF2QlVsLUZEUnlEOFdoV0h1R0Zwa2tGdl92Vms2aHp2ckpyVzU4VnlxNkp1LWMteUkwWC1oZlUwUVc3ejlvVTJfRWgtN0tIOWZPTHpla010STNsZE9wTG5PTkIyMWVDd1hVZnNWN21HbGctLWhzT2M3UTV5dUJRTGZBRTBtYjNTUU1uTlN4T3JVSUUtbXFBVzhYa2VDckHSAcsBQVVfeXFMT3h0b3V2Z3pRTVJ0cllDRjNPZ2F5elJIMmRYMXZBSTFsdTNxTWVkOXpSVUU1cVF0ajBkaTh5WTNWUXJkZDc3ZzhHbkxIVmkzdjcxdURnZ3JLXy1mTFRINU1LRDczRk1ZSnIxM01pWm5hM3NvRmRQVmNJSEdiaC1qRnY4czcwbWNFSGlzT1FjYmxlelNHenpaajBRdjJTWERZUmZ6ZEpOUEZLOWRsS1ZPM3o3RHZVdE1vNkFERXBLV0xrQVIzZ1poMzk5VUk?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2027-01-01T19:56:07.422050Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -297,6 +435,29 @@
       "reviewNote": ""
     },
     {
+      "id": "9006af45985f4a676478a7c9",
+      "publishedAt": "2026-12-31T13:55:02Z",
+      "title": "Kenaikan Tarif Transjakarta Diharapkan Perkuat Integrasi Jabodetabek - Suara Karya",
+      "source": "Suara Karya",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajNvR1NYYl83cjdEQ0JhUmhCa0pIRmpkN3VWZFMtT1UwdlY2ek1fd09oOXB2TF9wX05xWEhaS09tZ1luRVJEcHpoczA3TmF6SUdNbHAxaHI5cThlc3VMbDFPcVlSQzJtMlhrQmVTSndlY2RFNC1ZaDdpNm1rWFRtVmVMTzh2OGlhSnd1ZFVpcWVvN2twNkR1SGwtOFhySUlZcG9JaXg3bWlhU2twc0YzeWVHQktYQdIBuwFBVV95cUxQOEpxVGJoeXJpV2dpSWc5a2xKck9UNVdPR3dJTl9FTkpMZWlWZzZ1b3JpNTRzWXJGV2lfdlFkaldYX3hkLUNmbmQwZXVpaEpJX0drRGpwQlF1WEZIM3E1QmZQTjQzSjBvLWZrWWplalVqMDJwVmFRN0JRaHFKVkE5bG9PY1hTWmlLek15SkdtYjA2MEY3YXFGbXhFYms1M0J0WlRtWkRIOGxCTDAxckhGYjhoYmhtX3dwOWZJ?oc=5",
+      "description": "",
+      "primaryCluster": "digital",
+      "clusterIds": [
+        "digital"
+      ],
+      "primarySubcluster": "sensor_konten",
+      "subclusterIds": [
+        "sensor_konten"
+      ],
+      "matchedQueries": [
+        "Sensor Konten"
+      ],
+      "collectedAt": "2027-01-01T19:56:07.422050Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "7cb36ac95dee8cb0d3b0a5c8",
       "publishedAt": "2026-12-31T10:57:21Z",
       "title": "Dokter Tifa: Kami Jadi Tersangka Bukan Gara-gara Ijazah Jokowi, tapi Karena Ngulik Pendidikan Gibran",
@@ -315,6 +476,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2027-01-01T07:02:37.137641Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "55f6b914b218ee9a733c711d",
+      "publishedAt": "2026-12-31T10:12:11Z",
+      "title": "LBH Makassar Catat 28 Kasus Pelanggaran Hak Sipil-Politik, Polisi Diduga Terlibat dalam 23 Kasus",
+      "source": "Jejakfakta.com",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeGZwR1VXRzJ0R19mQVRwck0wNzZ5UDBscmJrMHlqVjY5TUJnNXNJenNOd3YyMFo4NmdiUXdINDV1dk82Q29kRmhlSXRJVXM4VEplOG5VdFZUYjZYNzhoYjAwMi1JR2ItSzVndVRtbmpBZndKWW1LQTBvRUs0aDVLUDNfcklLZ0lwRWhCWXpRbGVweXgwWjI4S3BPRF82T09aRjBhdER0VXN0Q291UXAzcWFwcE5KZjhGbjVQT0F4RFRaM0FaWnBlRdIBzgFBVV95cUxPY0poWU5yckZnam56c3pSLWlDZnZibnJjbTNJZjFOSjN0Q0NiTWhYWXVsTEg2aHdsNUwwcU1kX2lpWUFhZWpwdjFzWDZsai12dTJqb3BMWUpMSHEyQTNMVnlabzJhSzFnZXVqbmFRU1VuM0t0eUc0LUtfYmlFR2VxdGkzRnRaRFcwUGxKWGVPemh2aXpWM0h6UHdHbmktbXJNNGtpNWdicnB2eDY4TDB5T0hfQXpSVmlFMlVYOFNkSlVRNnBiZk1fUTBydHp2Zw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2027-01-01T19:56:07.422050Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -453,6 +637,29 @@
         "Sensor Konten"
       ],
       "collectedAt": "2026-12-31T06:33:40.043450Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "c39d3bb48210b0387d72add1",
+      "publishedAt": "2026-12-31T04:02:02Z",
+      "title": "Ketika Kritik Dianggap Ancaman: Pemikiran Keterbukaan Nurcholish Madjid - kumparan.com",
+      "source": "Kumparan.com",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSEhpYktLamtQU0pIRmR4al9TY2tWS3BfOTVSN3M0U1lkRldQUVVKVUlzM1U1emlxRTdCd1FScGJDcEVkRVpxLUxRclExampqb2JPZ1hRMzQzOTE0MTJ4V1NZTmpUaGN1cEh1aTRkb2t1bGJRWW1LdzJROFNfRXRRUzZtTXBQUXY0LUlzTlk1QjVVUVVRb1N6VFJjblRYMjdHSjNzZ041OFVrSEkzZTB6eEVqUnVhY19VRHZiNEFSOVNNYVNyMGfSAc4BQVVfeXFMTmdNUktxV3JObHQxemMwSFZVRTdHUzdRLVo4NENOd0lVWEpLb095QTJvckFvSmZiM3VmT3RuVmVyeGlyclRRcXVIT2xhZlVXeUhsSDVCR05lM2lPZFlQMm1VZlNZLUdDYWFRaWFaUnY5Vnh2cGdaUHJLYTZwREQ5MlVqblB0S01UaUtLbE1Za0QzMEdrZmVZTzRHYWtEcVZlWkhiY2o2YW9kbjI5SVZMVVlUSlA3RVlrRklGZlZmSmwzT2w3X2R0Wjctenc5V3c?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2027-01-01T19:56:07.422050Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -665,6 +872,29 @@
       "reviewNote": ""
     },
     {
+      "id": "9c24aec61ded66c70631edf2",
+      "publishedAt": "2026-12-30T14:25:00Z",
+      "title": "Kritik di Media Sosial Menyusut, tetapi 51,9 Persen Percakapan Bernada Negatif- Hal 3",
+      "source": "JPNN.com",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdWVNY05ZQy00Vk5jdXpTcEVTT1l4cHZGMTA0SW5aT3RvYWxFd1ltTUxhUkNOcldmcXp5M1VpYTFxVTRWSC1GOWxtRl81TnJ1YlFia0ljSm9EdGhvaVFMVGZVVlRLbjdwRWRYekVQU0MxbVN3X18xWnNSWjlqbmNDUWR1RzVQNWtlR01aWTJFOEx6MVFYaW5jZDhmNWh2cUVvM05mUE03eEROeWJFT2gybm5jbnU5X0VpbHVtVENObHNYYXps?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2027-01-01T19:56:07.422050Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "db1998b3ef7f802b363b9130",
       "publishedAt": "2026-12-30T14:25:00Z",
       "title": "Kritik di Media Sosial Menyusut, tetapi 51,9 Persen Percakapan Bernada Negatif",
@@ -683,6 +913,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-30T23:56:39.322591Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "7ad2a02fe693232775163ae6",
+      "publishedAt": "2026-12-30T14:25:00Z",
+      "title": "Kritik di Media Sosial Menyusut, 51,9 Persen Percakapan Bernada Negatif",
+      "source": "JPNN.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZUFSTllLNXJneHk1YWVxV0l1d3BMVkpsSHNWSW9TWThDNTdSS0dwRm5UajhFczI2akQyX09LcXZULS1aMGlXc1didjNwU0dYcV9vWlR0Q0J0aVhESVVJSlhEcnFGYkt2VEZOQ3FXUE9Id2lqWHR2cm4wUjZYQy1XYy1rSWJRanZVYXJzNWZDXzBYc1lCTmpDaW9kdG0xUmp0cVdyVk5sdUJ5RGRLYkJNUVhR?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2027-01-01T19:56:07.422050Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -752,6 +1005,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2026-12-31T19:55:11.570525Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "1c5d4ba65a333b61dc744818",
+      "publishedAt": "2026-12-30T12:33:02Z",
+      "title": "Konten Dihapus, Siapa Bertanggung Jawab? Moderasi Platform di Indonesia Halaman all",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOai0tX3dKTzBwMlVHTndUMlE0LUxRSFNMQnM4eHYwUFNTVElaUDZ3c3VoWkVLRTltTkVfbE1nV3lyQ2M0RTc4eFJmbDgwRjRqR1NuMUNQc2pRWFNGUEJkLXVVeExTU2pLLTRBV0lwaUhYVzVhdkpZOEJ3SW9LUVZGOEp2WnREX004cmZEbzFhNGZISlFmQXE1MG9rZTE1MDBWSTFTRDFRTWh2QzRGVE5SVjRCMUJXNFRtNmZnQ2tJT1pXaElOdFB6VDVoODlfekd4RmJyWXN0blM5Q2prNnBqVFlYQW44RC1yRVluaEFR?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2027-01-01T19:56:07.422050Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
