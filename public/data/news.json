@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2027-01-01T19:56:07.422050Z",
-    "lastRunAt": "2027-01-01T19:56:07.422050Z",
+    "generatedAt": "2027-01-02T06:33:03.301223Z",
+    "lastRunAt": "2027-01-02T06:33:03.301223Z",
     "startDate": "2026-01-01",
     "refreshHours": 6,
     "mode": "incremental",
     "feedsOk": 32,
     "feedsFailed": 0,
-    "totalStored": 4491,
-    "totalPublished": 4491,
-    "newArticles": 12,
+    "totalStored": 4498,
+    "totalPublished": 4498,
+    "newArticles": 7,
     "warning": ""
   },
   "clusters": [
@@ -136,6 +136,75 @@
   ],
   "articles": [
     {
+      "id": "a52c92e05f6f10d3bd59f763",
+      "publishedAt": "2027-01-02T05:04:45Z",
+      "title": "Pancasila sebagai Landasan Penguatan Demokrasi Indonesia Halaman 1",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObGFyMHItQzNjMWVHNjBhVEFDb2g0QjQzRUNWRFVjYjhIUG1rQVBwYllxWGl5RHkyNk0tVHRVNko4OFI5c2lTTUJycW1SLVVzNVQ4cnpodFJDS0pxQ3J2Z3hFTnlfdTdwUGZwTUlPM3ZYcTVQM2dKc1JGeHUteElsYXozZ2V1WkN4TDdLN2xaMDdYNnJXZV9RODZLbWFnUC01dEJrLTBjdVJKVWxuNVByMVZIUklRdnNINGcxLWQ0MlFmUQ?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2027-01-02T06:33:03.301223Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "21e259c53749df0035a1e530",
+      "publishedAt": "2027-01-02T01:24:36Z",
+      "title": "Satgas Tim Penatar Pemerintah : Antara Mencerdaskan Bangsa Atau?",
+      "source": "Metro7 News",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaXp2ejg4bGRHS0hFVzhlUmZjWmFOejY1Y1dabm84bVc3LVQxV2xsUzc2YUNCNUtROFc5N2xvTmVyc1hNaGdhRUNCUXhHWUIwb1FWUjU0QWg0Y1lwUGl4OXR1RnZrTDNvMEtKZVZUajdMaVBDN0VlZ3BQMGZLenlmMUNR?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2027-01-02T06:33:03.301223Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "54c33fcfda7dbf06184ddcd1",
+      "publishedAt": "2027-01-01T20:24:08Z",
+      "title": "Mahfud MD Ingatkan Risiko Satgas TPP, Soroti Kasus Hukum hingga Bantah Hoaks Jaksa Agung",
+      "source": "Inforiau",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa29hTU5XY2NnOHRzNDV0aGJPa2NaNDZBS0pTZk1SWTNndVFEVG5NeG54YURiTWtLUGFrU1hpd3R0aFNOMjFmbDRjaGhqbVpNdFNfSXJPNnI1VmNsb2dxLUVKeG9QaUl6LU5nM1NXU3NqNWdWbFFUTzQyd3ppYTJGU3hzVVM2dDY5Ymo5THdWQTllT3AzNGh6ajAtejhjQkxqZmh1cUV4Mkkya1Jxcm1OZi1pRGVXRUdX?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2027-01-02T06:33:03.301223Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "8c36c59316afc2d813fcef14",
       "publishedAt": "2027-01-01T18:12:42Z",
       "title": "SATGAS TIM PENATAR PEMERINTAH (TPP): Antara Mencerdaskan Bangsa Atau? Halaman 1",
@@ -182,6 +251,29 @@
       "reviewNote": ""
     },
     {
+      "id": "0eca6dec9592bb8768ad4e30",
+      "publishedAt": "2027-01-01T11:37:12Z",
+      "title": "Demi Idola, Rela Berutang dan Kehilangan Akal Sehat",
+      "source": "depok pos",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM3RvX214NWE1QmNYcnh3bXBzLUJic2t1aUw0MTFrNHRlQ2xyREdoMHNBSzQwRWplN003UURzaU1aQ2RJb3hraTJyalp0elU1Rll6d0FxRHpsdTlVdzU1aGhVb2VzWFdtaWRySVktR28yRXprUUVvTEcwajJfSGxfaC1iYWhJZHZkQjFiWg?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2027-01-02T06:33:03.301223Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
       "id": "541ffdc00a4b085648fa2325",
       "publishedAt": "2027-01-01T09:49:19Z",
       "title": "Google, Meta, dan TikTok gagal hentikan aturan media sosial California",
@@ -223,6 +315,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2027-01-01T19:56:07.422050Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "9acbd702b53b8965c8974bb0",
+      "publishedAt": "2027-01-01T06:28:09Z",
+      "title": "Menjaga Ruang Digital: Tantangan Pengawasan Konten dan Akuntabilitas Media Halaman 6",
+      "source": "Kompasiana.com",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMkxlRlVwVmFhV1h1V293X2tOYjZsWWl0Wi0xeTVhU0xPdE9ESnpSQmtzRVVEb053ZkFRMXIyVE5DR19JMWFoZFBPXzdrTE5YM0FjZTk4bHctSWsxN1VaNDM3T1JsMktIREg5Rjh3YXVfSGNENl9PUUdjdG9NVmFXVmlHYnRKaE40TkphT2dhRUk3NDhsbnllbUM0WTAwb0J0U3pTWVVhSmk5YUtkblZ2WmxFUEdWc1ZZdlE0dlcxZHhGTHJsNHhHdjQzclh5RTl5Z3BXUktmTXd4THFiUWdZVlhVRG5LejRLTGJmaw?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2027-01-02T06:33:03.301223Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -384,6 +499,29 @@
         "Kebebasan Berekspresi & Berpendapat"
       ],
       "collectedAt": "2027-01-01T07:02:37.137641Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "9c9cffd34b8f3075e8de054f",
+      "publishedAt": "2026-12-31T21:07:25Z",
+      "title": "Kebebasan Berpendapat di Media Sosial: Batas antara Kritik dan Penghinaan - kumparan.com",
+      "source": "Kumparan.com",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYnJMOUZLVHFWNTlTMkFTVjVjNzBrLWRVcm5HekFYSmtKeFV4cU1BMXEwbVpVZkxqTEU5Zk1xQjVzUTlyd3NVU25WakRNWTV0aVRhX0ZMbXkzQkZtb0UyQ0p1ekp5d0t6WUx2SFkwZ28zd2lIZDZmSUl4eFpEUG1QX0oxSFk2MmhpSEdIUW1HRmwwdmswUVljbXdSYlRzcmFMaEdrbGpkQVVDY1JycFhGLS1xbUlxYTVheGFoODNYUm5sMWg1azhtTEN3RElwVVVpMHJsNdIB3AFBVV95cUxNM1NQTlhOVGlndEl4T3dHUlIxU0NLUlhXU2pMRi1hcG0zT1gyZjlhTUh3UHFkUFFPV2pVUnpwdmp2VDdCVVZtNFc4VXZDd19KR0dfb0E2LWg2X1FGaGgyd0lVQ0lTMVFsQ0owYmRnd0pTQWcyOTdkd29pOVpqQjZLSlowNVdZMncweXJrc0VSYXBydVM1UmVfVDUwc005UHdJcTV5dFZvU2RKUENrd3NjalBIY19HMjMwc2gxa2s5VTJ5TGNKYVN0eEFBX2VWSWNJSmc5MzVRbXJueFFp?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_ekspresi",
+      "subclusterIds": [
+        "kebebasan_ekspresi"
+      ],
+      "matchedQueries": [
+        "Kebebasan Berekspresi & Berpendapat"
+      ],
+      "collectedAt": "2027-01-02T06:33:03.301223Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
@@ -66693,6 +66831,29 @@
         "Kebebasan Beragama / Berkeyakinan (KBB)"
       ],
       "collectedAt": "2026-12-24T22:59:41.221951Z",
+      "reviewStatus": "Belum ditinjau",
+      "humanVerified": false,
+      "reviewNote": ""
+    },
+    {
+      "id": "e0cb0681af79f8ec9f0558e3",
+      "publishedAt": "2026-09-22T07:00:00Z",
+      "title": "Hukuman Penistaan Agama Hanya Berlaku untuk Kelompok Tertentu? Sorot Tajam Ketimpangan Penegakan Hukum di Indonesia",
+      "source": "Delegasi Pemersatu Rakyat",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMUF1QVJGa3o3UWFuS1RKdFE3bVNmWVFuTzFQbGdTeHJlTjhkcDNmaWhWRlRDWmhDSDg1VUZtbDlkZnQ3UW1JZjFzb3VxZkVVWmZYbXJjRGJVbzVRS3ctVFI0WXRGemxrSVpXbUV3NnZCYXJPMFFrcUxGN0NHUVFmT0hB?oc=5",
+      "description": "",
+      "primaryCluster": "sipol",
+      "clusterIds": [
+        "sipol"
+      ],
+      "primarySubcluster": "kebebasan_beragama",
+      "subclusterIds": [
+        "kebebasan_beragama"
+      ],
+      "matchedQueries": [
+        "Kebebasan Beragama / Berkeyakinan (KBB)"
+      ],
+      "collectedAt": "2027-01-02T06:33:03.301223Z",
       "reviewStatus": "Belum ditinjau",
       "humanVerified": false,
       "reviewNote": ""
